@@ -33,6 +33,18 @@ const SITE = 'https://thepelhamgroupnw.com';
 
 const blogPosts: BlogPost[] = [
   {
+    id: '32',
+    title: 'Seattle Has the Fastest Dropping Home Prices in the Country. What It Means for Your House.',
+    slug: 'seattle-home-prices-dropping-what-it-means',
+    excerpt:
+      'KUOW reported that Seattle\u2019s single-family prices dropped further than any other major city\u2019s. Kim Pelham on what the report says, what it does not say about Snohomish County, and what it means if you are buying or thinking of selling this spring.',
+    date: '2026-12-03',
+    category: 'Market Updates',
+    image: '/images/blog-seattle-prices-2026-12.jpg',
+    imageAlt: 'Seattle home prices dropped further than any other major city. What that means for your house.',
+    readTime: 5,
+  },
+  {
     id: '31',
     title: 'Can I Take Over the Seller\u2019s Mortgage?',
     slug: 'assumable-mortgage-washington',
