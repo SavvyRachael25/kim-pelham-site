@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     title: HEADLINE,
     description:
       "Seattle's single-family prices dropped further than any other major city's. Broker Kim Pelham explains what that means for buyers, for sellers, and for Snohomish County.",
-    images: [{ url: IMG, width: 1200, height: 630, alt: "Seattle's home prices dropped further than any other major city, and this is what it means for your house." }],
+    images: [{ url: IMG, width: 1200, height: 630, alt: "Kim Pelham by the water, with the words: Seattle's home prices are falling faster than anywhere else in the country. I wrote down what that means for your house." }],
     type: 'article',
     url: URL,
     siteName: 'The Pelham Group NW',
