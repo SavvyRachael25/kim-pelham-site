@@ -63,8 +63,8 @@ export default function SeattleHomePricesDroppingPage() {
         <InnerHero
           title="Seattle Has the Fastest Dropping Home Prices in the Country. What It Means for Your House."
           subtitle="By Kim Pelham · December 3, 2026 · 5 min read"
-          image="/images/blog-seattle-prices-2026-12.jpg"
-          imageAlt="Seattle's home prices dropped further than any other major city. Kim Pelham on what that means for your house."
+          image="/images/hero-01-aerial-neighborhood.jpg"
+          imageAlt="An aerial view of a residential neighborhood at sunset"
         />
         <article style={{ padding: '80px 20px', backgroundColor: '#fff' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>

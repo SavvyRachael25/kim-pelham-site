@@ -40,8 +40,8 @@ const blogPosts: BlogPost[] = [
       'KUOW reported that Seattle\u2019s single-family prices dropped further than any other major city\u2019s. Kim Pelham on what the report says, what it does not say about Snohomish County, and what it means if you are buying or thinking of selling this spring.',
     date: '2026-12-03',
     category: 'Market Updates',
-    image: '/images/blog-seattle-prices-2026-12.jpg',
-    imageAlt: 'Seattle home prices dropped further than any other major city. What that means for your house.',
+    image: '/images/hero-01-aerial-neighborhood.jpg',
+    imageAlt: 'An aerial view of a residential neighborhood at sunset',
     readTime: 5,
   },
   {
