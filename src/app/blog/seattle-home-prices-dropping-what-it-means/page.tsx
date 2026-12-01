@@ -61,7 +61,7 @@ export default function SeattleHomePricesDroppingPage() {
       <Nav />
       <main>
         <InnerHero
-          title="Seattle Has the Fastest Dropping Home Prices in the Country. What It Means for Your House."
+          title="Seattle Has the Fastest Dropping Home Prices in the Country, and This Is What It Means for Your House"
           subtitle="By Kim Pelham · December 3, 2026 · 5 min read"
           image="/images/hero-01-aerial-neighborhood.jpg"
           imageAlt="An aerial view of a residential neighborhood at sunset"
@@ -72,7 +72,7 @@ export default function SeattleHomePricesDroppingPage() {
               This week KUOW reported that Seattle&apos;s single-family home prices dropped further over the past year than any other major city&apos;s. Washington came in first among all 50 states for home price drops, largely because of Seattle&apos;s influence.
             </p>
             <p style={styles.bodyP}>
-              I am not going to dress this up. It is hard news to read. If you are buying, that headline sounds like good news. If you are selling, it can feel like an OMG moment. Both reactions are fair, and neither one is the whole story, so here is what I think it means.
+              I am not going to dress this up. It is hard news to read. If you are buying, that headline sounds like good news. If you are selling, it can feel like an OMG moment. Both reactions are fair, and neither one is the whole story, so I will tell you what I think it means.
             </p>
             <h2 style={styles.h2}>What the report says</h2>
             <p style={styles.bodyP}>
@@ -90,14 +90,14 @@ export default function SeattleHomePricesDroppingPage() {
               He added that other West Coast and sunbelt cities are seeing prices drop too, just not quite as much as greater Seattle.
             </p>
             <p style={styles.bodyP}>
-              Here is what I take from that. Prices are falling because fewer buyers can carry the payment, not because the houses got worse. That is a story about jobs and rates. KUOW&apos;s story does not give a number, so I am not going to quote one from memory.
+              What I take from that is that prices are falling because fewer buyers can carry the payment, not because the houses got worse. It is a story about jobs and rates. KUOW&apos;s story does not give a number, so I am not going to quote one from memory.
             </p>
-            <h2 style={styles.h2}>Is Snohomish County Seattle?</h2>
+            <h2 style={styles.h2}>Does This Reach Snohomish County?</h2>
             <p style={styles.bodyP}>
-              I can&apos;t tell you that. The story is about greater Seattle and it does not mention Snohomish County. What I can tell you is what I have published. At the end of August, Snohomish County had 39.3% more homes for sale than a year earlier, and the median sale price was $724,500. Those come from the NWMLS snapshot released September 3, and I wrote them up on September 15. That is a market where buyers got more choice and sellers have to earn the sale. It is not a crash.
+              I cannot answer that with certainty. The story is about greater Seattle, and it does not mention Snohomish County. What I can tell you is what I have already published. At the end of August, Snohomish County had 39.3% more homes for sale than a year earlier, and the median sale price was $724,500. Those come from the NWMLS snapshot released September 3, and I wrote them up on September 15. That is a market where buyers got more choice and sellers have to earn the sale. It is not a crash.
             </p>
             <p style={styles.bodyP}>
-              I am not going to tell you we are safe from what is happening in Seattle, and I am not going to tell you we will follow it. Nobody honest can. I am watching the next NWMLS snapshot.
+              I am not going to tell you we are safe from what is happening in Seattle, and I am not going to tell you we will follow it. Nobody who is being honest can. I am watching the next NWMLS snapshot.
             </p>
             <h2 style={styles.h2}>If you are buying</h2>
             <p style={styles.bodyP}>
@@ -114,10 +114,10 @@ export default function SeattleHomePricesDroppingPage() {
               This is the part that makes sellers nervous, and it should get your attention. What does this mean for your house? I can&apos;t answer that from a headline. I can answer it from your street, your house and your timing.
             </p>
             <p style={styles.bodyP}>
-              Here is what I can say without seeing it. A nervous buyer pays for certainty and pays less for risk. Homes that are priced on the comps and ready on day one still get attention. The ones that sit are priced on what the neighbor got in 2022, or listed with the deferred maintenance still on the to-do list.
+              Without seeing your house, I can still tell you this. A nervous buyer pays for certainty and pays less for risk. Homes that are priced on the comps and ready on day one still get attention. The ones that sit are priced on what the neighbor got in 2022, or listed with the deferred maintenance still on the to-do list.
             </p>
             <p style={styles.bodyP}>
-              Here is the math. A 3% price cut on a $600,000 home is $18,000. That is an example, not a forecast. The cut on day 21 costs more than the work you skipped on day one.
+              The math is simple. A 3% price cut on a $600,000 home is $18,000. That is an example, not a forecast. The cut on day 21 costs more than the work you skipped on day one.
             </p>
             <p style={styles.bodyP}>
               If you are thinking of selling this spring, the prep starts now. These are the three pieces I would read first:
@@ -147,10 +147,10 @@ export default function SeattleHomePricesDroppingPage() {
             </p>
             <div style={styles.ctaBox}>
               <p style={{ fontFamily: 'var(--font-heading)', fontSize: '2rem', fontWeight: 600, margin: '0 0 8px', color: 'var(--color-cream)' }}>
-                Want the read on your house, not the headline?
+                Would you like to know what this means for your house?
               </p>
               <p style={{ fontFamily: 'var(--font-body)', fontSize: '1rem', margin: '0 0 18px', color: 'rgba(248,245,240,0.85)' }}>
-                Thirty minutes on the phone. Pick a time and I will call you. No pressure, no script.
+                Pick a time, and I will call you for a thirty-minute conversation. There is no pressure and no script.
               </p>
               <a href="https://thepelhamgroupnw.com/book" style={styles.ctaButton}>
                 Book a call with Kim

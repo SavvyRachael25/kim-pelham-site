@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 const URL = 'https://thepelhamgroupnw.com/blog/seattle-home-prices-dropping-what-it-means';
 const IMG = 'https://thepelhamgroupnw.com/images/blog-seattle-prices-2026-12.jpg';
-const HEADLINE = 'Seattle Has the Fastest Dropping Home Prices in the Country. What It Means for Your House.';
+const HEADLINE = 'Seattle Has the Fastest Dropping Home Prices in the Country, and This Is What It Means for Your House';
 const TITLE = 'Seattle Home Prices Dropping Fastest in the Country: What It Means | Kim Pelham';
 const DESC =
   "KUOW reported on November 27, 2026 that Seattle's single-family home prices dropped further than any other major city's, and that Washington came in first among all 50 states for price drops. Broker Kim Pelham explains what the report says, what it does not say about Snohomish County, and what it means if you are buying or thinking of selling this spring.";
@@ -23,8 +23,8 @@ export const metadata: Metadata = {
   openGraph: {
     title: HEADLINE,
     description:
-      "Seattle's single-family prices dropped further than any other major city's. Broker Kim Pelham on what that means for buyers, for sellers, and for Snohomish County.",
-    images: [{ url: IMG, width: 1200, height: 630, alt: "Seattle's home prices dropped further than any other major city. What that means for your house." }],
+      "Seattle's single-family prices dropped further than any other major city's. Broker Kim Pelham explains what that means for buyers, for sellers, and for Snohomish County.",
+    images: [{ url: IMG, width: 1200, height: 630, alt: "Seattle's home prices dropped further than any other major city, and this is what it means for your house." }],
     type: 'article',
     url: URL,
     siteName: 'The Pelham Group NW',
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: "Seattle's Home Prices Dropped Further Than Any Other Major City",
-    description: "What that means if you are buying, and if you are thinking of selling this spring.",
+    description: "Kim Pelham explains what it means if you are buying or thinking of selling this spring.",
     images: [IMG],
   },
   alternates: { canonical: URL },
