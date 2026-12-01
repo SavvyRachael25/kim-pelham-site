@@ -30,6 +30,13 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // Taken down 2026-12-01: 17104 24th Ave SE (NWMLS #2585165) is off the market.
+      // Temporary; the page files are kept. Delete this entry to bring it back.
+      {
+        source: '/properties/17104-24th-ave-se-bothell',
+        destination: '/properties',
+        permanent: false,
+      },
       // Taken down 2026-11-09: Kim no longer has this listing (NWMLS #2558328 not active).
       // Temporary; the page files are kept. Delete this entry to bring it back.
       {
