@@ -77,17 +77,20 @@ function scheduledIssueDate(now = new Date()): string {
   return new Date(anchor + steps * 14 * day).toISOString().slice(0, 10);
 }
 
-function issueDateFor(now = new Date()): string {
+function issueDateFor(now = new Date()): { date: string; source: 'files' | 'schedule' } {
   const dates = issueDatesOnDisk();
-  if (dates.length === 0) return scheduledIssueDate(now);
+  if (dates.length === 0) return { date: scheduledIssueDate(now), source: 'schedule' };
   const { iso } = pacificToday(now);
-  return dates.find((d) => d >= iso) ?? dates[dates.length - 1];
+  return { date: dates.find((d) => d >= iso) ?? dates[dates.length - 1], source: 'files' };
 }
 
 export async function GET(): Promise<NextResponse> {
-  const date = issueDateFor();
-  return NextResponse.redirect(
+  const { date, source } = issueDateFor();
+  const res = NextResponse.redirect(
     `https://thepelhamgroupnw.com/email/pelham-post-${date}.html`,
     302, // never cache a "latest" pointer as permanent
   );
+  // Says whether the pick came from the issue files or the fallback schedule.
+  res.headers.set('x-pelham-issue-source', source);
+  return res;
 }
