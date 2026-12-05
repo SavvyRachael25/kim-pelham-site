@@ -5,6 +5,12 @@ const nextConfig = {
   // Used by /api/listing-status-change to screenshot Studio templates.
   experimental: {
     serverComponentsExternalPackages: ['@sparticuz/chromium', 'puppeteer-core'],
+    // /email/latest reads the issue list from public/email, which serverless
+    // functions don't get by default.
+    outputFileTracingIncludes: {
+      '/email/latest': ['./public/email/pelham-post-*.html'],
+      '/email/latest/route': ['./public/email/pelham-post-*.html'],
+    },
   },
   images: {
     /*

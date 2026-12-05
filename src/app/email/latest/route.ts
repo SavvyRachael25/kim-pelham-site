@@ -1,50 +1,37 @@
+import { readdirSync } from 'node:fs';
+import path from 'node:path';
 import { NextResponse } from 'next/server';
 
 /**
  * GET /email/latest
  *
- * Always redirects to the current week's Pelham Post.
+ * Redirects to the Pelham Post issue Kim should be reviewing.
  *
- * Why this exists: Kim's "Pelham Post review" calendar block is a weekly
- * recurring event, and a recurring event carries ONE description. A hardcoded
- * issue URL in it is correct for exactly one week and wrong every week after.
- * (It was pointing at the October 6 issue on every instance, including the
- * ones in November.) The event now links here instead, so the link is right
- * forever without anyone editing the calendar.
+ * Why this exists: Kim's "Pelham Post review" calendar block is a recurring
+ * event, and a recurring event carries ONE description. A hardcoded issue URL
+ * in it is right for one issue and wrong after that, so the event links here.
  *
- * The Post goes out Thursday (since Nov 2026; it used to be Tuesday).
- * Kim reviews Monday. So:
- *   Thursday          -> today's issue (she may click it the morning it sends)
- *   any other day     -> the next Thursday's issue
- * Friday through Wednesday therefore point at the UPCOMING issue, which is the
- * one being built, not the one that already went out.
+ * How it picks (since December 2026):
+ *   1. The earliest issue file dated today or later (Pacific). That is the
+ *      upcoming issue, the one being built, or today's on the morning it sends.
+ *   2. If no upcoming issue exists yet, the newest issue that does exist.
+ * It only ever points at an issue file that is actually in public/email, so
+ * it cannot send Kim to a missing page. It follows whatever schedule the
+ * issues follow (every other Thursday from December 10, 2026, skipping
+ * December 24, then January 7 and every other Thursday) without code changes:
+ * add the issue file and the link moves to it.
  *
- * Issues live at /email/pelham-post-YYYY-MM-DD.html and are built before the
- * Monday review, so by the time Kim clicks, the file is there. If it 404s, the
- * issue is late, which is worth knowing.
+ * Issue files are public/email/pelham-post-YYYY-MM-DD.html. Variants such as
+ * pelham-post-2026-09-22.long.html are ignored.
  *
- * Exceptions: when one week's issue moves off Thursday, add it to OVERRIDES
- * below with the Pacific dates that should point at it. Every other date
- * falls back to the upcoming-Thursday rule.
+ * The issue files are traced into this function by
+ * experimental.outputFileTracingIncludes in next.config.mjs. If the folder
+ * can't be read, it falls back to the every-other-Thursday schedule.
  */
 
 export const dynamic = 'force-dynamic';
 
-/** Pacific dates (inclusive, YYYY-MM-DD) that point at a non-Thursday issue. */
-const OVERRIDES: Array<{ from: string; to: string; issue: string }> = [
-  // Week of October 12, 2026: Kim films for American Dream TV on Monday,
-  // so the Post goes out Thursday, October 15 instead of Tuesday.
-  { from: '2026-10-12', to: '2026-10-15', issue: '2026-10-15' },
-  // Week of October 19, 2026: the shoot issue waits on Kim's answers,
-  // so it goes out Thursday, October 22 instead of Tuesday.
-  { from: '2026-10-16', to: '2026-10-22', issue: '2026-10-22' },
-  // Week of October 26, 2026: the issue goes out Thursday, October 29.
-  { from: '2026-10-23', to: '2026-10-29', issue: '2026-10-29' },
-  // Week of November 2, 2026: the Nov 3 issue goes out Thursday, November 5.
-  { from: '2026-11-03', to: '2026-11-05', issue: '2026-11-03' },
-  // Week of November 9, 2026: the issue goes out Thursday, November 12.
-  { from: '2026-11-06', to: '2026-11-12', issue: '2026-11-12' },
-];
+const ISSUE_FILE = /^pelham-post-(\d{4}-\d{2}-\d{2})\.html$/;
 
 function pacificToday(now = new Date()): { y: number; m: number; d: number; iso: string } {
   // Read "today" in Pacific, not in the server's zone. en-CA gives YYYY-MM-DD.
@@ -63,22 +50,38 @@ function pacificToday(now = new Date()): { y: number; m: number; d: number; iso:
   return { y, m, d, iso };
 }
 
-function upcomingThursdayPacific(now = new Date()): string {
-  const { y, m, d } = pacificToday(now);
+function issueDatesOnDisk(): string[] {
+  try {
+    const dir = path.join(process.cwd(), 'public', 'email');
+    return readdirSync(dir)
+      .map((f) => ISSUE_FILE.exec(f)?.[1])
+      .filter((d): d is string => Boolean(d))
+      .sort();
+  } catch {
+    return [];
+  }
+}
 
+/**
+ * Fallback only: the scheduled issue on or after today. Dec 10, 2026, then
+ * Jan 7, 2027 and every 14 days after (Dec 24 is skipped).
+ */
+function scheduledIssueDate(now = new Date()): string {
+  const { y, m, d, iso } = pacificToday(now);
+  if (iso <= '2026-12-10') return '2026-12-10';
   // Anchor at noon UTC so no daylight-saving shift can roll the date.
-  const today = new Date(Date.UTC(y, m - 1, d, 12, 0, 0));
-  const dow = today.getUTCDay(); // 0 Sun ... 4 Thu
-  const ahead = (4 - dow + 7) % 7;
-  today.setUTCDate(today.getUTCDate() + ahead);
-
-  return today.toISOString().slice(0, 10);
+  const today = Date.UTC(y, m - 1, d, 12, 0, 0);
+  const anchor = Date.UTC(2027, 0, 7, 12, 0, 0);
+  const day = 24 * 60 * 60 * 1000;
+  const steps = today <= anchor ? 0 : Math.ceil((today - anchor) / (14 * day));
+  return new Date(anchor + steps * 14 * day).toISOString().slice(0, 10);
 }
 
 function issueDateFor(now = new Date()): string {
+  const dates = issueDatesOnDisk();
+  if (dates.length === 0) return scheduledIssueDate(now);
   const { iso } = pacificToday(now);
-  const override = OVERRIDES.find((o) => iso >= o.from && iso <= o.to);
-  return override ? override.issue : upcomingThursdayPacific(now);
+  return dates.find((d) => d >= iso) ?? dates[dates.length - 1];
 }
 
 export async function GET(): Promise<NextResponse> {
