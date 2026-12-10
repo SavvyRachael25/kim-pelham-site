@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'How to Sell 5% Above Market Value: Staging + Pricing Framework | Kim Pelham',
-  description: 'Kim Pelham achieves a 102.3% sale-to-list ratio in Snohomish County using a three-phase staging framework and strategic pricing. Here\u2019s exactly how it works.',
+  title: "Home Staging and Pricing in Snohomish County | Kim Pelham",
+  description: "See how Kim Pelham prepares lived-in homes for photos, prices from nearby sales, and helps Snohomish County sellers compare offers.",
   openGraph: {
-    title: 'How to Sell 5% Above Market Value: The Staging + Pricing Framework That Gets Results in Snohomish County',
-    description: 'Kim Pelham achieves a 102.3% sale-to-list ratio in Snohomish County using a three-phase staging framework and strategic pricing. Here\u2019s exactly how it works.',
+    title: "The staging and pricing plan I use before a home goes on the market",
+    description: "See how Kim Pelham prepares lived-in homes for photos, prices from nearby sales, and helps Snohomish County sellers compare offers.",
     images: ['/images/hero-02-warm-kitchen.jpg'],
     type: 'article',
   },
@@ -22,31 +22,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             "@context": "https://schema.org",
             "@type": "FAQPage",
             "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "How much does home staging cost in Snohomish County?",
-                "acceptedAnswer": { "@type": "Answer", "text": "For occupied homes in Snohomish County, a professional staging consultation typically runs $200\u2013$400. Full occupied staging, where a stager works with your existing furniture and brings in accent pieces, ranges from $500\u2013$2,000 depending on home size. The return on investment is significant: NAR data shows staged homes sell for 1\u20135% more than unstaged homes, which on a $600,000 home means $6,000\u2013$30,000 in additional proceeds." }
-              },
-              {
-                "@type": "Question",
-                "name": "What is a good sale-to-list ratio in Snohomish County?",
-                "acceptedAnswer": { "@type": "Answer", "text": "The Snohomish County market average sale-to-list ratio hovers around 100.2%, meaning most homes sell very close to their asking price. A ratio above 101% indicates the home sold above list price, which typically means strong demand, competitive offers, and a well-executed pricing and presentation strategy. Kim Pelham\u2019s 102.3% average reflects consistent execution across staging, pricing, and marketing." }
-              },
-              {
-                "@type": "Question",
-                "name": "Does staging really help sell a home faster?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Yes. Staged homes sell measurably faster than unstaged homes. The National Association of Realtors reports that 81% of buyers\u2019 agents say staging makes it easier for buyers to visualize the property as their future home. Homes that are decluttered, neutralized, and properly furnished create an emotional connection that drives faster decisions and stronger offers. Kim Pelham has personally experienced this: one home that sat on the market for 69 days sold in 3 days after she staged it, for $5,000 more than the previous listing." }
-              },
-              {
-                "@type": "Question",
-                "name": "How does strategic pricing lead to a higher final sale price?",
-                "acceptedAnswer": { "@type": "Answer", "text": "When a home is priced at or slightly below its true market value, it attracts more buyers simultaneously. More buyers touring the same home in the same window creates competition. Competing buyers submit escalating offers, which drives the final price above asking. Homes priced above market see fewer showings, accumulate days on market, and ultimately sell for less. The goal of strategic pricing is not to leave money on the table but to create the competitive conditions that push price up." }
-              },
-              {
-                "@type": "Question",
-                "name": "How long does it take to stage a home before listing in Snohomish County?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Most occupied home staging in Snohomish County can be completed in one to two weeks. The timeline depends on how much decluttering is needed, whether furniture needs to be rearranged, and whether accent pieces need to be sourced. Kim Pelham typically begins the staging process 2\u20134 weeks before a home lists so that photography can be completed and the home is fully ready on day one." }
-              }
+              {"@type": "Question", "name": "How much does home staging cost?", "acceptedAnswer": {"@type": "Answer", "text": "Ask for a written estimate that says what is included. A consultation, arranging your existing furniture and renting furniture for a vacant home aren’t the same job."}},
+              {"@type": "Question", "name": "Can staging help buyers picture living in a home?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In the 2025 NAR staging survey, 83% of responding buyers’ agents said it helped. That isn’t a prediction for your particular home."}},
+              {"@type": "Question", "name": "How do you decide where to price a home?", "acceptedAnswer": {"@type": "Answer", "text": "Start with nearby comparable sales, then look at what buyers can choose from now. Condition and features matter, and so does which listings a buyer sees at their search limit."}},
+              {"@type": "Question", "name": "What should I compare when there’s more than one offer?", "acceptedAnswer": {"@type": "Answer", "text": "Put likely proceeds, credits, financing, inspection terms and closing dates side by side. The highest headline price might not be the best choice for you."}},
+              {"@type": "Question", "name": "Does every home need full staging?", "acceptedAnswer": {"@type": "Answer", "text": "No. I’d start by seeing what you already have. Clearing surfaces or moving a piece of furniture may be enough to help buyers understand the room."}},
             ]
           })
         }}

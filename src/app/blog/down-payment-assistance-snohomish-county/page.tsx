@@ -54,32 +54,20 @@ const styles = {
 };
 
 const faqs = [
-  {
-    question: 'Is there down payment assistance in Snohomish County?',
-    answer:
-      'Yes. Washington State Housing Finance Commission (WSHFC) programs work throughout the state, including all of Snohomish County. The main ones are the Home Advantage down payment assistance second mortgage, the need-based Opportunity program, and the Covenant Homeownership Program. Details and current terms live at wshfc.org.',
-  },
-  {
-    question: 'How does the WSHFC Home Advantage down payment loan work?',
-    answer:
-      'It is a second mortgage that covers down payment funds, paired with a Home Advantage first mortgage. It carries 0% interest and payments are deferred for 30 years, so it typically comes due when you sell, refinance, or pay off the home. Income limits and current terms are on wshfc.org and change periodically.',
-  },
-  {
-    question: 'What is the Covenant Homeownership Program in Washington?',
-    answer:
-      'A state program created in 2023 that provides down payment and closing cost assistance as a 0% interest loan for eligible first-time buyers who meet specific eligibility criteria tied to Washington’s history of racially restrictive housing covenants. A 2025 amendment allows loan forgiveness after five years in certain circumstances. Eligibility rules are specific, so check wshfc.org/covenant.',
-  },
-  {
-    question: 'Do I have to take a class to get down payment assistance?',
-    answer:
-      'Yes. WSHFC programs require completing a Commission-sponsored homebuyer education class before you buy. It is a real requirement, and honestly a useful few hours, especially for first-time buyers.',
-  },
-  {
-    question: 'Can down payment assistance be combined with seller concessions?',
-    answer:
-      'Often, yes, and this is where a broker earns their keep. Seller contributions toward closing costs can stack with assistance programs and can also buy down your interest rate. On one purchase I negotiated, a seller credit plus lender help bought the rate down substantially for a buyer who had started with almost nothing saved.',
-  },
+  { question: "Is there down payment assistance in Snohomish County?", answer: "Yes. Ask a participating lender about Home Advantage, House Key Opportunity and Covenant, and confirm the current rules with the Washington State Housing Finance Commission." },
+  { question: "How does standard Home Advantage assistance work?", answer: "The standard option uses a separate 0% loan with deferred payment of up to 30 years. It is paired with a Home Advantage first mortgage and may be due earlier, such as when you sell or refinance." },
+  { question: "How does the Covenant Homeownership Program work?", answer: "It provides a 0% loan to buyers who meet specific first-time buyer, income and family-history rules. Some borrowers may qualify for forgiveness after five years if additional requirements are met." },
+  { question: "Do I have to take a class?", answer: "Ask the participating lender which Commission-approved homebuyer class your program requires and when to take it." },
+  { question: "Can down payment assistance be combined with seller credits?", answer: "It depends on the loan, the assistance program and what the seller agrees to. Have the lender compare cash to close and show you in writing what each credit may cover." },
 ];
+
+const editorialStyles = {
+  paragraph: { fontFamily: 'var(--font-body)', fontSize: '1.125rem', color: 'var(--color-text)', lineHeight: 1.8, marginBottom: '24px' },
+  heading: { fontFamily: 'var(--font-heading)', fontSize: 'clamp(1.6rem, 4vw, 2rem)', fontWeight: 400, color: 'var(--color-forest)', margin: '48px 0 20px' },
+  list: { fontFamily: 'var(--font-body)', fontSize: '1.125rem', color: 'var(--color-text)', lineHeight: 1.8, marginBottom: '24px', paddingLeft: '1.5rem', listStyleType: 'revert' },
+  item: { marginBottom: '10px' },
+  link: { color: 'var(--color-forest)', textDecoration: 'underline', textUnderlineOffset: '3px' },
+};
 
 export default function DownPaymentAssistancePage() {
   return (
@@ -88,61 +76,61 @@ export default function DownPaymentAssistancePage() {
       <Nav />
       <main>
         <InnerHero
-          title="Down Payment Assistance in Snohomish County: What Actually Exists in 2026"
-          subtitle="By Kim Pelham · August 18, 2026 · 7 min read"
+          title="Down payment assistance in Snohomish County: where I’d start"
+          subtitle="By Kim Pelham · August 18, 2026 · 3 min read"
           image="/images/hero-03-porch-connection.jpg"
           imageAlt="A front porch of a Snohomish County home"
         />
 
         <article style={{ padding: '80px 20px', backgroundColor: '#fff' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <p style={{ ...styles.bodyP, fontWeight: 700 }}>
-              Years ago, a young father called me in a bad spot. His family had unexpectedly lost their housing, and he had about $2,000 to his name for a down payment and closing costs. A few months later he was holding keys to his own place. Not because of magic: because Washington has real down payment assistance programs, and because a good lender and a seller credit can stack on top of them. This post is the map I wish every renter in Snohomish County had.
+
+            <p style={editorialStyles.paragraph}>
+              If the monthly payment looks possible but the cash to close is what stops you, here are three programs I’d ask a lender about in Snohomish County.
             </p>
 
-            <h2 style={styles.h2}>The big one: WSHFC Home Advantage</h2>
-            <p style={styles.bodyP}>
-              The Washington State Housing Finance Commission (WSHFC) runs the state&apos;s main assistance programs, and they work everywhere in Snohomish County. Home Advantage pairs a first mortgage with a down payment assistance second mortgage at 0% interest, with payments deferred for 30 years. In practice, the assistance typically comes due when you sell or refinance, not out of your monthly budget. Income limits apply and terms change, so treat{' '}
-              <a href="https://wshfc.org/buyers/downpayment.htm" style={styles.link} target="_blank" rel="noopener noreferrer">
-                wshfc.org
-              </a>{' '}
-              as the source of truth.
+            <h2 style={editorialStyles.heading}>Home Advantage: Ask about the standard option</h2>
+
+            <p style={editorialStyles.paragraph}>
+              The Washington State Housing Finance Commission pairs a Home Advantage first mortgage with a separate loan to help with upfront costs. The standard assistance option has no interest and defers payment for up to 30 years. There’s generally no monthly payment on that second loan, but the balance doesn’t disappear. It can come due earlier, for example when you sell or refinance.
             </p>
 
-            <h2 style={styles.h2}>The need-based one: Opportunity</h2>
-            <p style={styles.bodyP}>
-              WSHFC&apos;s Opportunity program serves lower-income buyers with a smaller deferred second mortgage at a low rate, with eligibility based on income and need (veterans get a simplified path). It is the program that most often surprises people who assumed they earned too little to buy.
+            <p style={editorialStyles.paragraph}>
+              There are other Home Advantage options with different rules. Ask which version the lender is showing you and what happens to the balance if you move sooner than planned. <a href="https://heretohome.org/downpayment-assistance/" style={editorialStyles.link}>See the Commission’s assistance options</a>.
             </p>
 
-            <h2 style={styles.h2}>The newest one: Covenant Homeownership</h2>
-            <p style={styles.bodyP}>
-              Created by the state in 2023, the Covenant Homeownership Program provides down payment and closing cost help as a 0% interest loan for eligible first-time buyers, with eligibility criteria tied to Washington&apos;s documented history of racially restrictive housing covenants. A 2025 amendment added loan forgiveness after five years in certain circumstances. The eligibility rules are specific, so read{' '}
-              <a href="https://wshfc.org/covenant/" style={styles.link} target="_blank" rel="noopener noreferrer">
-                wshfc.org/covenant
-              </a>{' '}
-              or ask a participating lender whether you qualify.
+            <h2 style={editorialStyles.heading}>Opportunity: Ask which first mortgage goes with it</h2>
+
+            <p style={editorialStyles.paragraph}>
+              The Commission’s need-based Opportunity assistance is a separate deferred loan paired with a House Key Opportunity first mortgage. Income limits and other requirements apply. The Commission <a href="https://heretohome.org/blog/income-limit-changes-for-downpayment-assistance-habitat-clt-programs/" style={editorialStyles.link}>updated its limits in June 2026</a>. I’d have a participating lender pull the current Snohomish County figures for your household rather than rule yourself in or out based on an old number.
             </p>
 
-            <div style={styles.callout}>
-              <p style={{ ...styles.bodyP, marginBottom: 0 }}>
-                One requirement across WSHFC programs: a Commission-sponsored homebuyer education class, completed before you buy. Plan for it early; it is a few hours, not a few weeks.
-              </p>
-            </div>
+            <h2 style={editorialStyles.heading}>Covenant: A different kind of eligibility</h2>
 
-            <h2 style={styles.h2}>How the stack actually wins</h2>
-            <p style={styles.bodyP}>
-              Here is what people miss: assistance programs are one layer. Seller concessions are another, and they are negotiable, especially in a market where{' '}
-              <Link href="/blog/snohomish-county-inventory-jump-august-2026" style={styles.link}>
-                buyers have a third more homes to choose from
-              </Link>
-              . On that purchase I mentioned, we negotiated a seller contribution toward closing costs, the family stepped in with the down payment once a home was actually under contract, and the lender used the remaining credit to buy the interest rate down. Every layer mattered. The buyer who thinks assistance is the whole strategy leaves money on the table; the buyer whose broker negotiates all three layers gets a payment they can live with.
+            <p style={editorialStyles.paragraph}>
+              The <a href="https://heretohome.org/faqs-covenant/" style={editorialStyles.link}>Covenant Homeownership Program</a> offers eligible first-time buyers a 0% loan for down payment and closing costs. It was created in response to Washington’s history of housing discrimination. The program has specific requirements for income, first-time buyer status and family history. Some borrowers can qualify for forgiveness after five years if they meet additional conditions. Ask about those conditions up front rather than assuming the loan will be forgiven.
             </p>
-            <p style={styles.bodyP}>
-              If you are earlier in the process, start with{' '}
-              <Link href="/blog/buying-a-home-snohomish-county-steps" style={styles.link}>
-                my order-of-operations guide to buying in Snohomish County
-              </Link>
-              . And a plain-language disclaimer: I am a broker, not a lender. Program terms, limits, and availability change; confirm current details with WSHFC and a participating loan officer before you plan around them.
+
+            <p style={editorialStyles.paragraph}>
+              Ask which Commission-approved homebuyer class to take and when. I’d put that on the list before you start making offers.
+            </p>
+
+            <h2 style={editorialStyles.heading}>Ask for the cash-to-close number twice</h2>
+
+            <p style={editorialStyles.paragraph}>
+              Have the lender show you a standard loan and an assistance option side by side. For each one, I’d want to know the monthly payment, how much cash you’d need at closing, and when you’d have to repay the assistance.
+            </p>
+
+            <p style={editorialStyles.paragraph}>
+              A seller credit is something we may be able to negotiate separately. It can help with eligible costs, but your lender needs to confirm how much you can use.
+            </p>
+
+            <p style={editorialStyles.paragraph}>
+              If this is your first pass at the numbers, <Link href="/blog/buying-a-home-snohomish-county-steps" style={editorialStyles.link}>here’s the order I’d follow to buy a home in Snohomish County</Link>. If you’d rather talk it through, <Link href="/buyers" style={editorialStyles.link}>I can point you toward a lender who works with these programs</Link>. You don’t need the whole plan worked out before you call.
+            </p>
+
+            <p style={editorialStyles.paragraph}>
+              I’m a real estate broker, not a lender. Program rules and availability can change. Confirm current terms with the Commission and a participating lender before budgeting around these programs.
             </p>
 
             <div style={styles.ctaBox}>
@@ -150,7 +138,7 @@ export default function DownPaymentAssistancePage() {
                 Not sure what you could qualify for?
               </p>
               <p style={{ fontFamily: 'var(--font-body)', fontSize: '1rem', opacity: 0.85 }}>
-                I will connect you with lenders who actually work these programs, and I take a maximum of two active buyers at a time, so you get me at every step.
+                I can point you toward a lender who works with these programs and help you figure out what to ask.
               </p>
               <Link href="/buyers" style={styles.ctaButton}>
                 Start the conversation

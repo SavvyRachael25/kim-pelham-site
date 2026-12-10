@@ -2,10 +2,10 @@ import type { Metadata } from 'next';
 
 const URL = 'https://thepelhamgroupnw.com/blog/seattle-home-prices-dropping-what-it-means';
 const IMG = 'https://thepelhamgroupnw.com/images/blog-seattle-prices-2026-12.jpg';
-const HEADLINE = 'Seattle Leads the Nation in Home Price Declines: What Does That Mean for Snohomish County?';
-const TITLE = 'Seattle Leads the Nation in Home Price Declines: What It Means for Snohomish County | Kim Pelham';
+const HEADLINE = "Seattle home prices fell. What does that mean for Snohomish County?";
+const TITLE = "Seattle Home Prices and Snohomish County | Kim Pelham";
 const DESC =
-  "KUOW reported that Seattle's single-family home prices declined more over the past year than any other major city's. Broker Kim Pelham explains what is driving it, what the November 2026 NWMLS report shows for Snohomish County, and what buyers and sellers should be doing right now.";
+  "Kim Pelham breaks down November 2026 Snohomish County housing numbers and what more inventory means for local buyers and sellers.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: HEADLINE,
     description:
-      "Seattle leads the nation in home price declines. Broker Kim Pelham explains what it means for Snohomish County buyers and sellers.",
+      "Kim Pelham breaks down November 2026 Snohomish County housing numbers and what more inventory means for local buyers and sellers.",
     images: [{ url: IMG, width: 1200, height: 630, alt: "Kim Pelham by the water, with the words: Seattle's home prices are falling faster than anywhere else in the country. Strategy is needed for both buyers and sellers." }],
     type: 'article',
     url: URL,
@@ -37,8 +37,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Seattle Leads the Nation in Home Price Declines',
-    description: 'Kim Pelham explains what it means for Snohomish County buyers and sellers.',
+    title: "Seattle home prices fell. What does that mean for Snohomish County?",
+    description: "Kim Pelham breaks down November 2026 Snohomish County housing numbers and what more inventory means for local buyers and sellers.",
     images: [IMG],
   },
   alternates: { canonical: URL },

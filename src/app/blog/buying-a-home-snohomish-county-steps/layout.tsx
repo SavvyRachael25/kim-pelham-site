@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
-const TITLE = 'Buying a Home in Snohomish County: The Real Order of Operations | Kim Pelham';
+const TITLE = "How to Buy a Home in Snohomish County: 6 Practical Steps";
 const DESC =
-  'The order of operations for buying a home in Snohomish County in 2026, from broker Kim Pelham: real budget first, pre-approval before touring, an agent who caps their client load, offer strategy in a higher-inventory market, and what actually happens between accepted offer and keys.';
+  "Buying a home in Snohomish County? See how to set a budget, get preapproved, tour homes, make an offer, and get from acceptance to keys.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -17,9 +17,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Kim Pelham', url: 'https://thepelhamgroupnw.com/about' }],
   openGraph: {
-    title: 'Buying a Home in Snohomish County: The Real Order of Operations',
+    title: "Buying a home in Snohomish County: six steps, in the order I’d do them",
     description:
-      'Budget, pre-approval, agent, search, offer, close. The order matters more than the checklist.',
+      "Buying a home in Snohomish County? See how to set a budget, get preapproved, tour homes, make an offer, and get from acceptance to keys.",
     images: [
       {
         url: 'https://thepelhamgroupnw.com/images/lifestyle-01-farmers-market.jpg',

@@ -34,10 +34,10 @@ const SITE = 'https://thepelhamgroupnw.com';
 const blogPosts: BlogPost[] = [
   {
     id: '32',
-    title: 'Seattle Leads the Nation in Home Price Declines: What Does That Mean for Snohomish County?',
+    title: "Seattle home prices fell. What does that mean for Snohomish County?",
     slug: 'seattle-home-prices-dropping-what-it-means',
     excerpt:
-      'Seattle\u2019s single-family prices declined more than any other major city\u2019s. Kim Pelham explains what is driving it, what the November NWMLS report shows for Snohomish County, and what buyers and sellers should do now.',
+      "Kim Pelham breaks down November 2026 Snohomish County housing numbers and what more inventory means for local buyers and sellers.",
     date: '2026-12-03',
     category: 'Market Updates',
     image: '/images/hero-01-aerial-neighborhood.jpg',
@@ -46,10 +46,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '31',
-    title: 'Can I Take Over the Seller\u2019s Mortgage?',
+    title: "Can I take over the seller’s mortgage in Washington?",
     slug: 'assumable-mortgage-washington',
     excerpt:
-      'Rates are 7.28%. An assumable loan lets you take over the rate the seller already has, sometimes 3% or lower. FHA, VA and USDA loans can be assumed. Conventional ones cannot. Here is the math, the equity gap that stops most of them, and the VA detail that has to come up early.',
+      "See which seller mortgages may qualify for assumption, how to cover the seller’s equity, and what to ask before you make an offer.",
     date: '2026-10-01',
     category: 'Buyer Guide',
     image: '/images/kim-with-client-on-couch.jpg',
@@ -154,10 +154,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '22',
-    title: 'Down Payment Assistance in Snohomish County: What Actually Exists in 2026',
+    title: "Down payment assistance in Snohomish County: where I’d start",
     slug: 'down-payment-assistance-snohomish-county',
     excerpt:
-      'WSHFC Home Advantage, the Opportunity program, and the Covenant Homeownership Program, explained in plain English, plus the true story of a buyer who started with $2,000 and ended with keys.',
+      "A plain-English look at Washington’s Home Advantage, Opportunity, and Covenant programs, with questions to ask a lender about closing costs.",
     date: '2026-08-18',
     category: 'Buyer Guide',
     image: '/images/hero-03-porch-connection.jpg',
@@ -190,10 +190,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '19',
-    title: 'Buying a Home in Snohomish County: The Real Order of Operations',
+    title: "Buying a home in Snohomish County: six steps, in the order I’d do them",
     slug: 'buying-a-home-snohomish-county-steps',
     excerpt:
-      'Every checklist has the same six items; the order is the strategy. Real budget, pre-approval before touring, an agent with room on their plate, and offer terms tuned to a market where buyers finally have choices again.',
+      "Buying a home in Snohomish County? See how to set a budget, get preapproved, tour homes, make an offer, and get from acceptance to keys.",
     date: '2026-08-18',
     category: 'Buyer Guide',
     image: '/images/lifestyle-01-farmers-market.jpg',
@@ -238,10 +238,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '15',
-    title: 'Should You Renovate Before Selling Your Snohomish County Home? A 2026 ROI Reality Check',
+    title: "Should you renovate before selling your Snohomish County home?",
     slug: 'pre-sale-renovation-roi-snohomish-2026',
     excerpt:
-      'The 2024 Cost vs Value Report shows which pre-sale improvements actually recoup their cost (garage doors at 194%) and which lose money (upscale kitchens at 38%). A Snohomish County broker breaks down which updates to make, which to skip, and how the concierge plan handles the financing.',
+      "Before you remodel, see which repairs and updates may be worth doing, what to leave alone, and how to set a realistic pre-sale budget.",
     date: '2026-06-09',
     category: 'Seller Strategy',
     image: '/images/hero-02-warm-kitchen.jpg',
@@ -394,10 +394,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '5',
-    title: 'How to Sell 5% Above Market Value in Snohomish County',
+    title: "The staging and pricing plan I use before a home goes on the market",
     slug: 'sell-above-market-value',
     excerpt:
-      'My 102.3% sale-to-list ratio is not luck. It is the result of a specific staging and pricing framework applied to every listing. Here is how it works.',
+      "See how Kim Pelham prepares lived-in homes for photos, prices from nearby sales, and helps Snohomish County sellers compare offers.",
     date: '2026-04-17',
     category: 'Seller Strategy',
     image: '/images/property-02-mill-creek-home.jpg',
@@ -406,10 +406,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '1',
-    title: 'The First 72 Hours: Why They Make or Break Your Home Sale',
+    title: "What to do in the first 72 hours after listing your home",
     slug: 'first-72-hours',
     excerpt:
-      'The first three days after listing are the highest-value hours of your entire sale. Here is how to make sure yours count.',
+      "A practical first-three-days plan for Snohomish County sellers: prepare before listing, make showings easy, and know how to read early feedback.",
     date: '2026-03-15',
     category: 'Seller Strategy',
     image: '/images/hero-03-porch-connection.jpg',

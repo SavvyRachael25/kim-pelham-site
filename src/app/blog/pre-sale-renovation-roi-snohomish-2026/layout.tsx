@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Should You Renovate Before Selling? A 2026 ROI Check | Kim Pelham',
-  description: 'Most Snohomish County sellers do not need a kitchen remodel. They need four targeted updates that pay back at closing: paint, lighting, flooring, and staging.',
+  title: "Should You Renovate Before Selling? | Snohomish County",
+  description: "Before you remodel, see which repairs and updates may be worth doing, what to leave alone, and how to set a realistic pre-sale budget.",
   openGraph: {
-    title: 'Should You Renovate Before Selling Your Snohomish County Home?',
-    description: 'Most Snohomish County sellers do not need a kitchen remodel. They need four targeted updates that pay back at closing: paint, lighting, flooring, and staging.',
+    title: "Should you renovate before selling your Snohomish County home?",
+    description: "Before you remodel, see which repairs and updates may be worth doing, what to leave alone, and how to set a realistic pre-sale budget.",
     type: 'article',
   },
   alternates: { canonical: 'https://thepelhamgroupnw.com/blog/pre-sale-renovation-roi-snohomish-2026' },

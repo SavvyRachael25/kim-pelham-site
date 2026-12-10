@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
-const TITLE = 'Down Payment Assistance in Snohomish County: What Actually Exists in 2026 | Kim Pelham';
+const TITLE = "Down Payment Assistance in Snohomish County | Kim Pelham";
 const DESC =
-  'Washington State down payment assistance in 2026, explained by Snohomish County broker Kim Pelham: WSHFC Home Advantage, the Opportunity program, and the Covenant Homeownership Program, plus the homebuyer education requirement and how a buyer with $2,000 once became a homeowner.';
+  "A plain-English look at Washington’s Home Advantage, Opportunity, and Covenant programs, with questions to ask a lender about closing costs.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -18,9 +18,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Kim Pelham', url: 'https://thepelhamgroupnw.com/about' }],
   openGraph: {
-    title: 'Down Payment Assistance in Snohomish County: What Actually Exists in 2026',
+    title: "Down payment assistance in Snohomish County: where I’d start",
     description:
-      'The real Washington DPA programs, who qualifies, and the story of a buyer who started with $2,000.',
+      "A plain-English look at Washington’s Home Advantage, Opportunity, and Covenant programs, with questions to ask a lender about closing costs.",
     images: [
       {
         url: 'https://thepelhamgroupnw.com/images/hero-03-porch-connection.jpg',

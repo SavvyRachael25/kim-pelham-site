@@ -54,32 +54,20 @@ const styles = {
 };
 
 const faqs = [
-  {
-    question: 'Do I need 20% down to buy a home in Snohomish County?',
-    answer:
-      'No. Twenty percent avoids mortgage insurance, but conventional loans go far lower, FHA lower still, and Washington runs real down payment assistance programs through WSHFC. What you need is a real number from a lender, not a rule of thumb from the internet.',
-  },
-  {
-    question: 'Should I get pre-approved before looking at homes?',
-    answer:
-      'Yes, and before falling in love with anything. Pre-approval tells you your actual budget, signals sellers that your offer is real, and in a competitive moment it is the difference between your offer being read and being set aside. Most listing agents expect it.',
-  },
-  {
-    question: 'How long does it take to buy a house in Washington?',
-    answer:
-      'Once your offer is accepted, a financed purchase typically closes in roughly 30 to 45 days depending on loan type and terms. The search itself is the variable: in the current Snohomish County market, with inventory up sharply year over year, buyers finally have time to compare rather than sprint.',
-  },
-  {
-    question: 'What happens after my offer is accepted?',
-    answer:
-      'Earnest money gets deposited, inspections happen on the contingency timeline in your offer, the lender orders an appraisal, and escrow coordinates title and closing paperwork. You do a final walkthrough near closing, sign, fund, and record. Then keys. A good agent runs this timeline so nothing expires quietly.',
-  },
-  {
-    question: 'Why does Kim Pelham only take two active buyers at a time?',
-    answer:
-      'Because searching for a home is a contact sport, and you deserve your broker in person at every walk-through, answering the phone when the listing you love hits the market. Two families get all of me; ten would get a scheduling app.',
-  },
+  { question: "Do I need 20% down to buy a home?", answer: "Not necessarily. A lender can compare the monthly payment, cash to close and mortgage insurance for different down payments, and tell you whether assistance is an option." },
+  { question: "When should I get preapproved?", answer: "Talk to lenders before touring seriously. A preapproval helps you know what may be available, but it isn’t a guarantee or a reason to raise your budget." },
+  { question: "How long does it take to get the keys?", answer: "A financed purchase might take 30 to 45 days from acceptance. That’s a planning estimate. Confirm timing, recording and possession with your lender, escrow and your contract." },
+  { question: "What do I do after my offer is accepted?", answer: "Put the deposit and inspection deadlines on your calendar. Your lender and escrow will guide you through the loan, title and closing. Plan for a final walkthrough." },
+  { question: "What should I ask a buyer’s agent before I sign?", answer: "Ask who handles showings and calls, how fees work, and how the agreement works if you decide to stop looking." },
 ];
+
+const editorialStyles = {
+  paragraph: { fontFamily: 'var(--font-body)', fontSize: '1.125rem', color: 'var(--color-text)', lineHeight: 1.8, marginBottom: '24px' },
+  heading: { fontFamily: 'var(--font-heading)', fontSize: 'clamp(1.6rem, 4vw, 2rem)', fontWeight: 400, color: 'var(--color-forest)', margin: '48px 0 20px' },
+  list: { fontFamily: 'var(--font-body)', fontSize: '1.125rem', color: 'var(--color-text)', lineHeight: 1.8, marginBottom: '24px', paddingLeft: '1.5rem', listStyleType: 'revert' },
+  item: { marginBottom: '10px' },
+  link: { color: 'var(--color-forest)', textDecoration: 'underline', textUnderlineOffset: '3px' },
+};
 
 export default function BuyingStepsPage() {
   return (
@@ -88,76 +76,93 @@ export default function BuyingStepsPage() {
       <Nav />
       <main>
         <InnerHero
-          title="Buying a Home in Snohomish County: The Real Order of Operations"
-          subtitle="By Kim Pelham · August 18, 2026 · 8 min read"
+          title="Buying a home in Snohomish County: six steps, in the order I’d do them"
+          subtitle="By Kim Pelham · August 18, 2026 · 4 min read"
           image="/images/lifestyle-01-farmers-market.jpg"
           imageAlt="A Snohomish County farmers market on a summer morning"
         />
 
         <article style={{ padding: '80px 20px', backgroundColor: '#fff' }}>
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-            <p style={{ ...styles.bodyP, fontWeight: 700 }}>
-              Every home-buying checklist has the same six items. What the checklists never tell you is that the order is the strategy. Buyers who tour first and finance later fall in love with homes they cannot win. Buyers who run the steps in the right order walk into every showing already knowing their number. Here is the order, tuned to how Snohomish County actually works in 2026.
+
+            <p style={editorialStyles.paragraph}>
+              Before you open another listing, sit down with a regular month of expenses. The payment that works on paper may feel different when childcare, groceries and the truck payment come out in the same week. I’d rather we figure that out at your kitchen table than after you’ve found a house you love.
             </p>
 
-            <h2 style={styles.h2}>Step 1: Your real budget, before anyone else&apos;s opinion</h2>
-            <p style={styles.bodyP}>
-              Start with your monthly life, not a purchase price. What payment fits alongside the childcare, the truck, the retirement contributions you refuse to skip? Lenders will look at your income, your debts, and your savings; you should look at your actual Tuesday. Check your credit report early and fix what is wrong on it, because your score prices your loan. And know that down payments are more flexible than folklore says; if savings are the obstacle,{' '}
-              <Link href="/blog/down-payment-assistance-snohomish-county" style={styles.link}>
-                Washington&apos;s assistance programs
-              </Link>{' '}
-              are real and I have watched them turn renters into owners.
+            <p style={editorialStyles.paragraph}>
+              Here’s the order I’d follow, whether you’re buying your first place or it’s been a while.
             </p>
 
-            <h2 style={styles.h2}>Step 2: Pre-approval, before touring, always</h2>
-            <p style={styles.bodyP}>
-              Talk to a lender before you tour anything you could love. Pre-approval turns your budget from a guess into a letter, and sellers treat offers with letters differently. It also surfaces problems while they are cheap to fix, months before they can cost you a house.
+            <h2 style={editorialStyles.heading}>1. Pick a payment you can live with</h2>
+
+            <p style={editorialStyles.paragraph}>
+              Think about what you want left after the bills. Then work backward to a home price. The mortgage is only part of it. Ask your lender to factor in taxes, insurance, association dues if there are any, and cash to close. Set something aside for repairs, too. A roof won’t wait just because you spent your savings moving in.
             </p>
 
-            <h2 style={styles.h2}>Step 3: Choose your agent like it matters, because it does</h2>
-            <p style={styles.bodyP}>
-              Interview like you are hiring, because you are. Ask how many clients they carry (I cap active buyers at two, so my buyers get me in person at every showing), how they write winning offers, and how they will tell you a house is wrong for you even when it would be an easy commission. A buyer&apos;s agent who never talks you out of anything is a salesperson, not an advisor.
+            <p style={editorialStyles.paragraph}>
+              Check your credit report early so there’s time to fix errors. If the down payment is the part keeping you from starting, you don’t automatically need 20%. Ask about loan options, mortgage insurance and <Link href="/blog/down-payment-assistance-snohomish-county" style={editorialStyles.link}>down payment assistance</Link> before you decide it’s out of reach.
             </p>
 
-            <h2 style={styles.h2}>Step 4: Search with this market&apos;s rules, not 2021&apos;s</h2>
-            <p style={styles.bodyP}>
-              Snohomish County inventory was up 36.6% year over year in July, and average days on market stretched to 28. Translation: you can breathe. Compare homes, revisit favorites, and look hard at listings sitting past three weeks, where negotiating room lives. The full market picture is in{' '}
-              <Link href="/blog/snohomish-county-inventory-jump-august-2026" style={styles.link}>
-                my inventory-jump post
-              </Link>
-              , and my{' '}
-              <Link href="/blog/everett-neighborhoods-buyers-guide" style={styles.link}>
-                Everett neighborhoods guide
-              </Link>{' '}
-              covers where to point the search.
+            <h2 style={editorialStyles.heading}>2. Talk to lenders before you tour seriously</h2>
+
+            <p style={editorialStyles.paragraph}>
+              A <a href="https://www.consumerfinance.gov/owning-a-home/explore/get-a-preapproval-letter/" style={editorialStyles.link}>preapproval letter</a> gives a seller a reason to believe you can finance the purchase. It’s also a good way to find out what a lender still needs from you. It isn’t a guarantee or a reason to raise your budget.
             </p>
 
-            <h2 style={styles.h2}>Step 5: The offer is terms, not just price</h2>
-            <p style={styles.bodyP}>
-              Sellers weigh the whole offer: earnest money, financing strength, closing date, contingencies. In today&apos;s market you can usually keep your inspection contingency, and you should want to. A well-built offer at an honest price beats a reckless one at a flashy price, especially when the listing broker is comparing likelihood-to-close across a spreadsheet, which is exactly{' '}
-              <Link href="/blog/buyer-love-letters-fair-housing-snohomish" style={styles.link}>
-                how the good ones do it
-              </Link>
-              .
+            <p style={editorialStyles.paragraph}>
+              When comparing lenders, ask for the same price and down payment. Then look at the full payment and the cash you’d need to bring, not just the rate someone put in the biggest type.
             </p>
 
-            <h2 style={styles.h2}>Step 6: Accepted offer to keys</h2>
-            <p style={styles.bodyP}>
-              Under contract, the clock starts: earnest money deposits, the inspection happens inside its contingency window, the appraisal comes back, and escrow assembles the closing. You will do a final walkthrough, sign with a notary, and fund. Then the county records, and the keys are yours. My job in this stretch is keeping every deadline loud, because contingency dates do not send reminders.
+            <h2 style={editorialStyles.heading}>3. Find out who’ll actually be there with you</h2>
+
+            <p style={editorialStyles.paragraph}>
+              Ask your agent who handles showings, who answers when you call, and what happens when you like a place they think is wrong for you. Get the fees and terms clear before you sign an agreement.
             </p>
 
-            <div style={styles.callout}>
-              <p style={{ ...styles.bodyP, marginBottom: 0 }}>
-                The whole game in one sentence: know your number before you fall in love, and bring an agent with enough room on their plate to fight for you. Everything else is paperwork with deadlines.
-              </p>
-            </div>
+            <p style={editorialStyles.paragraph}>
+              A lot of people need to see homes in the evenings or on weekends. I want to be the person standing there with you when it’s time to look at the crawl space and ask a few more questions.
+            </p>
+
+            <h2 style={editorialStyles.heading}>4. Compare the houses, not just the listings</h2>
+
+            <p style={editorialStyles.paragraph}>
+              A place in Everett with a shorter commute and work to do might suit you better than a house farther out that doesn’t need much. Drive the route when you’d actually be using it. Ask about what was repaired, what’s included, and the costs you won’t see in the photos.
+            </p>
+
+            <p style={editorialStyles.paragraph}>
+              <a href="https://www.nwmls.com/market-snapshot-november-2026/" style={editorialStyles.link}>NWMLS reported 52.3% more active listings in Snohomish County in November 2026 than a year earlier</a>. That’s a countywide snapshot. I’d look at similar sales and how long the particular home has been listed before deciding how much room we have.
+            </p>
+
+            <h2 style={editorialStyles.heading}>5. Put the whole offer together</h2>
+
+            <p style={editorialStyles.paragraph}>
+              A seller will look at price, financing, closing date, earnest money and conditions. Earnest money is the deposit you agree to put down under the contract. A contingency is a condition that can give you options if something doesn’t go as expected. We’ll go through when the deposit is due and what you could risk by giving up a protection.
+            </p>
+
+            <p style={editorialStyles.paragraph}>
+              I like buyers to have time to inspect when the deal allows it. An offer that feels good on the day you sign should still feel good after you’ve had a closer look.
+            </p>
+
+            <h2 style={editorialStyles.heading}>6. Keep track of the dates from acceptance to keys</h2>
+
+            <p style={editorialStyles.paragraph}>
+              Once the offer is accepted, put the deposit and inspection deadlines on your calendar. Your lender may order an appraisal and finish reviewing the loan. Escrow coordinates title, paperwork and the money. Near the end, you’ll do a final walkthrough, review the <a href="https://www.consumerfinance.gov/owning-a-home/close/review-documents-before-closing/" style={editorialStyles.link}>closing documents</a> and sign. We’ll confirm when the sale records and when the contract says you get the keys.
+            </p>
+
+            <p style={editorialStyles.paragraph}>
+              A financed purchase might take around 30 to 45 days after acceptance. That’s a planning estimate. We’ll set a timeline with your lender and escrow before it goes in the offer.
+            </p>
+
+            <p style={editorialStyles.paragraph}>
+              If you’re still at step one, you don’t need to be ready to buy to ask a question. <Link href="/buyers" style={editorialStyles.link}>Here’s how I work with buyers</Link>.
+            </p>
 
             <div style={styles.ctaBox}>
               <p style={{ fontFamily: 'var(--font-heading)', fontSize: '1.6rem', marginBottom: '8px' }}>
                 Ready to start, or just ready to ask questions?
               </p>
               <p style={{ fontFamily: 'var(--font-body)', fontSize: '1rem', opacity: 0.85 }}>
-                I take a maximum of two active buyers at a time. If I have room, you get all of me. If I do not, I will tell you honestly and put you first in line.
+                If you’re working out whether now is the right time, I’m happy to talk through where to start.
               </p>
               <Link href="/buyers" style={styles.ctaButton}>
                 See how I work with buyers
