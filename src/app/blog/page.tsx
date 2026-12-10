@@ -34,15 +34,15 @@ const SITE = 'https://thepelhamgroupnw.com';
 const blogPosts: BlogPost[] = [
   {
     id: '32',
-    title: 'Seattle Has the Fastest Dropping Home Prices in the Country, and This Is What It Means for Your House',
+    title: 'Seattle Leads the Nation in Home Price Declines: What Does That Mean for Snohomish County?',
     slug: 'seattle-home-prices-dropping-what-it-means',
     excerpt:
-      'KUOW reported that Seattle\u2019s single-family prices dropped further than any other major city\u2019s. Kim Pelham explains what the report says, what it does not say about Snohomish County, and what it means if you are buying or thinking of selling this spring.',
+      'Seattle\u2019s single-family prices declined more than any other major city\u2019s. Kim Pelham explains what is driving it, what the November NWMLS report shows for Snohomish County, and what buyers and sellers should do now.',
     date: '2026-12-03',
     category: 'Market Updates',
     image: '/images/hero-01-aerial-neighborhood.jpg',
     imageAlt: 'An aerial view of a residential neighborhood at sunset',
-    readTime: 5,
+    readTime: 7,
   },
   {
     id: '31',

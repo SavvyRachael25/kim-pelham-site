@@ -2,10 +2,10 @@ import type { Metadata } from 'next';
 
 const URL = 'https://thepelhamgroupnw.com/blog/seattle-home-prices-dropping-what-it-means';
 const IMG = 'https://thepelhamgroupnw.com/images/blog-seattle-prices-2026-12.jpg';
-const HEADLINE = 'Seattle Has the Fastest Dropping Home Prices in the Country, and This Is What It Means for Your House';
-const TITLE = 'Seattle Home Prices Dropping Fastest in the Country: What It Means | Kim Pelham';
+const HEADLINE = 'Seattle Leads the Nation in Home Price Declines: What Does That Mean for Snohomish County?';
+const TITLE = 'Seattle Leads the Nation in Home Price Declines: What It Means for Snohomish County | Kim Pelham';
 const DESC =
-  "KUOW reported on November 27, 2026 that Seattle's single-family home prices dropped further than any other major city's, and that Washington came in first among all 50 states for price drops. Broker Kim Pelham explains what the report says, what it does not say about Snohomish County, and what it means if you are buying or thinking of selling this spring.";
+  "KUOW reported that Seattle's single-family home prices declined more over the past year than any other major city's. Broker Kim Pelham explains what is driving it, what the November 2026 NWMLS report shows for Snohomish County, and what buyers and sellers should be doing right now.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -23,22 +23,22 @@ export const metadata: Metadata = {
   openGraph: {
     title: HEADLINE,
     description:
-      "Seattle's single-family prices dropped further than any other major city's. Broker Kim Pelham explains what that means for buyers, for sellers, and for Snohomish County.",
-    images: [{ url: IMG, width: 1200, height: 630, alt: "Kim Pelham by the water, with the words: Seattle's home prices are falling faster than anywhere else in the country. I wrote down what that means for your house." }],
+      "Seattle leads the nation in home price declines. Broker Kim Pelham explains what it means for Snohomish County buyers and sellers.",
+    images: [{ url: IMG, width: 1200, height: 630, alt: "Kim Pelham by the water, with the words: Seattle's home prices are falling faster than anywhere else in the country. Strategy is needed for both buyers and sellers." }],
     type: 'article',
     url: URL,
     siteName: 'The Pelham Group NW',
     locale: 'en_US',
     publishedTime: '2026-12-03T08:00:00-08:00',
-    modifiedTime: '2026-12-03T08:00:00-08:00',
+    modifiedTime: '2026-12-09T15:00:00-08:00',
     authors: ['Kim Pelham'],
     section: 'Market Updates',
     tags: ['Seattle', 'home prices', 'Snohomish County', 'December 2026', 'Kim Pelham', 'market update'],
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Seattle's Home Prices Dropped Further Than Any Other Major City",
-    description: "Kim Pelham explains what it means if you are buying or thinking of selling this spring.",
+    title: 'Seattle Leads the Nation in Home Price Declines',
+    description: 'Kim Pelham explains what it means for Snohomish County buyers and sellers.',
     images: [IMG],
   },
   alternates: { canonical: URL },
@@ -58,7 +58,7 @@ export default function SeattleHomePricesDroppingLayout({ children }: { children
     description: DESC,
     image: { '@type': 'ImageObject', url: IMG, width: 1200, height: 630 },
     datePublished: '2026-12-03T08:00:00-08:00',
-    dateModified: '2026-12-03T08:00:00-08:00',
+    dateModified: '2026-12-09T15:00:00-08:00',
     author: {
       '@type': 'Person',
       '@id': 'https://thepelhamgroupnw.com/#kim',
@@ -84,6 +84,12 @@ export default function SeattleHomePricesDroppingLayout({ children }: { children
         name: "Seattle area has nation's fastest dropping home prices, report says",
         url: 'https://www.kuow.org/economy/2026-11-27/seattle-area-has-nations-fastest-dropping-home-prices-report-says',
         datePublished: '2026-11-27',
+      },
+      {
+        '@type': 'CreativeWork',
+        name: 'Northwest MLS Market Snapshot, November 2026',
+        url: 'https://www.nwmls.com/market-snapshot-november-2026/',
+        datePublished: '2026-12-03',
       },
     ],
     about: [
