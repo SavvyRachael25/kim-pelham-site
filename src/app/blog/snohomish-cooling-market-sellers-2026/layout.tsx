@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'The Snohomish County Cooling Market in 2026 | Kim Pelham',
-  description: "Snohomish County in 2026 is cooler than 2021, but it is not a buyer's market and not a crash. What rising inventory actually means for sellers, from 14 years of cycles.",
+  title: "Selling a Home in a Cooling Snohomish County Market",
+  description: "A June 2026 market look at Everett, Mill Creek and Bothell, with practical advice on fixing, staging and pricing a home.",
   openGraph: {
-    title: 'The Snohomish County Cooling Market in 2026',
-    description: "Snohomish County in 2026 is cooler than 2021, but it is not a buyer's market and not a crash. What rising inventory actually means for sellers, from 14 years of cycles.",
+    title: "Selling in Snohomish County when the market cools",
+    description: "A June 2026 market look at Everett, Mill Creek and Bothell, with practical advice on fixing, staging and pricing a home.",
     type: 'article',
   },
   alternates: { canonical: 'https://thepelhamgroupnw.com/blog/snohomish-cooling-market-sellers-2026' },

@@ -1,13 +1,13 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Sell Your Home in Snohomish County | 102.3% Sale-to-List Ratio',
+  title: 'Selling a Home in Snohomish County | Kim Pelham',
   description:
-    "Kim Pelham's 6-step selling system consistently achieves 102.3% sale-to-list ratio vs. the 100.2% NWMLS market average. Serving Everett, Bothell, Mill Creek & more.",
+    "Get a plan for pricing, repairs, staging and listing your Snohomish County home with Kim Pelham.",
   openGraph: {
-    title: 'Sell Your Home in Snohomish County | 102.3% Sale-to-List Ratio',
+    title: 'Selling a Home in Snohomish County | Kim Pelham',
     description:
-      "Kim Pelham's 6-step selling system consistently achieves 102.3% sale-to-list ratio vs. the 100.2% NWMLS market average. Serving Everett, Bothell, Mill Creek & more.",
+      "Get a plan for pricing, repairs, staging and listing your Snohomish County home with Kim Pelham.",
     images: ['/images/kim-headshot-msh.jpg'],
     type: 'website',
   },

@@ -37,7 +37,7 @@ export default function ContactPage() {
       <main>
         <InnerHero
           title="Get in Touch"
-          subtitle="Your real estate goals matter"
+          subtitle="Tell me what you’re thinking about, even if it’s months away."
           image="/images/lifestyle-01-farmers-market.jpg"
           imageAlt="Local community in Snohomish County"
         />
@@ -207,7 +207,7 @@ export default function ContactPage() {
                     lineHeight: 1.5,
                   }}
                 >
-                  My direct line. Voicemail goes to my pocket if I&rsquo;m showing &mdash; I&rsquo;ll call you back the same day.
+                  This is my direct line. If I’m out showing a home, leave me a message and tell me the best time to call you back.
                 </div>
               </a>
 

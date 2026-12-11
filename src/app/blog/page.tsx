@@ -58,10 +58,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '30',
-    title: 'Can You Sell Your House Yourself in Washington?',
+    title: "Can you sell your own house in Washington? Here's what I'd compare",
     slug: 'sell-your-house-yourself-washington',
     excerpt:
-      'Yes, and I will help you do it. But Zillow will not list a for sale by owner in Washington any more, and that is most of your buyers. Here is what I can do instead, what it costs, and what usually happens.',
+      "Thinking about selling without an agent? Compare the work, costs and possible help you’ll need before deciding to list your Washington home yourself.",
     date: '2026-09-29',
     category: 'Seller Strategy',
     image: '/images/kim-with-client-on-couch.jpg',
@@ -70,10 +70,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '29',
-    title: 'The Daily Herald: "Everett-based broker to host TV show about SnoCo"',
+    title: "The Daily Herald wrote about my new Snohomish County show",
     slug: 'daily-herald-american-dream-tv-host',
     excerpt:
-      'The Daily Herald wrote a story about me this morning. I was chosen to host the Snohomish County edition of The American Dream TV. We will be filming in October, starting with 100+ Women Who Care, and I would love to have your nominations.',
+      "Kim Pelham shares how she got to tell Snohomish County stories on The American Dream TV and invites neighbors to nominate a story.",
     date: '2026-09-19',
     category: 'Community Spotlight',
     image: '/images/kim-by-water.jpg',
@@ -82,10 +82,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '28',
-    title: "Snohomish County Has 39% More Homes for Sale. Is It a Buyer's Market Yet?",
+    title: "More homes for sale in Snohomish County. Was it a buyer’s market?",
     slug: 'snohomish-county-buyers-market-september-2026',
     excerpt:
-      "August inventory up 39.3% year over year, the second biggest jump in the NWMLS, while regional sales fell 7.6% and the county median held at $724,500. Why that is balanced and leaning toward buyers rather than a buyer's market, what 7% rates have to do with it, and what changes for each side now.",
+      "Kim Pelham explains what August 2026 inventory and sales figures meant for buyers and sellers in Snohomish County.",
     date: '2026-09-15',
     category: 'Market Updates',
     image: '/images/neighborhood-lake-stevens-aerial.jpg',
@@ -94,10 +94,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '27',
-    title: 'Living in Everett, WA: A Home Buyer\u2019s Guide',
+    title: "Thinking About Living in Everett? Start With Your Everyday Route",
     slug: 'living-in-everett-wa',
     excerpt:
-      'What it is actually like to buy in Everett: market numbers with dates attached and what they do and do not mean, housing types, transit and the Sounder commute, parks and waterfront, schools, and the property-level questions to investigate before you make an offer.',
+      "Compare Everett homes by commute, transit, waterfront access, parks and the things you need close by on an ordinary day.",
     date: '2026-08-30',
     category: 'Buyer Guide',
     image: '/images/neighborhood-01-everett-marina.jpg',
@@ -106,10 +106,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '26',
-    title: 'Living in a Staged Home: Simple Habits That Keep It Show-Ready',
+    title: "How to Live in a Staged Home Without Cleaning It All Day",
     slug: 'living-in-a-staged-home',
     excerpt:
-      'Keeping your home show-ready while you live in it does not mean constantly cleaning. The room-by-room 30-second habits that keep a staged home ready for any showing, plus the final walk-through checklist Kim gives every seller.',
+      "A realistic room-by-room routine for keeping your home ready for showings while you’re still living in it.",
     date: '2026-08-20',
     category: 'Seller Strategy',
     image: '/images/mukilteo-04-great-room.jpg',
@@ -118,10 +118,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '25',
-    title: 'Nine Years of Staging Homes People Still Live In',
+    title: "What Nine Years of Staging Lived-In Homes Taught Me",
     slug: 'staging-occupied-homes-nine-years',
     excerpt:
-      'Most staging companies refuse homes with kids and dogs still in them. Kim built her staging practice around exactly those homes. The psychology, the process, and the $1,200 stage that returned $5,000 on her very first project in 2017.',
+      "Kim shares how she stages a house while the owners still live there, what sellers can keep and how she plans for showings.",
     date: '2026-08-18',
     category: 'Seller Strategy',
     image: '/images/hero-02-warm-kitchen.jpg',
@@ -130,10 +130,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '24',
-    title: 'Buyer Love Letters Can Cost You: How I Protect Sellers From Fair Housing Risk',
+    title: "What I look at when a seller gets more than one offer",
     slug: 'buyer-love-letters-fair-housing-snohomish',
     excerpt:
-      'Fair housing law applies to home sellers, and buyer love letters are the easiest way to get it wrong without meaning to. The anonymized offer-review process that let one seller pick a $30,000-over-ask offer knowing every buyer only as a number.',
+      "A practical way to compare offers on your Snohomish County home, with a focus on terms instead of buyer photos or personal notes.",
     date: '2026-08-18',
     category: 'Seller Strategy',
     image: '/images/kim-with-laptop.jpg',
@@ -142,10 +142,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '23',
-    title: 'Questions to Ask Before You Hire a Listing Agent in Snohomish County',
+    title: "Eight Questions I'd Ask Before Hiring a Listing Agent",
     slug: 'questions-to-ask-listing-agent-snohomish',
     excerpt:
-      'Eight questions with measurable answers, and Kim goes on the record with her own: sale-to-list ratio, who stages and what it costs, who does repairs, how multiple offers get handled, and who actually answers the phone at 9 PM.',
+      "Use these eight questions to compare agents on pricing, staging, repairs, offers and who actually handles the work.",
     date: '2026-08-18',
     category: 'Seller Strategy',
     image: '/images/kim-with-client-on-couch.jpg',
@@ -166,10 +166,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '21',
-    title: 'Selling a Snohomish County Home From Out of State',
+    title: "Selling a Snohomish County Home When You Live Out of State",
     slug: 'selling-home-from-out-of-state-washington',
     excerpt:
-      'Kim closed her eleventh fully remote transaction back in 2020, before video tours were normal. The step-by-step remote process: e-signing, video walkthroughs, one point of contact for cleanout, repairs, and staging, and a closing with no flight required.',
+      "A practical plan for selling a Snohomish County home from afar, from keys and cleanout to signing and escrow.",
     date: '2026-08-18',
     category: 'Seller Strategy',
     image: '/images/arlington/arlington-01.jpg',
@@ -178,10 +178,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '20',
-    title: 'That Unpermitted Remodel: What It Means When You Sell in Snohomish County',
+    title: "Found a remodel with no permit record? Start here before you sell",
     slug: 'unpermitted-work-selling-snohomish-county',
     excerpt:
-      'The finished basement nobody permitted does not have to sink your sale. How Form 17 disclosure treats it, what buyers and lenders actually do, and the three honest paths: disclose and price, permit retroactively, or fix it first.',
+      "Can’t find a permit for a finished basement or remodel? Here’s how to check the records and decide what to investigate before listing.",
     date: '2026-08-18',
     category: 'Seller Strategy',
     image: '/images/hero-02-warm-kitchen.jpg',
@@ -202,10 +202,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '18',
-    title: 'Snohomish County Inventory Just Jumped 36.6%: What It Means If You Are Buying or Selling',
+    title: "Snohomish County had about a third more homes for sale in July",
     slug: 'snohomish-county-inventory-jump-august-2026',
     excerpt:
-      'Homes for sale in July were up 36.6% over last year, and the average sale now takes 28 days instead of 25. An honest read on what the shift means for sellers (pricing and preparation matter more than ever) and for buyers (choices and negotiating room are back).',
+      "Kim Pelham explains what July 2026 inventory growth meant for tours, offer terms and preparing a Snohomish County home for sale.",
     date: '2026-08-17',
     category: 'Market Updates',
     image: '/images/hero-01-aerial-neighborhood.jpg',
@@ -214,10 +214,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '17',
-    title: 'How a Mukilteo Home Sold for Full Price in a Cooling Market',
+    title: "How we sold a Mukilteo home for its full list price",
     slug: 'mukilteo-full-price-sale-cooling-market',
     excerpt:
-      'County inventory was up 36.6% and homes were sitting longer, yet 4611 76th Street SW closed at its full $975,000 list price. The case study: what honest pricing, real preparation, and staging actually did, in the sellers’ own words.',
+      "A Mukilteo home closed for $975,000 in July 2026. See how Kim Pelham approached price, prep and patience when buyers had more choices.",
     date: '2026-08-17',
     category: 'Seller Strategy',
     image: '/images/mukilteo-01-front-exterior.jpg',
@@ -226,10 +226,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '16',
-    title: 'Moving With ADHD: Why It Feels So Hard, and What Actually Helps',
+    title: "Moving with ADHD: Make the first few days easier on yourself",
     slug: 'moving-with-adhd',
     excerpt:
-      'Moving erases every pathway an ADHD brain spent years building, and settling in can take up to a year. ADHD coach Stephanie Galindo joins Kim for the first Community Spotlight conversation: the shame connection, a nervous system tool you can try today, and why body doubling works.',
+      "Kim Pelham talks with ADHD coach Stephanie Galindo about familiar routines, asking for help and making a move feel more manageable.",
     date: '2026-07-03',
     category: 'Community Spotlight',
     image: '/images/hero-03-porch-connection.jpg',
@@ -250,10 +250,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '14',
-    title: 'The Snohomish County Cooling Market in 2026: What Sellers in Mill Creek, Bothell & Everett Need to Know',
+    title: "Selling in Snohomish County when the market cools",
     slug: 'snohomish-cooling-market-sellers-2026',
     excerpt:
-      'Active listings up. Months of inventory in the 2-to-3-month range. Sale-to-list ratios down from 2021 highs. Why this is not a crash, why preparation matters more than ever, and the strategy that works for sellers in each Snohomish County sub-market.',
+      "A June 2026 market look at Everett, Mill Creek and Bothell, with practical advice on fixing, staging and pricing a home.",
     date: '2026-06-09',
     category: 'Market Updates',
     image: '/images/hero-01-aerial-neighborhood.jpg',
@@ -262,10 +262,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '13',
-    title: 'How Much Is My Home Worth in Snohomish County? An Honest Guide to Comps, Zestimates & What Actually Matters',
+    title: "How Much Is My Snohomish County Home Worth?",
     slug: 'how-much-is-my-home-worth-snohomish-county',
     excerpt:
-      'A Zestimate is a starting point, not a price. Here is how brokers and appraisers actually value a home using the comparative market analysis approach, why automated estimates can miss by $35,000 to $140,000, and what specifically moves a Snohomish County valuation in 2026.',
+      "See how Kim compares nearby sales, checks your home’s condition and uses online estimates without letting them set your price.",
     date: '2026-06-09',
     category: 'Seller Strategy',
     image: '/images/property-02-mill-creek-home.jpg',
@@ -274,10 +274,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '12',
-    title: "Selling a Parent's Home in Washington: The Estate Sale Process for Snohomish County Families",
+    title: "Selling a parent's home in Washington: where to start",
     slug: 'selling-parents-home-washington-estate-sale',
     excerpt:
-      'The 7-step Washington estate sale process: legal authority, deed clean-up, stepped-up cost basis valuation, clearing personal property, targeted prep, listing, and closing. Written for adult children navigating an estate sale alongside grief, sibling coordination, and probate timelines.',
+      "A practical order for selling a parent’s home: confirm who can sign, protect the property, sort belongings, and decide what to fix before listing.",
     date: '2026-06-09',
     category: 'Senior & Estate',
     image: '/images/property-01-everett-home-exterior.jpg',
@@ -286,10 +286,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '11',
-    title: 'What Buyers in Mill Creek, Bothell & Lake Stevens Actually Want in 2026',
+    title: "What buyers notice first in a Snohomish County home",
     slug: 'what-buyers-want-snohomish-county-2026',
     excerpt:
-      '14 years of buyer feedback distilled. The 9 features Snohomish County buyers actually look for, the 5 dealbreakers that kill listings before they start, and how to read your sub-market: Mill Creek, Bothell, Lake Stevens, Everett, and Mukilteo all behave differently in 2026.',
+      "A practical walk-through for Snohomish County sellers: prepare the rooms people use, make repairs easy to understand, and price against real alternatives.",
     date: '2026-06-09',
     category: 'Seller Strategy',
     image: '/images/property-03-lake-stevens-waterfront.jpg',
@@ -298,10 +298,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '10',
-    title: 'Snohomish County, May 2026: The Market Got More Honest This Month',
+    title: "Snohomish County in May 2026: More choices, fewer shortcuts",
     slug: 'snohomish-market-may-2026',
     excerpt:
-      'Active listings up 58.2% year over year. Months of inventory at 2.2. Median sale price down 3.8%. Mortgage rates at 6.36%. A broker-on-the-ground read of the May 2026 Snohomish County market for buyers and sellers.',
+      "Kim Pelham explains what 58% more active listings in Snohomish County meant for spring 2026 buyers and sellers.",
     date: '2026-05-15',
     category: 'Market Updates',
     image: '/images/hero-03-porch-connection.jpg',
@@ -310,10 +310,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '9a',
-    title: 'Waterfront or View? Two Snohomish Homes Under $1M, May 2026',
+    title: "Waterfront or a View? Two Snohomish County Listings From May 2026",
     slug: 'waterfront-or-view-under-1m-may-2026',
     excerpt:
-      'A $799,900 high-bank Puget Sound waterfront in Marysville versus a $975,000 view-first remodel in Mukilteo. How to think about the trade-offs at the sub-$1M price point in Snohomish County.',
+      "Compare two May 2026 listings in Marysville and Mukilteo and see what to check before you buy waterfront or a home with a view.",
     date: '2026-05-06',
     category: 'Buyer Guide',
     image: '/images/potlatch-02-exterior.jpg',
@@ -322,10 +322,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '9b',
-    title: "Mukilteo's Most Undercovered Move: The Multi-Gen Split-Entry",
+    title: "What I’d look for in a Mukilteo split-entry home",
     slug: 'mukilteo-multigen-may-2026',
     excerpt:
-      'Inside 4611 76th St SW: a $975K Mukilteo split-entry with a downstairs in-law setup, Olympic views, and the math behind a 102.03% sale-to-list ratio.',
+      "Take a look at a remodeled Mukilteo split-entry and learn what to check when you need separate space under one roof.",
     date: '2026-05-05',
     category: 'Featured Listings',
     image: '/images/mukilteo-01-front-exterior.jpg',
@@ -334,10 +334,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '9',
-    title: 'A $3 Million View for Under a Million: Potlatch Beach Road, Marysville',
-    slug: 'potlatch-beach-road-tulalip-waterfront',
+    title: "A Puget Sound view from Potlatch Beach Road",
+    slug: "potlatch-beach-road-marysville-waterfront",
     excerpt:
-      'Seattle waterfront costs $3M+. This Puget Sound high-bank waterfront in Marysville is under $1M. Same Sound, same sunsets, radically different price tag.',
+      "Kim Pelham revisits a spring 2026 Marysville waterfront listing and explains what to look for when buying on a high bank.",
     date: '2026-04-17',
     category: 'Featured Listings',
     image: '/images/potlatch-hero-2400w.jpg',
@@ -346,10 +346,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '9c',
-    title: 'Snohomish Market Update, April 2026: Inventory Up 52%, Homes Still Selling in Days',
+    title: "Snohomish County in April 2026: A slower market can still move",
     slug: 'snohomish-market-moving-multiple-offers-april-2026',
     excerpt:
-      'April 2026 Snohomish and King County market update. Inventory jumped 51.8% year over year giving buyers more options, while well-priced homes still find offers in days. Median prices, days on market, months of supply, and a broker-on-the-ground read.',
+      "Kim Pelham explains March 2026 inventory and spring offer activity, and revisits two Snohomish County listings from her April market note.",
     date: '2026-04-25',
     category: 'Market Updates',
     image: '/images/hero-01-aerial-neighborhood.jpg',
@@ -358,10 +358,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '8',
-    title: "The Everett Neighborhoods That Flood in November (And 3 That Don't)",
+    title: "Buying in Everett? Here's how I'd check flood risk",
     slug: 'everett-neighborhoods-buyers-guide',
     excerpt:
-      '14 years and 50+ Everett homes sold. Here is what I actually know about the neighborhoods, which most people will not tell you until you ask.',
+      "Buying in Everett? Check flood maps, drainage, seller records, and insurance for the exact address before deciding what you’re comfortable with.",
     date: '2026-04-17',
     category: 'Buyer Guide',
     image: '/images/property-01-everett-home-exterior.jpg',
@@ -370,10 +370,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '7',
-    title: 'What to Look For in a Senior Move Specialist',
+    title: "What to Ask a Senior Move Specialist in Snohomish County",
     slug: 'senior-move-specialist-snohomish-county',
     excerpt:
-      'What a senior move specialist actually does, how industry designations fit in, and the questions worth asking before you hire anyone for a later-life move.',
+      "Find out how to interview a broker for a downsizing or family-home sale, what help to expect and when to bring in specialists.",
     date: '2026-04-17',
     category: 'Senior & Estate',
     image: '/images/kim-by-water.jpg',
@@ -382,10 +382,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '6',
-    title: 'Why Staging Beats Price Cuts: A Data-Driven Case',
+    title: "Should I change the price or improve how the house shows?",
     slug: 'staging-beats-price-cuts',
     excerpt:
-      'A 3% price reduction on a $600K home costs $18,000. Professional staging costs $500 to $2,000. The math strongly favors staging. Here is why.',
+      "Before you cut the price or spend on staging, look at comparable homes, photos, showing activity and what buyers actually say.",
     date: '2026-04-17',
     category: 'Seller Strategy',
     image: '/images/hero-02-warm-kitchen.jpg',
@@ -418,10 +418,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '2',
-    title: 'Senior Downsizing: A Compassionate Guide to Your Next Chapter',
+    title: "Downsizing in Snohomish County, at Your Own Pace",
     slug: 'senior-downsizing',
     excerpt:
-      'Navigate the emotional and practical aspects of downsizing with a broker who has been through it 30+ times with Snohomish County families.',
+      "Work through a later-life move one decision at a time, from choosing the next home to sorting belongings and preparing to sell.",
     date: '2026-02-28',
     category: 'Senior & Estate',
     image: '/images/kim-with-client-on-couch.jpg',
@@ -430,10 +430,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '3',
-    title: 'The Psychology of Home Staging: Why Buyers Fall in Love',
+    title: "Help buyers picture themselves in your home",
     slug: 'staging-psychology',
     excerpt:
-      'Buyers decide in 90 seconds. Staging is how you win those 90 seconds. Here is the neuroscience behind what actually works.',
+      "Make it easier for buyers to understand your home with a few staging adjustments to layout, light, scale and clutter.",
     date: '2026-02-10',
     category: 'Seller Strategy',
     image: '/images/hero-02-warm-kitchen.jpg',
@@ -442,10 +442,10 @@ const blogPosts: BlogPost[] = [
   },
   {
     id: '4',
-    title: "Understanding Your Sale-to-List Ratio (And Why Kim's Is 102.3%)",
+    title: "What your sale-to-list ratio can tell you, and what it can’t",
     slug: 'sale-to-list-ratio',
     excerpt:
-      'The most useful number for evaluating a real estate broker, and most sellers never ask about it. Here is what it means and how to use it.',
+      "Learn what a sale-to-list ratio measures, why price changes matter, and what to look at before comparing agents or deciding on a list price.",
     date: '2026-01-25',
     category: 'Seller Strategy',
     image: '/images/property-01-everett-home-exterior.jpg',
@@ -795,7 +795,7 @@ export default function BlogPage() {
     image: `${SITE}/images/kim-headshot-msh.jpg`,
     jobTitle: 'Real Estate Broker',
     description:
-      '14 years of real estate experience, a Snohomish County broker since 2015. 102.3% average sale-to-list ratio vs 100.2% NWMLS market average. Best of Snohomish County 2023 and 2024. Senior Move Specialist.',
+      'Snohomish County real estate broker since 2015. Best of Snohomish County 2023 and 2024. Senior Move Specialist.',
     worksFor: {
       '@type': 'RealEstateAgent',
       name: 'Katrina Eileen Real Estate',
@@ -833,7 +833,7 @@ export default function BlogPage() {
         <section style={{ background: 'var(--color-cream)', padding: '48px 24px 36px', borderBottom: '1px solid var(--color-border)' }}>
           <div style={{ maxWidth: 880, margin: '0 auto' }}>
             <p style={{ fontFamily: 'var(--font-body)', fontSize: '1.06rem', lineHeight: 1.7, color: 'var(--color-text)', margin: 0 }}>
-              <b>What this blog is.</b> A working library for sellers, buyers, and Snohomish County families thinking about their next move. Every article is written from 14 years of broker-on-the-ground experience, sourced against NWMLS, the National Association of Realtors, JLC Cost vs Value, and Seattle Times reporting, and updated when the market does. Browse by topic below or jump to the featured piece.
+              <b>What this blog is.</b> A library for buyers, sellers and anyone thinking about their next move in Snohomish County. Browse practical guides and dated market updates, or start with the featured piece.
             </p>
           </div>
         </section>
@@ -841,13 +841,7 @@ export default function BlogPage() {
         {/* Authority stats strip — E-E-A-T + GEO signal */}
         <section aria-label="The Pelham Group by the numbers" style={{ background: 'var(--color-forest)', color: 'var(--color-cream)', padding: '40px 24px' }}>
           <div style={{ maxWidth: 1180, margin: '0 auto' }} className="authority-strip">
-            <Stat number="102.3%" label="average sale-to-list ratio" sub="vs 100.2% county average" />
-            <Divider />
-            <Stat number="14" label="years in real estate" sub="a Snohomish County broker since 2015" />
-            <Divider />
-            <Stat number="176" label="homes sold" sub="across Snohomish + King County" />
-            <Divider />
-            <Stat number="30+" label="senior transitions guided" sub="downsizing and estate moves" />
+            <Stat number="2015" label="working locally since" sub="Snohomish County real estate" />
             <Divider />
             <Stat number={`${blogPosts.length}`} label="articles" sub="updated with monthly NWMLS data" />
           </div>
@@ -1015,10 +1009,10 @@ export default function BlogPage() {
                 Kim Pelham, The Pelham Group NW
               </h2>
               <p style={{ fontFamily: 'var(--font-body)', fontSize: '1.06rem', color: 'var(--color-text-light)', lineHeight: 1.7, margin: '0 0 18px' }}>
-                Kim has spent 14 years in real estate walking families through the biggest moves of their lives, and has been a Snohomish County broker since 2015. Her 102.3% average sale-to-list ratio outperforms the 100.2% NWMLS county average across 176 closed transactions. She is a Senior Move Specialist for senior and estate transitions, brokered by Katrina Eileen Real Estate, and was named Best of Snohomish County in both 2023 and 2024.
+                Kim has worked as a Snohomish County broker since 2015, helping people decide how to prepare, price and move from one home to the next. She is a Senior Move Specialist for senior and estate transitions, brokered by Katrina Eileen Real Estate, and was named Best of Snohomish County in both 2023 and 2024.
               </p>
               <p style={{ fontFamily: 'var(--font-body)', fontSize: '1.06rem', color: 'var(--color-text-light)', lineHeight: 1.7, margin: '0 0 26px' }}>
-                Every article on this site is written from her own broker-on-the-ground experience, sourced against NWMLS data, the National Association of Realtors, JLC Cost vs Value, and Seattle Times reporting. She works with a maximum of two active buyers at a time so every client gets a true concierge experience, and she preps, stages, and photographs her listings herself.
+                Her articles bring together local experience, practical checklists, and sources readers can check for themselves. Market updates are dated so you can see which month the numbers describe.
               </p>
               <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap', alignItems: 'center' }}>
                 <Link href="/about" style={{ fontFamily: 'var(--font-body)', fontSize: 14.5, fontWeight: 700, color: 'var(--color-forest)', textDecoration: 'none', borderBottom: '2px solid var(--color-clay)', paddingBottom: 3 }}>

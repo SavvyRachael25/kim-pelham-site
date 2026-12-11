@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
-const TITLE = 'Selling a Snohomish County Home From Out of State | Kim Pelham';
+const TITLE = "Selling a Washington Home From Out of State | Kim Pelham";
 const DESC =
-  'How to sell a Washington home when you live somewhere else, from broker Kim Pelham, who completed her eleventh fully remote transaction back in 2020: video walkthroughs, remote signing, coordinated repairs and staging through one point of contact, and closing without a flight.';
+  "A practical plan for selling a Snohomish County home from afar, from keys and cleanout to signing and escrow.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -17,9 +17,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Kim Pelham', url: 'https://thepelhamgroupnw.com/about' }],
   openGraph: {
-    title: 'Selling a Snohomish County Home From Out of State',
+    title: "Selling a Snohomish County Home When You Live Out of State",
     description:
-      'Video walkthroughs, remote signing, one point of contact for repairs and staging, and a closing that does not require a flight.',
+      "A practical plan for selling a Snohomish County home from afar, from keys and cleanout to signing and escrow.",
     images: [
       {
         url: 'https://thepelhamgroupnw.com/images/arlington/arlington-01.jpg',

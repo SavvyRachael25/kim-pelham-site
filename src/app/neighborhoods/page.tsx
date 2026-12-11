@@ -20,7 +20,7 @@ const neighborhoods: NeighborhoodCard[] = [
   {
     id: 1,
     name: 'Everett',
-    description: 'Waterfront community with vibrant downtown, excellent schools, and strong family appeal',
+    description: "Compare the places you’d actually go.",
     image: '/images/neighborhood-01-everett-marina.jpg', // TODO: photo from Kim — her own Everett photos
     size: 'featured',
     rotation: -2,
@@ -28,7 +28,7 @@ const neighborhoods: NeighborhoodCard[] = [
   {
     id: 2,
     name: 'Bothell',
-    description: 'Tech hub community with modern amenities, beautiful parks, and innovative spirit',
+    description: "Start with the address, not the ZIP code.",
     image: '/images/property-03-lake-stevens-waterfront.jpg', // TODO: Bothell Old Town area photo
     size: 'regular',
     rotation: 1.5,
@@ -36,7 +36,7 @@ const neighborhoods: NeighborhoodCard[] = [
   {
     id: 3,
     name: 'Snohomish',
-    description: 'Historic charm meets modern convenience with antique shops, fine dining, and natural beauty',
+    description: "Downtown and outside town feel different.",
     image: '/images/neighborhood-03-snohomish-historic.jpg',
     size: 'regular',
     rotation: -1,
@@ -44,7 +44,7 @@ const neighborhoods: NeighborhoodCard[] = [
   {
     id: 4,
     name: 'Mill Creek',
-    description: 'Planned community with excellent schools, extensive trails, and beautiful home options',
+    description: "Walk what you think you’ll use.",
     image: '/images/property-02-mill-creek-home.jpg',
     size: 'regular',
     rotation: 2,
@@ -52,7 +52,7 @@ const neighborhoods: NeighborhoodCard[] = [
   {
     id: 5,
     name: 'Lake Stevens',
-    description: 'Waterfront living with recreational opportunities, stunning views, and peaceful surroundings',
+    description: "Decide how you’d use the water.",
     image: '/images/property-03-lake-stevens-waterfront.jpg', // TODO: new Lake Stevens photo — current one is wrong
     size: 'regular',
     rotation: -1.5,
@@ -65,7 +65,7 @@ const featuredRow = [
   {
     id: 6,
     name: 'Marysville',
-    description: 'Growing community with affordability, access to nature, and strong sense of community',
+    description: "Drive the route and walk the lot.",
     image: '/images/neighborhood-03-snohomish-historic.jpg', // TODO: new Marysville photo — current one is wrong
     rotation: 1,
     comingSoon: false,
@@ -73,7 +73,7 @@ const featuredRow = [
   {
     id: 7,
     name: 'Monroe',
-    description: 'Gateway to the Skykomish Valley, farms, river views, and room to breathe',
+    description: "Compare downtown routes, river access and parcel conditions.",
     image: '/images/neighborhood-03-snohomish-historic.jpg',
     rotation: -1,
     comingSoon: true,
@@ -81,7 +81,7 @@ const featuredRow = [
   {
     id: 8,
     name: 'Edmonds',
-    description: 'Waterfront charm, arts district, and ferry views, one of the most livable small cities in Washington',
+    description: "Compare downtown, waterfront access and the route to the ferry.",
     image: '/images/neighborhood-01-everett-marina.jpg',
     rotation: 1.5,
     comingSoon: true,
@@ -92,7 +92,7 @@ const comingSoonNeighborhoods = [
   {
     id: 9,
     name: 'Arlington',
-    description: 'Small-town feel with big outdoor access, foothills, rivers, and a tight-knit community',
+    description: "Compare downtown, Stillaguamish River access and your regular drive.",
     image: '/images/neighborhood-03-snohomish-historic.jpg',
     rotation: -0.5,
   },
@@ -105,8 +105,8 @@ export default function NeighborhoodsPage() {
       <ScrollProgress />
       <main style={{ backgroundColor: '#F8F5F0' }}>
         <InnerHero
-          title="Neighborhoods"
-          subtitle="Discover the vibrant communities I know and love"
+          title="A closer look at places around Snohomish County"
+          subtitle="Start with a few places to visit, then ask questions about the homes themselves."
           image="/images/neighborhood-01-everett-marina.jpg"
           imageAlt="Everett marina and waterfront in Snohomish County"
         />
@@ -136,9 +136,9 @@ export default function NeighborhoodsPage() {
                 lineHeight: 1.2,
               }}
             >
-              The Communities I Serve,
+              Start with your regular route.
               <br />
-              <span style={{ color: '#2F5233' }}>Inside & Out</span>
+              <span style={{ color: '#2F5233' }}>Then walk the property.</span>
             </h2>
           </div>
         </section>
@@ -562,7 +562,7 @@ export default function NeighborhoodsPage() {
                 lineHeight: 1.6,
               }}
             >
-              Whether you're drawn to waterfront living, historic charm, or a planned community with top-rated schools, I'd love to help you find your perfect neighborhood match.
+              A map is a good start. Once you have a short list, try the routes you’d actually use. If a property catches your eye, send me the listing and we can talk through what to check.
             </p>
 
             <div

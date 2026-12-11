@@ -1,13 +1,13 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Home Staging Services | Sell Faster & for More in Snohomish County',
+  title: 'Home Staging in Snohomish County | Kim Pelham',
   description:
-    'Professional home staging by Kim Pelham helps Snohomish County sellers maximize value. Staged homes sell faster and closer to asking price  -  here\'s how Kim does it.',
+    "Kim Pelham helps Snohomish County sellers make occupied or vacant homes easier to see, photograph and tour.",
   openGraph: {
-    title: 'Home Staging Services | Sell Faster & for More in Snohomish County',
+    title: 'Home Staging in Snohomish County | Kim Pelham',
     description:
-      'Professional home staging by Kim Pelham helps Snohomish County sellers maximize value. Staged homes sell faster and closer to asking price  -  here\'s how Kim does it.',
+      "Kim Pelham helps Snohomish County sellers make occupied or vacant homes easier to see, photograph and tour.",
     images: ['/images/staging-01-living-room.jpg'],
     type: 'website',
   },
@@ -73,10 +73,10 @@ export default function StagingLayout({ children }: { children: React.ReactNode 
               },
               {
                 "@type": "Question",
-                "name": "Do I need to re-stage if my home does not sell quickly?",
+                "name": "Should I change the staging if my home isn’t selling?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Usually not. If a well-staged home is not getting offers after 3 weeks, the problem is almost always price or marketing reach, not the staging. Kim will diagnose the issue honestly. In rare cases, a staging refresh helps if the home has been shown many times and buyers have given specific feedback."
+                  "text": "Maybe, but I’d look at showings, feedback, photos and current competition before changing anything. Sometimes price or access needs attention instead."
                 }
               }
             ]

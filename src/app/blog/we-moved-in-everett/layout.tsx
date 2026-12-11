@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
-const TITLE = 'We Moved. A Note from Kim. | The Pelham Group NW';
+const TITLE = "The Pelham Group NW Moved Offices in Everett | Kim Pelham";
 const DESC =
-  'After weeks of waiting on the lease, the keys finally landed. A short letter from Kim Pelham about settling into the new Everett office, what stays the same, and a window that looks straight at the mountains.';
+  "Kim and Brien settle into a new Everett office and find a mountain view, a stack of saved notes and a few boxes left to unpack.";
 
 export const metadata: Metadata = {
   title: TITLE,

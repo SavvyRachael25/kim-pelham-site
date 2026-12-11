@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
-const TITLE = 'Living in Everett, WA: A Home Buyer\'s Guide | Kim Pelham';
+const TITLE = "Living in Everett, WA | Kim Pelham’s Home Buyer Guide";
 const DESC =
-  'What it is actually like to buy a home in Everett, Washington: dated market numbers and what they do and do not mean, housing types, transit and commuting, parks and waterfront, schools, and the property-level questions to investigate before you make an offer.';
+  "Compare Everett homes by commute, transit, waterfront access, parks and the things you need close by on an ordinary day.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Kim Pelham', url: 'https://thepelhamgroupnw.com/about' }],
   openGraph: {
-    title: 'Living in Everett, WA: A Home Buyer’s Guide',
+    title: "Thinking About Living in Everett? Start With Your Everyday Route",
     description:
-      'Market numbers with dates attached, transit and commuting, parks, schools, and the property-level questions to investigate before buying in Everett.',
+      "Compare Everett homes by commute, transit, waterfront access, parks and the things you need close by on an ordinary day.",
     images: [
       {
         url: 'https://thepelhamgroupnw.com/images/neighborhood-01-everett-marina.jpg',

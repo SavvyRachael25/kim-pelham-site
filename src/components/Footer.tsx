@@ -193,8 +193,6 @@ export default function Footer() {
                 'Best of Snohomish County 2023 & 2024',
                 'Best of Zillow',
                 'Senior Move Specialist',
-                '14 Years Experience',
-                '102.3% Sale-to-List Ratio',
               ].map((badge) => (
                 <div
                   key={badge}
@@ -266,7 +264,7 @@ export default function Footer() {
 
         {/* Brokerage attribution */}
         <div style={{ fontFamily: 'var(--font-body)', fontSize: '0.813rem', color: '#aaa', textAlign: 'center', paddingTop: '1rem', marginTop: '1rem', borderTop: '1px solid #333' }}>
-          Brokered by Katrina Eileen Real Estate &middot; Everett, WA &middot; 5.0&#9733; from 43 Google reviews
+          Brokered by Katrina Eileen Real Estate &middot; Everett, WA
         </div>
       </div>
 

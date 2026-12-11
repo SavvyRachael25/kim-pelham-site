@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
-const TITLE = 'Moving With ADHD: Why It Feels So Hard, and What Actually Helps | The Pelham Group NW';
+const TITLE = "Moving With ADHD: Practical Packing and Unpacking Tips";
 const DESC =
-  'Moving erases every pathway an ADHD brain spent years building, and settling in can take up to a year. ADHD coach Stephanie Galindo joins Kim Pelham to explain the shame connection, a nervous system tool you can try today, why body doubling works, and how to make a move survivable.';
+  "Kim Pelham talks with ADHD coach Stephanie Galindo about familiar routines, asking for help and making a move feel more manageable.";
 
 export const metadata: Metadata = {
   title: TITLE,

@@ -141,7 +141,7 @@ export default function CondoConciergePage() {
                     See the full case study
                   </h2>
                   <p style={{ fontFamily: 'var(--font-body)', fontSize: 14, color: 'var(--color-text-light)', lineHeight: 1.55, margin: '0 0 20px' }}>
-                    Plus pick the one piece you want next: the Pre-Listing Playbook or a free Home Equity Report on your own place.
+                    Then choose what would help you next: the Pre-Listing Playbook or a Home Equity Report for your own place.
                   </p>
 
                   <form onSubmit={handleSubmit} noValidate>

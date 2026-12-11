@@ -20,7 +20,7 @@ export default function BookPage() {
       <main>
         <InnerHero
           title="Book a Call with Kim"
-          subtitle="Thirty minutes on the phone. Pick a time and I will call you."
+          subtitle="Pick a time for a 30-minute call. You don’t need a list date or a firm plan to ask a question."
           image="/images/kim-by-water.jpg"
           imageAlt="Kim Pelham by the water in Everett"
         />

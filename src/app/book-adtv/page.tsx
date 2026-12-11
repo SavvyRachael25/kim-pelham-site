@@ -22,7 +22,7 @@ export default function BookAdtvPage() {
       <main>
         <InnerHero
           title="Book a Call About the Show"
-          subtitle="Thirty minutes on the phone about The American Dream TV. Pick a time and I will call you."
+          subtitle="Pick a time for a 30-minute call about a person or place you’d like me to know about. It’s a conversation, not a booking for the show."
           image="/images/kim-by-water.jpg"
           imageAlt="Kim Pelham by the water in Everett"
         />

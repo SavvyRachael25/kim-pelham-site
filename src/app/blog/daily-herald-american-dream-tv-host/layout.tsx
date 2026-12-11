@@ -2,10 +2,10 @@ import type { Metadata } from 'next';
 
 const URL = 'https://thepelhamgroupnw.com/blog/daily-herald-american-dream-tv-host';
 const IMG = 'https://thepelhamgroupnw.com/images/adtv-herald-og.jpg';
-const HEADLINE = 'The Daily Herald: "Everett-based broker to host TV show about SnoCo"';
-const TITLE = 'Kim Pelham in The Daily Herald: Snohomish County Host of The American Dream TV';
+const HEADLINE = "The Daily Herald wrote about my new Snohomish County show";
+const TITLE = "Kim Pelham on The American Dream TV | The Daily Herald";
 const DESC =
-  'The Daily Herald reported on September 19, 2026 that Everett broker Kim Pelham will host the Snohomish County edition of The American Dream TV, the Emmy nominated, Telly Award winning lifestyle series. Filming starts in October with 100+ Women Who Care About Snohomish County. Nominations for places, businesses and nonprofits are open at thepelhamgroupnw.com/adtv.';
+  "Kim Pelham shares how she got to tell Snohomish County stories on The American Dream TV and invites neighbors to nominate a story.";
 const HERALD_URL = 'https://www.heraldnet.com/2026/09/19/everett-based-broker-to-host-tv-show-about-snoco/';
 
 export const metadata: Metadata = {
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: HEADLINE,
     description:
-      'The Daily Herald on Kim Pelham hosting the Snohomish County edition of The American Dream TV. Filming starts in October. Nominations are open.',
+      "Kim Pelham shares how she got to tell Snohomish County stories on The American Dream TV and invites neighbors to nominate a story.",
     images: [{ url: IMG, width: 1200, height: 630, alt: 'Kim Pelham on the waterfront in Everett' }],
     type: 'article',
     url: URL,
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'The Daily Herald: Everett broker Kim Pelham to host The American Dream TV',
-    description: 'Snohomish County edition, filming in October. Nominations open at thepelhamgroupnw.com/adtv.',
+    title: "The Daily Herald wrote about my new Snohomish County show",
+    description: "Kim Pelham shares how she got to tell Snohomish County stories on The American Dream TV and invites neighbors to nominate a story.",
     images: [IMG],
   },
   alternates: { canonical: URL },
@@ -56,7 +56,7 @@ export default function DailyHeraldADTVLayout({ children }: { children: React.Re
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
     headline: HEADLINE,
-    alternativeHeadline: 'Kim Pelham named Snohomish County host of The American Dream TV',
+    alternativeHeadline: "The Daily Herald wrote about my new Snohomish County show",
     description: DESC,
     image: { '@type': 'ImageObject', url: IMG, width: 1200, height: 630 },
     datePublished: '2026-09-19T10:00:00-07:00',

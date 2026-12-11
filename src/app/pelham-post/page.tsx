@@ -84,7 +84,7 @@ export default function PelhamPostSignup() {
             Lucy has a corner in my email. You can too.
           </h1>
           <p style={{ fontFamily: 'var(--font-body)', fontSize: '1.08rem', lineHeight: 1.7, color: '#3a3a3a', margin: '0 0 12px' }}>
-            Most weeks I send a short letter to neighbors, past clients and friends. What is actually happening in the Snohomish County market, in real numbers. A local business I think you should know. And Lucy&apos;s corner, where the office dog reports on her week.
+            The Pelham Post is what I’d tell you if we were catching up over coffee: what I’m seeing in real estate, something local worth knowing, and sometimes what Lucy’s up to.
           </p>
           <p style={{ fontFamily: 'var(--font-body)', fontSize: '1.08rem', lineHeight: 1.7, color: '#3a3a3a', margin: '0 0 26px' }}>
             No sales pitch. Unsubscribe any time.

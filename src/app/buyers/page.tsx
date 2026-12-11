@@ -48,8 +48,8 @@ export default function BuyersPage() {
       <Nav />
 
       <InnerHero
-        title="Find Your Dream Home"
-        subtitle="Expert guidance for maximizing your buying power"
+        title="Find a home that works for how you live."
+        subtitle="Start with the monthly payment and the things you can’t live without."
         image="/images/kim-with-client-on-couch.jpg"
         imageAlt="Kim Pelham with buyers"
       />
@@ -85,10 +85,8 @@ export default function BuyersPage() {
             textAlign: 'center',
           }}
         >
-          Buying a home can feel overwhelming. Between mortgage pre-approval,
-          house hunting, making offers, and closing - there are a thousand details
-          that need to go right. That's where I come in.
-        </p>
+            Before you fall for a listing, I want to know what the payment feels like in a regular month. A gorgeous kitchen won’t shorten your commute. A smaller house might suit you just fine if the layout makes your day easier. Tell me what you need to make the move work.
+          </p>
         <p
           style={{
             fontFamily: 'var(--font-body)',
@@ -137,7 +135,7 @@ export default function BuyersPage() {
               textAlign: 'center',
             }}
           >
-            Our Max 2 Buyers Promise
+            You’ll work with me directly
           </h3>
           <p
             style={{
@@ -148,7 +146,7 @@ export default function BuyersPage() {
               margin: '0 0 16px 0',
             }}
           >
-            I only take on 2 buyers at a time. Not 10. Not 5. Two.
+            You’ll talk with me directly about the houses you’re considering, the questions you have and what we should look at next.
           </p>
           <p
             style={{
@@ -159,10 +157,7 @@ export default function BuyersPage() {
               margin: '0 0 16px 0',
             }}
           >
-            This means you get my full attention. I'm not distracted by other
-            transactions, I'm not juggling multiple closings, and I'm not
-            checking my phone while we're viewing homes. You're my focus, and
-            you deserve that.
+            When we’re touring, I want us to have time to look at how the place works. I’ll tell you what I notice and make room for your questions.
           </p>
           <p
             style={{
@@ -174,7 +169,7 @@ export default function BuyersPage() {
               margin: 0,
             }}
           >
-            "There are only two days in the weekend, and most buyers have jobs if they're looking for a home. So it's hard to work with more than two buyers at a time."
+            I know evenings and weekends may be when you can get out to see a home. Tell me what your schedule looks like, and I’ll tell you honestly whether I have room to help.
           </p>
         </div>
       </section>
@@ -357,11 +352,8 @@ export default function BuyersPage() {
                   margin: '0 0 20px 0',
                 }}
               >
-                Taylor was a first-time buyer with only $2,000 for a down payment.
-                Most brokers told him it wasn't possible. We found creative ways to
-                strengthen his offer, negotiated help from the seller, and closed
-                on a beautiful home in Federal Way - exactly where he wanted to be.
-              </p>
+            Before you decide you can’t buy, ask a lender for the full amount due at closing and the monthly payment, including taxes and insurance. You can also ask about help with upfront costs. Get those numbers before you count on a seller credit or make an offer.
+          </p>
               <blockquote
                 style={{
                   fontFamily: 'var(--font-handwritten)',
@@ -455,9 +447,8 @@ export default function BuyersPage() {
                   margin: 0,
                 }}
               >
-                No juggling 10 buyers. No divided focus. Just you, me, and your
-                home search.
-              </p>
+            We’ll talk directly about the houses you’re considering and the questions you want answered.
+          </p>
             </div>
 
             <div
@@ -662,24 +653,24 @@ export default function BuyersPage() {
         backgroundColor="#F8F5F0"
         faqs={[
           {
-            question: "How much down payment do I really need in Snohomish County?",
-            answer: "It depends on your loan type. FHA loans require 3.5% down, VA loans require 0% for qualifying veterans, and Snohomish County has down payment assistance programs offering up to $50,000 for qualifying buyers. Conventional loans typically require 5-20% down. Kim works with trusted local lenders who will find the right program for your situation.",
+            question: "How much do I need to bring to closing?",
+            answer: "It depends on the loan, the price and whether you qualify for assistance. Ask a lender to put the down payment, fees, taxes and other closing costs on one page before you decide what you can afford.",
           },
           {
-            question: "What is the difference between pre-approved and pre-qualified?",
-            answer: "Pre-qualification is a rough estimate based on self-reported information. Pre-approval is a verified review of your credit, income, and assets by a lender. In Snohomish County's competitive market, sellers expect pre-approval letters with offers. Pre-approval takes 3-5 days and costs nothing. Do not make offers without it.",
+            question: "What’s the difference between preapproval and prequalification?",
+            answer: "A prequalification is generally an early estimate. A preapproval typically involves more review, but it isn’t a final loan commitment. Ask the lender what they’ve checked and what they still need from you.",
           },
           {
-            question: "I am moving from out of state. Which neighborhoods should I avoid?",
-            answer: "The neighborhood that's not so great is around Casino Road in South Everett. There's also a section of North Everett that has a higher crime rate than other areas of the city. For out-of-state buyers, my best advice is to use Google Street View to virtually tour any listing's surrounding blocks before you fly out, you can learn a lot about a neighborhood from a screen before you ever set foot in it. Great entry points for out-of-state buyers tend to be Silver Lake, Boulevard Bluffs, and Lake Stevens. After 14 years in real estate, I'll tell you the truth about any address you're considering.",
+            question: "How can I compare places before moving to Snohomish County?",
+            answer: "Start with the address. Drive the route you’ll actually use, check public services and transit, and ask the county about parcel issues that matter for that property. Visit at different times if you can. I can point you to public sources so you can decide what works for you.",
           },
           {
-            question: "What happens after I make an offer on a home?",
-            answer: "After your offer is accepted, the typical timeline is around 30 days to closing, 45 days is unusual and usually only happens with complicated financing. Days 1-5: inspection period (inspections happen within the first 5 days; you can negotiate repairs or walk away). Days 7-21: appraisal and underwriting. Days 21-30: loan approval and title work. Final week: final walkthrough and closing. Kim manages every step and keeps you informed throughout. No surprises.",
+            question: "What happens after I make an offer?",
+            answer: "If the seller accepts, put your deposit and inspection deadlines on the calendar. Your lender and escrow will explain the next steps and confirm when you’ll need to sign. We’ll work from the dates in your contract.",
           },
           {
-            question: "Is now a good time to buy in Snohomish County?",
-            answer: "Snohomish County has a median home price around $720,000 with roughly 2-3 months of inventory, making it a balanced market. It is a good time to buy if you are pre-approved, planning to stay 5+ years, and buying the right home at the right price. Timing the market is less important than buying strategically. Kim will give you an honest read on any home you are considering.",
+            question: "Is now a good time to buy?",
+            answer: "I’d start with your plans and the payment you can handle, not a prediction about next month. Then we can look at the homes in your price range and what similar properties have sold for.",
           },
         ]}
       />

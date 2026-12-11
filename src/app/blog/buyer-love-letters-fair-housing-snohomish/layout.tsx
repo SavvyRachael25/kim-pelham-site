@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
-const TITLE = 'Buyer Love Letters Can Cost You: How I Protect Sellers From Fair Housing Risk | Kim Pelham';
+const TITLE = "Comparing Home Offers Fairly | Kim Pelham";
 const DESC =
-  'Buyer love letters can expose home sellers to Fair Housing liability. Snohomish County broker Kim Pelham explains the risk in plain English and walks through her anonymized offer-review process: nine offers, no letters forwarded, and a clean $30,000-over-ask selection.';
+  "A practical way to compare offers on your Snohomish County home, with a focus on terms instead of buyer photos or personal notes.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -18,9 +18,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Kim Pelham', url: 'https://thepelhamgroupnw.com/about' }],
   openGraph: {
-    title: 'Buyer Love Letters Can Cost You: How I Protect Sellers From Fair Housing Risk',
+    title: "What I look at when a seller gets more than one offer",
     description:
-      'The anonymized offer-review process broker Kim Pelham uses so sellers choose the strongest offer, not the most persuasive letter.',
+      "A practical way to compare offers on your Snohomish County home, with a focus on terms instead of buyer photos or personal notes.",
     images: [
       {
         url: 'https://thepelhamgroupnw.com/images/kim-with-laptop.jpg',

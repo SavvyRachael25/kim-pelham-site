@@ -1,22 +1,22 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Mukilteo's most undercovered move: the multi-gen split-entry",
-  description: 'Inside 4611 76th St SW: a $975K Mukilteo split-entry with a downstairs in-law setup, Olympic views, and the math behind a 102.03% sale-to-list ratio.',
+  title: "Buying a Mukilteo Split-Entry for Shared Living | Kim Pelham",
+  description: "Take a look at a remodeled Mukilteo split-entry and learn what to check when you need separate space under one roof.",
   alternates: {
     canonical: 'https://thepelhamgroupnw.com/blog/mukilteo-multigen-may-2026',
   },
   openGraph: {
-    title: "Mukilteo's most undercovered move: the multi-gen split-entry",
-    description: 'Inside 4611 76th St SW: a $975K Mukilteo split-entry with a downstairs in-law setup, Olympic views, and the math behind a 102.03% sale-to-list ratio.',
+    title: "What I’d look for in a Mukilteo split-entry home",
+    description: "Take a look at a remodeled Mukilteo split-entry and learn what to check when you need separate space under one roof.",
     url: 'https://thepelhamgroupnw.com/blog/blog-mukilteo-multigen-may2026',
     images: ['/images/hero-01-aerial-neighborhood.jpg'],
     type: 'article',
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Mukilteo's most undercovered move: the multi-gen split-entry",
-    description: 'Inside 4611 76th St SW: a $975K Mukilteo split-entry with a downstairs in-law setup, Olympic views, and the math behind a 102.03% sale-to-list ratio.',
+    title: "What I’d look for in a Mukilteo split-entry home",
+    description: "Take a look at a remodeled Mukilteo split-entry and learn what to check when you need separate space under one roof.",
     images: ['/images/hero-01-aerial-neighborhood.jpg'],
   },
 };

@@ -150,17 +150,7 @@ export default function Hero() {
           If you own a home in Snohomish County and you&apos;re going to sell it in the next year, this is
           for you. Especially the house that&apos;s still full, or the one your mom lived in, or the one
           you&apos;re selling from out of state. Buyers, ask me first whether I have room: I take two at a
-          time. My listings sell at an average of 102.3% of asking against a 100.2% county average (as of
-          June 2026, source:{' '}
-          <a
-            href="https://www.nwmls.com/discover/news-and-statistics/"
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{ color: '#F0EDE7', textDecoration: 'underline' }}
-          >
-            NWMLS
-          </a>
-          ).
+          time. If you&apos;re selling, we&apos;ll walk through what needs work, what can stay, and what buyers are likely to compare your home with.
         </p>
 
         {/* CTA: the text-me ask sits right under the hero */}

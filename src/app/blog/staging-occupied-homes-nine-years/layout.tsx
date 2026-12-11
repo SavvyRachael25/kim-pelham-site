@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
-const TITLE = 'Nine Years of Staging Homes People Still Live In | Kim Pelham';
+const TITLE = "Staging an Occupied Home in Snohomish County | Kim Pelham";
 const DESC =
-  'Broker Kim Pelham has staged occupied homes in Snohomish County since 2017. Why big staging companies say no to your dog, your cat, and your kids, the psychology behind staging that sells, and the $1,200 stage that returned $5,000 on her very first project.';
+  "Kim shares how she stages a house while the owners still live there, what sellers can keep and how she plans for showings.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -19,9 +19,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Kim Pelham', url: 'https://thepelhamgroupnw.com/about' }],
   openGraph: {
-    title: 'Nine Years of Staging Homes People Still Live In',
+    title: "What Nine Years of Staging Lived-In Homes Taught Me",
     description:
-      'Why most staging companies refuse occupied homes, and why Kim Pelham built her staging practice around them. The psychology, the process, and the numbers.',
+      "Kim shares how she stages a house while the owners still live there, what sellers can keep and how she plans for showings.",
     images: [
       {
         url: 'https://thepelhamgroupnw.com/images/hero-02-warm-kitchen.jpg',

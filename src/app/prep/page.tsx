@@ -41,9 +41,9 @@ const steps = [
 ];
 
 const faqs = [
-  { question: 'Do you charge for staging?', answer: 'Yes. I charge for staging and I keep it affordable, because staging is not my profit center. It is how the house sells. What I do not charge is a monthly furniture rental fee, and staging companies commonly bill $800 to $2,000 a month for the furniture alone.' },
+  { question: 'Do you charge for staging?', answer: "Yes. I’ll explain what’s included and what it will cost before we agree to the work." },
   { question: 'What does the prep cost?', answer: 'It depends on the house: the size, how much furniture needs to come in, and the logistics. That is why the first step is walking it together. You get one scope and one number before anything starts.' },
-  { question: 'What if I cannot pay for repairs up front?', answer: 'Say so early. Payment on repairs is normally made as the work is completed, and it can be deferred until closing when a seller needs that. It is an option, not the standard arrangement, and it is a straightforward conversation.' },
+  { question: 'What if I cannot pay for repairs up front?', answer: "Say so at the walkthrough. Payment at closing may be an option for some listing prep under a written agreement. Ask what’s due if the sale doesn’t close." },
   { question: 'Can you stage a house I am still living in?', answer: 'Yes, and I do it often. Occupied staging is work most staging companies refuse. You do not have to move out or put your life in storage to get the house shown well.' },
   { question: 'What if I live out of state?', answer: 'That is a normal week here. Two homeowners moved out of state and their condo went on the market anyway. They could not fly back for paint, flooring, hardware, lighting, or staging, so we took the keys and ran all of it. Out-of-state sellers get weekly progress updates.' },
   { question: 'Do I have to use you as the broker to get the prep work?', answer: 'The prep and the sale are one service. That is the whole point of it: the person who got the house ready is the person answering for how it sells.' },
@@ -62,10 +62,10 @@ export default function Page() {
             <div>
               <p style={s.eyebrow}>before it goes on the market,</p>
               <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(2.3rem, 4.6vw, 3.5rem)', fontWeight: 700, lineHeight: 1.04, color: 'var(--color-forest)', marginBottom: '18px' }}>
-                Your house needs work first. <em style={{ color: 'var(--color-clay)', fontStyle: 'italic', fontWeight: 600 }}>You should not have to manage five vendors to get it done.</em>
+                Let’s get the house ready. <em style={{ color: 'var(--color-clay)', fontStyle: 'italic', fontWeight: 600 }}>You don’t have to manage every moving part.</em>
               </h1>
               <p style={{ fontFamily: 'var(--font-heading)', fontStyle: 'italic', fontSize: '1.3rem', lineHeight: 1.5, color: 'var(--color-text-light)', marginBottom: '26px' }}>
-                Repairs, remodeling, staging, and the move, handled by one person who is also the broker selling it.
+                We’ll make one timeline for repairs, staging and listing prep, and agree on who’s doing what before the work starts.
               </p>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', alignItems: 'center' }}>
                 <Link href="/contact" style={{ display: 'inline-block', background: 'var(--color-forest)', color: 'var(--color-cream)', fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: '1rem', padding: '14px 28px', borderRadius: '4px', textDecoration: 'none' }}>
@@ -89,8 +89,8 @@ export default function Page() {
             <p style={s.label}>What is handled</p>
             <h2 style={s.h2}>Four things, one person.</h2>
             <p style={{ ...s.body, maxWidth: '52rem' }}>
-              Most sellers are quoted by a general contractor, a stager, a handyman, a mover, and a broker, and then left to make those five schedules agree. That coordination is the actual work, and it is the part I take off your plate.
-            </p>
+            We’ll walk through the house, agree on what to do and who will do it, and put the work on a calendar. If something changes, I’ll explain what that means for the budget or the listing date.
+          </p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '18px', marginTop: '30px' }}>
               {handled.map((h) => (
                 <div key={h.t} style={{ background: 'var(--color-cream)', border: '1px solid var(--color-border)', borderRadius: '6px', padding: '26px 24px' }}>
@@ -134,7 +134,7 @@ export default function Page() {
             </div>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))', gap: '14px' }}>
               {[
-                { v: '102.3%', l: 'Average sale-to-list ratio' },
+                { v: 'One plan', l: 'Agreed scope before work begins' },
                 { v: '14', l: 'Years in real estate' },
                 { v: '$0', l: 'Monthly furniture rental fee' },
                 { v: '2', l: 'Active buyers at a time, max' },
@@ -156,7 +156,7 @@ export default function Page() {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '30px', marginTop: '24px' }}>
               <div>
                 <p style={{ fontFamily: 'var(--font-body)', fontSize: '1.02rem', lineHeight: 1.75, opacity: 0.92, marginBottom: '14px' }}>
-                  <strong>Staging is charged, and I keep it affordable.</strong> It is not my profit center. What I do not charge is a monthly furniture rental fee, and staging companies commonly bill $800 to $2,000 a month for the furniture alone. On a house that takes three months to sell, that difference is real money.
+                  <strong>There is a charge for staging.</strong> Before work starts, we’ll go over what the staging includes, whether furniture is needed, and how long the price covers.
                 </p>
                 <p style={{ fontFamily: 'var(--font-body)', fontSize: '1.02rem', lineHeight: 1.75, opacity: 0.92, margin: 0 }}>
                   <strong>Price depends on the house.</strong> Its size, how much furniture has to come in, and the logistics. You get one number before anything begins.
@@ -164,10 +164,10 @@ export default function Page() {
               </div>
               <div>
                 <p style={{ fontFamily: 'var(--font-body)', fontSize: '1.02rem', lineHeight: 1.75, opacity: 0.92, marginBottom: '14px' }}>
-                  <strong>Repairs are normally paid as the work is completed.</strong> If cash before closing is the problem, say so at the walk-through. Payment can be deferred until closing when a seller needs that.
+                  <strong>Repairs are normally paid as the work is completed.</strong> For some pre-sale work tied to a listing, payment at closing may be available by written agreement. Ask what’s due if closing is delayed or doesn’t go through.
                 </p>
                 <p style={{ fontFamily: 'var(--font-heading)', fontStyle: 'italic', fontSize: '1.2rem', lineHeight: 1.5, color: '#D4A07A', margin: 0 }}>
-                  This spring, every one of my listings but one sold at full price, and two sold over asking.
+                  The plan starts with this home and the buyers comparing it to the homes for sale now.
                 </p>
               </div>
             </div>

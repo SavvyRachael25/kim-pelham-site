@@ -1,70 +1,10 @@
 'use client';
 
-import Link from 'next/link';
+import editorial from "../editorial.module.css";
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import ScrollProgress from '@/components/ScrollProgress';
 import InnerHero from '@/components/InnerHero';
-
-const styles = {
-  bodyP: {
-    fontFamily: 'var(--font-body)',
-    fontSize: '1.125rem',
-    color: 'var(--color-text)',
-    lineHeight: '1.8',
-    marginBottom: '24px',
-  } as const,
-  handwritten: {
-    fontFamily: 'var(--font-handwritten)',
-    fontSize: '1.75rem',
-    color: 'var(--color-clay)',
-    margin: '40px 0 18px',
-    lineHeight: 1.1,
-  } as const,
-  pullQuote: {
-    fontFamily: 'var(--font-heading)',
-    fontStyle: 'italic',
-    fontSize: '1.5rem',
-    color: 'var(--color-forest)',
-    borderLeft: '4px solid var(--color-clay)',
-    paddingLeft: '24px',
-    margin: '32px 0',
-    lineHeight: 1.45,
-  } as const,
-  signOff: {
-    fontFamily: 'var(--font-handwritten)',
-    fontSize: '2.5rem',
-    color: 'var(--color-forest)',
-    margin: '48px 0 0',
-    lineHeight: 1,
-  } as const,
-  byline: {
-    fontFamily: 'var(--font-body)',
-    fontSize: '0.95rem',
-    color: '#777',
-    margin: '6px 0 0',
-    lineHeight: 1.5,
-  } as const,
-  ctaBox: {
-    background: 'var(--color-cream)',
-    border: '1px solid var(--color-border)',
-    borderRadius: 8,
-    padding: '28px 32px',
-    margin: '48px 0 0',
-  } as const,
-  ctaButton: {
-    display: 'inline-block',
-    background: 'var(--color-forest)',
-    color: 'var(--color-cream)',
-    fontFamily: 'var(--font-body)',
-    fontWeight: 600,
-    fontSize: '1rem',
-    padding: '12px 22px',
-    borderRadius: 4,
-    textDecoration: 'none',
-    marginTop: '14px',
-  } as const,
-};
 
 export default function WeMovedPage() {
   return (
@@ -73,89 +13,49 @@ export default function WeMovedPage() {
       <Nav />
       <main>
         <InnerHero
-          title="We Moved. A Quick Note From the New Spot."
-          subtitle="By Kim Pelham · June 12, 2026 · 3 min read"
+          title="We Moved: A Note From Our Everett Office"
+          subtitle="By Kim Pelham · June 12, 2026 · 2 min read"
           image="/images/hero-02-warm-kitchen.jpg"
           imageAlt="A warm interior, soft light through a window."
         />
 
         <article style={{ padding: '72px 20px 96px', backgroundColor: '#fff' }}>
-          <div style={{ maxWidth: '720px', margin: '0 auto' }}>
+<div style={{ maxWidth: '720px', margin: '0 auto' }}>
+<div id="tldr" className={editorial.copy}>
+<p>Brien and I finally got the keys to the new Everett office in June.
+We’d been waiting on the lease for weeks. Then all of a sudden we had a
+room full of boxes and somewhere to put them.</p>
+<h2 id="the-window">The window</h2>
+<p>There’s a window that looks out at the mountains. I keep stopping in
+front of it with my coffee until the coffee’s cold. You can live here
+for years and still have a morning when you look up and think, right,
+these are the mountains I get to see from work.</p>
+<h2 id="what-made-it-into-the-boxes">What made it into the boxes</h2>
+<p>Mostly it was more paper than I thought I had. But I also found the
+notes I’ve saved from people I’ve helped. One family sent a card when
+their daughter went off to college from the house we’d helped them buy.
+Another seller remembered that we took the time to listen. Those notes
+came along. I couldn’t see leaving them in a drawer.</p>
+<p>Moving is humbling even when you help people do it for a living.
+There’s always one more box, and you’re never quite sure which one has
+the thing you need.</p>
+<h2 id="same-work-new-room">Same work, new room</h2>
+<p>The phone and email didn’t change. Neither did the way we work. I’ll
+still walk through the house with you, talk about what’s worth fixing
+and tell you what I’d leave alone. If we were a little slow getting back
+to you that week, thank you for bearing with us.</p>
+<p>If you want another moving story, here’s <a href="/case-study/concierge-condo">the condo we got ready to list while
+the owners were across the country</a>. It’s a good example of what can
+be done when you can’t be at the house yourself.</p>
+<p>Always, Kim</p>
+<p>Review only: verify exact office street address before adding one;
+omit the original time-sensitive “on the market right now” and confirm
+case study link. Keep the published June date.</p>
+</div>
 
-            <p style={{ ...styles.bodyP, fontWeight: 600, color: 'var(--color-forest)' }}>
-              We moved. After weeks of waiting on the lease, the keys finally landed and Brien and I are settling into the new Everett office.
-            </p>
-
-            <p style={styles.bodyP}>
-              Same county, same coffee order, slightly fewer boxes by the hour. I will send the full new address as soon as the sign is on the door, but the work has not skipped a beat. Phones still ring to me. Email still lands in the same place. We are showing and listing on the same schedule we always do.
-            </p>
-
-            <p style={styles.handwritten}>
-              the window
-            </p>
-
-            <p style={styles.bodyP}>
-              There is a window in the new place that looks straight out at the mountains. I keep catching myself just standing in front of it. Coffee gets cold. I do not even mind.
-            </p>
-
-            <p style={styles.bodyP}>
-              I live in Snohomish County and I forget, sometimes, that this is where I live. Not the listing photos. The actual mountains. The actual sky.
-            </p>
-
-            <div style={styles.pullQuote}>
-              You pack up a corner you have stood in for years and suddenly you see how much of it was just memory holding things in place.
-            </div>
-
-            <p style={styles.handwritten}>
-              moving is humbling
-            </p>
-
-            <p style={styles.bodyP}>
-              Even when you do it for a living. You realize how much paper you have collected. How many handwritten notes from past clients you saved in a drawer because you could not throw them out. The card from the family who sent their daughter off to college from the home you helped them buy. The one from the seller who said we were the only ones who did not try to sell her on us, we just listened.
-            </p>
-
-            <p style={styles.bodyP}>
-              All of that goes in a box. The box comes to the new place. The note tacks back up on a different wall. Same plan, new room, mountains in the window.
-            </p>
-
-            <p style={styles.handwritten}>
-              what stays the same
-            </p>
-
-            <p style={styles.bodyP}>
-              The thing about a move is that almost nothing about the work changes. The market still needs careful pricing. Sellers still need someone to walk through the project with them. Buyers still need someone who knows what 1990s wiring looks like and what a marine-deck rebuild really costs. I am still that person.
-            </p>
-
-            <p style={styles.bodyP}>
-              Walking alongside our buyers and sellers, one home at a time. That part does not move.
-            </p>
-
-            <p style={styles.bodyP}>
-              If you were trying to reach me this past week and the answer came a few hours later than it usually does, that was a couple of boxes between us, not a change in how we work. Thank you for the grace. We are back at full speed.
-            </p>
-
-            <div style={styles.ctaBox}>
-              <p style={{ fontFamily: 'var(--font-handwritten)', fontSize: '1.3rem', color: 'var(--color-clay)', margin: '0 0 6px 0', lineHeight: 1.1 }}>
-                speaking of fresh starts,
-              </p>
-              <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.4rem', fontWeight: 600, color: 'var(--color-forest)', margin: '0 0 10px 0', lineHeight: 1.3 }}>
-                The concierge condo case study just went live.
-              </h3>
-              <p style={{ fontFamily: 'var(--font-body)', fontSize: '1rem', color: '#555', margin: 0, lineHeight: 1.65 }}>
-                64 before-and-after photos. Two homeowners across the country. One condo on the market right now. The full story of how we got it listing-ready without the owners on site.
-              </p>
-              <Link href="/case-study/concierge-condo" style={styles.ctaButton}>
-                See the case study →
-              </Link>
-            </div>
-
-            <p style={styles.signOff}>Always, Kim</p>
-            <p style={styles.byline}>
-              Kim Pelham, Designated Broker, The Pelham Group NW · 14 years in real estate · <a href="tel:+14252509422" style={{ color: 'var(--color-clay)' }}>425.250.9422</a>
-            </p>
-
-          </div>
-        </article>
+<nav aria-label="Resources and contact" className={editorial.links}><a href="/case-study/concierge-condo">Condo case study</a><a href="tel:+14252509422">Call Kim: 425-250-9422</a><a href="/blog">All articles</a></nav>
+</div>
+</article>
 
       </main>
       <Footer />

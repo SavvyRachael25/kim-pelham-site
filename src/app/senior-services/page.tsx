@@ -16,62 +16,10 @@ interface Service {
 }
 
 const services: Service[] = [
-  {
-    id: 1,
-    icon: 'H',
-    title: 'Real Estate Expertise for Seniors',
-    description:
-      'Navigate downsizing, upsizing, or relocation with a broker who understands your unique needs and timeline.',
-  },
-  {
-    id: 2,
-    icon: 'C',
-    title: 'Home Care Assistance',
-    description:
-      'From coordination to hands-on support, we help you find and manage quality home care services.',
-  },
-  {
-    id: 3,
-    icon: 'D',
-    title: 'Daily Assistance and Errands',
-    description:
-      'Help with shopping, appointments, home maintenance coordination, and daily tasks that can feel overwhelming.',
-  },
-  {
-    id: 4,
-    icon: 'M',
-    title: 'Medical Equipment and Supplies',
-    description:
-      'Navigate the complex world of medical devices and supplies with expert guidance and coordination.',
-  },
-  {
-    id: 5,
-    icon: 'F',
-    title: 'Financial Guidance for Seniors',
-    description:
-      'Expert advice on budgeting, managing resources, and understanding financial options in retirement.',
-  },
-  {
-    id: 6,
-    icon: 'T',
-    title: 'Help with Financial Tasks',
-    description:
-      'Assistance with bill payment, tax preparation coordination, insurance navigation, and financial record management.',
-  },
-  {
-    id: 7,
-    icon: 'L',
-    title: 'Legal Support for Seniors',
-    description:
-      'Guidance on wills, trusts, power of attorney, and connections to trusted legal professionals.',
-  },
-  {
-    id: 8,
-    icon: 'E',
-    title: 'Comprehensive Estate Planning',
-    description:
-      'Help organizing assets, distributing possessions, and creating a clear plan for your legacy.',
-  },
+  { id: 1, icon: "T", title: "Talk through the move", description: "Tell me what you’re considering, even if you don’t know where you’d go next." },
+  { id: 2, icon: "P", title: "Make a plan for the house", description: "We’ll discuss timing, what the house might sell for and which jobs are worth doing before listing." },
+  { id: 3, icon: "L", title: "Prepare the listing", description: "I can help coordinate the real estate work, from getting the house ready to reviewing offers." },
+  { id: 4, icon: "I", title: "Keep the right people informed", description: "Tell me who you want included. I’ll keep them up to date with your permission." },
 ];
 
 interface ApproachItem {
@@ -87,12 +35,12 @@ const approachItems: ApproachItem[] = [
   },
   {
     title: 'Customized Services',
-    description: "Every senior's needs are different. We build a service plan tailored specifically to you.",
+    description: "We’ll write out the house decisions in the order they need to happen.",
   },
   {
     title: 'Expert Coordination',
     description:
-      'We connect you with trusted professionals and coordinate all services, so you have one trusted point of contact.',
+      'I’ll coordinate the real estate work and keep you informed. For care, legal or financial questions, speak with the appropriate licensed professional.',
   },
 ];
 
@@ -118,7 +66,7 @@ const steps: StepItem[] = [
   {
     number: '03',
     title: 'Ongoing Support',
-    description: 'We remain your trusted advisor, coordinating services and adapting as your needs evolve.',
+    description: 'I’ll keep you updated on the house and the sale, and we’ll talk through any changes to the plan.',
   },
 ];
 
@@ -129,8 +77,8 @@ export default function SeniorServicesPage() {
       <ScrollProgress />
 
       <InnerHero
-        title="Comprehensive Senior Concierge Services"
-        subtitle="Tailored real estate and life services for seniors and their families"
+        title="A little help with the real estate side of a bigger move."
+        subtitle="Start with the house, the timeline and who you want involved."
         image="/images/kim-with-door-cropped.jpg"
         imageAlt="Senior receiving keys to new home"
       />
@@ -154,10 +102,8 @@ export default function SeniorServicesPage() {
             fontWeight: 300,
           }}
         >
-          Life transitions can feel overwhelming - especially when they involve major decisions about your home, finances, and
-          future. Whether you're downsizing, relocating, managing a household, or planning your legacy, you don't have to do it
-          alone.
-        </p>
+            If the house is part of a bigger decision, we can start with what you know today and leave the rest open.
+          </p>
         <p
           style={{
             fontSize: '1.125rem',
@@ -168,9 +114,8 @@ export default function SeniorServicesPage() {
             fontWeight: 300,
           }}
         >
-          We offer comprehensive, personalized support tailored to your unique needs. And we start with a no-cost consultation to
-          understand what matters most to you.
-        </p>
+            If you’ve lived in a house for decades, the move starts long before you pick a list price. There are things to sort and people to talk to. You may not even know where you want to go yet. That’s an okay place to start.
+          </p>
       </section>
 
       {/* Services Grid */}
@@ -452,28 +397,28 @@ export default function SeniorServicesPage() {
         backgroundColor="#FFFFFF"
         faqs={[
           {
-            question: "What is a Senior Move Specialist and why does it matter for downsizing?",
-            answer: "A Senior Move Specialist is a broker who focuses on later-in-life moves: senior housing options, estate coordination, and the emotional dynamics of downsizing. Selling a family home you have lived in for 30+ years is a life transition. Kim has spent years helping seniors and families downsize, sell a parent's home, and navigate estate transitions, and she understands what is happening alongside the real estate transaction.",
+            question: "What can you help with when I’m downsizing?",
+            answer: "I can help you plan the real estate side: what the house may sell for, what’s worth doing before listing, and how to build a timeline that works for you.",
           },
           {
-            question: "How long does the downsizing process actually take?",
-            answer: "Realistically, 3-6 months from start to move-in. Plan on 1 month for major decisions about belongings, 1-2 months to list and sell the current home, and 1-2 months to find and close on the new home. Seniors who rush this timeline often feel overwhelmed. Kim plans the sequence so each step happens in the right order.",
+            question: "How long does it take to get ready?",
+            answer: "It depends on the house, the amount you want to sort and what needs to happen next. I’d start with your move date, then work backward without assuming every job has to happen first.",
           },
           {
-            question: "What happens to all the furniture and belongings?",
-            answer: "Kim coordinates the full process. Items are sorted into keep, sell, donate, and discard. She connects families with estate sale companies, consignment shops, donation services, and junk removal. You make the decisions. Kim and her team handle the logistics with patience and respect.",
+            question: "What should I do with furniture and belongings before listing?",
+            answer: "Decide what needs to stay in the house while you’re living there, what you know you’re taking, and what can wait. If you need a mover or another specialist, ask about their services and fees directly.",
           },
           {
-            question: "Which Snohomish County neighborhoods work best for active adults 55 and older?",
-            answer: "Lake Stevens: newer construction, quiet streets, lower maintenance. Mill Creek: walkable town center, HOA-managed communities, excellent medical facilities nearby. Snohomish: historic downtown, strong community culture, slower pace. Kim matches each client to the neighborhood that fits their lifestyle, not just the one that is easiest to sell.",
+            question: "What should I look for in my next home?",
+            answer: "I’d start with the way you use your space. Check entrances, stairs, parking, room dimensions and the route to the places you visit often. For any association rules, read the actual documents for the property.",
           },
           {
-            question: "Will downsizing hurt my sale price?",
-            answer: "No. Right-sized and well-staged homes in the $500,000-$700,000 range sell in 14-21 days in Snohomish County with strong demand. Moving quickly is often a good thing. It puts equity in your hands faster and reduces the carrying costs of a home you are no longer living in.",
+            question: "Will downsizing affect what I sell for?",
+            answer: "The asking price depends on the home and the market. We’ll look at comparable sales and talk through the cost of any work before deciding what’s worth doing.",
           },
           {
-            question: "My parent lives out of state. Can Kim coordinate everything remotely?",
-            answer: "Yes. Kim regularly works with adult children who are geographically separated from their parents. She serves as the trusted local point of contact, coordinates services, attends appointments when needed, and keeps families informed every step of the way. One call to Kim replaces a dozen calls to different vendors.",
+            question: "Can I stay involved if I live out of town?",
+            answer: "Yes, with the seller’s permission. We can agree on who gets updates and which real estate decisions need a call before anyone moves ahead.",
           },
         ]}
       />

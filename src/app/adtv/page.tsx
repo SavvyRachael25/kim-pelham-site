@@ -22,7 +22,7 @@ const SHOW_NOMINEES = false;
 const GUESTS = [
   {
     name: '100+ Women Who Care About Snohomish County',
-    status: 'Filming Monday, October 12',
+    status: 'Featured in the Everett segment',
     blurb: 'About 175 women in one room, $100 each. Three nonprofits make their case, the room votes, and one of them walks out with the whole pot. More than $500,000 given since 2019.',
     note: 'Normanna Lodge, Everett.',
     confirmed: true,
@@ -48,8 +48,8 @@ const faqs = [
   { question: 'Does it cost anything to be featured?', answer: 'No. Being featured on a segment never costs the homeowner, the business, or the nonprofit anything.' },
   { question: 'Who decides what gets featured?', answer: 'Kim chooses segments with the show’s producers. Not every nomination airs. If something is not a fit for this season, it stays on the list for the next one.' },
   { question: 'Can I nominate my own home or business?', answer: 'Yes. Many of the best segments start with an owner who is proud of the place. Just say it is yours on the form.' },
-  { question: 'What happens after I nominate something?', answer: 'Kim reads every nomination herself. If it looks like a fit, she reaches out to the owner to talk about filming, and if you nominated someone else’s place she checks with you first. Home nominators hear from her within a few days.' },
-  { question: 'When does it air?', answer: 'Snohomish County segments film in October 2026. Air dates come from the network after editing, and Kim shares them with everyone who nominated.' },
+  { question: 'What happens after I nominate something?', answer: 'Kim reads every nomination herself. If it looks like a fit, she reaches out to the owner to talk about filming, and if you nominated someone else’s place she checks with you first. Not every nomination results in a call.' },
+  { question: 'When does it air?', answer: 'The Everett segment aired in November 2026. Dates for new segments come from the network.' },
 ];
 
 export default function Page() {
@@ -118,7 +118,7 @@ export default function Page() {
         <section style={{ padding: '32px 20px 56px', backgroundColor: 'var(--color-cream)' }}>
           <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
             <p style={styles.eyebrow}>who is on it,</p>
-            <h2 style={styles.h2}>The first segment films October 12.</h2>
+            <h2 style={styles.h2}>The first Everett segment aired in November.</h2>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '18px', margin: '20px 0 0' }}>
               {GUESTS.filter((g) => g.confirmed || SHOW_NOMINEES).map((g) => (
                 <div key={g.name} style={{ ...styles.card, borderTop: '4px solid var(--color-clay)' }}>
@@ -144,7 +144,7 @@ export default function Page() {
               <p style={{ fontFamily: 'var(--font-handwritten)', fontSize: '1.25rem', color: 'var(--color-clay)', margin: '0 0 22px' }}>every nomination starts as a conversation,</p>
               <p style={styles.eyebrow}>how this works,</p>
               <h2 style={styles.h2}>I read every one myself.</h2>
-              <p style={styles.bodyP}>Tell me what it is, where it is, and why. If it looks like a fit for this season, I reach out to whoever owns it to talk about filming. If it is not yours, I check with you first. If it is yours, expect a call from me within a few days.</p>
+              <p style={styles.bodyP}>Tell me what it is, where it is, and why. If it looks like a fit for this season, I reach out to whoever owns it to talk about filming. If it is not yours, I check with you first. If it is yours, I’ll get in touch if it looks like a fit.</p>
               <p style={styles.bodyP}>Not every nomination airs, and being featured never costs anyone anything. What does not fit this season stays on my list for the next one.</p>
               <p style={{ ...styles.bodyP, marginBottom: 0 }}>
                 Questions? Call or text me at <a href="tel:+14252509422" style={{ color: 'var(--color-clay)', fontWeight: 600 }}>425-250-9422</a>. I answer my own phone.

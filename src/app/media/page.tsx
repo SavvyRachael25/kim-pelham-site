@@ -136,11 +136,6 @@ const awards: Award[] = [
     imageAlt: 'Best of Zillow',
   },
   {
-    title: 'Sale-to-List Ratio',
-    sub: 'Average across closed listings vs 100.2% NWMLS county average.',
-    stat: '102.3%',
-  },
-  {
     title: 'Closed Transactions',
     sub: 'Across Snohomish and King County over a 14-year career.',
     stat: '176',
@@ -189,9 +184,9 @@ const mediaFAQs = [
       'Yes. On September 19, 2026, The Daily Herald reported that Kim will host the Snohomish County edition of The American Dream TV ("Everett-based broker to host TV show about SnoCo," by Jenna Millikan). She was also profiled on March 14, 2025, in "The real estate pros you need to know: Top 3 realtors in Snohomish County," which highlighted her interior-design background and her back-to-back First Place finishes in the Daily Herald\'s Best of Snohomish County contest in 2023 and 2024. She is also a Best of Zillow Premier Agent.',
   },
   {
-    question: 'What awards has Kim Pelham won?',
+    question: "What awards has Kim Pelham won?",
     answer:
-      'Kim won First Place Best Realtor in the Daily Herald Best of Snohomish County in both 2023 and 2024 (back-to-back readers\' choice), and is a Best of Zillow Premier Agent. She holds a 102.3% average sale-to-list ratio across 176 closed transactions versus a 100.2% NWMLS county average.',
+      "Kim was recognized in The Daily Herald’s Best of Snohomish County readers’ poll in 2023 and 2024, and she earned Best of Zillow.",
   },
   {
     question: 'Is Kim Pelham a published author?',
@@ -336,7 +331,7 @@ export default function MediaPage() {
       <main>
         <InnerHero
           title="Press, Recognition & Published Work"
-          subtitle="Featured in the Daily Herald. First Place Best Realtor in the Best of Snohomish County back-to-back in 2023 and 2024. Best of Zillow Premier Agent. Published author. 14 years in real estate, building a reputation one client at a time."
+          subtitle="Featured in the Daily Herald. First Place Best Realtor in the Best of Snohomish County back-to-back in 2023 and 2024. Best of Zillow Premier Agent. Published author. Photos, a short bio and links for press and event hosts."
           image="/images/neighborhood-03-snohomish-historic.jpg"
           imageAlt="Historic Snohomish neighborhood"
           subtitleStyle="body"
@@ -346,21 +341,19 @@ export default function MediaPage() {
         <section style={{ background: 'var(--color-cream)', padding: '40px 24px 32px' }}>
           <div style={{ maxWidth: 880, margin: '0 auto' }}>
             <p style={{ fontFamily: 'var(--font-body)', fontSize: '1.06rem', lineHeight: 1.7, color: 'var(--color-text)', margin: 0 }}>
-              <b>What this page is.</b> A working press kit for journalists, producers, and event hosts. Every claim links to a verifiable source. Kim Pelham is a Washington-licensed real estate broker (14 years) with The Pelham Group NW, brokered by Katrina Eileen Real Estate. She holds a 102.3% average sale-to-list ratio across 176 closings, was First Place Best Realtor in the Daily Herald&apos;s Best of Snohomish County in 2023 and 2024 (back to back), and is the author of <i>Six-Word Lessons on Selling Your Home in Seattle</i> (Pacelli Publishing, 2017).
-            </p>
+            Here are the stories, photos and a short bio you can use for press or events. If you need another photo size or want to ask me about a story, get in touch.
+          </p>
           </div>
         </section>
-
-        {/* OFFICIAL BIO: approved by Kim 2026-09-02 ("Perfect!"). The one bio for every surface.
-            Copy it verbatim. Source of truth: Kim/kim-bio-master.md. */}
-        <section aria-label="Official bio" style={{ background: '#fff', padding: '40px 24px', borderTop: '1px solid var(--color-border)' }}>
+        {/* Press bio: preserve Kim’s direct quote and brokerage affiliation. */}
+        <section aria-label="Short press bio" style={{ background: '#fff', padding: '40px 24px', borderTop: '1px solid var(--color-border)' }}>
           <div style={{ maxWidth: 880, margin: '0 auto' }}>
             <p style={{ fontFamily: 'var(--font-body)', fontSize: 12, fontWeight: 700, letterSpacing: '0.16em', textTransform: 'uppercase', color: 'var(--color-text-faint)', margin: '0 0 12px' }}>
-              Official bio, copy as written
+              Short press bio
             </p>
             <p style={{ fontFamily: 'var(--font-body)', fontSize: '1.06rem', lineHeight: 1.75, color: 'var(--color-text)', margin: 0 }}>
-              Kim Pelham says, &ldquo;I do residential real estate differently.&rdquo; Her husband is a general contractor, and together they combine their businesses to prepare homes for sale with repairs, remodeling, moving and staging. Payment can be deferred until closing if needed. Her transformations help sellers maximize their return, with a 102.3% sale-to-list ratio. She works with a maximum of two buyers at a time so she can really focus on their search. Based in Everett and serving Snohomish County, she is brokered by Katrina Eileen Real Estate, voted Best of Snohomish County two years in a row, earned Best of Zillow, and her book, <em>Six-Word Lessons on Selling Your Home in Seattle</em>, is on Amazon. She hosts a two-time Emmy-nominated show on American Dream TV.
-            </p>
+            Kim Pelham says, &ldquo;I do residential real estate differently.&rdquo; She is a Washington-licensed real estate broker with The Pelham Group NW, brokered by Katrina Eileen Real Estate. Based in Everett, she helps clients buy and sell homes in Snohomish County, including getting a house ready to list. She hosts Snohomish County segments of The American Dream TV and wrote <em>Six-Word Lessons on Selling Your Home in Seattle</em>.
+          </p>
           </div>
         </section>
 

@@ -27,7 +27,7 @@ export default function TestimonialsPage() {
 
       <InnerHero
         title="What My Clients Say"
-        subtitle="Real experiences from real families"
+        subtitle="Hear from the people I’ve helped buy or sell a home."
         image="/images/kim-with-client-on-couch.jpg"
         imageAlt="Kim Pelham meeting with a client"
       />

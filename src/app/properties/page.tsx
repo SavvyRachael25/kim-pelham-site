@@ -16,7 +16,7 @@ export default function PropertiesPage() {
       <main style={{ backgroundColor: '#F8F5F0' }}>
         <InnerHero
           title="Featured Properties"
-          subtitle="Discover your next home in Snohomish County"
+          subtitle="Take a closer look at the homes I’m featuring. If you have a question about one, send me the listing."
           image="/images/property-02-mill-creek-home.jpg"
           imageAlt="Beautiful home in Mill Creek"
         />

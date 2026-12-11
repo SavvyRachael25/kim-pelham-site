@@ -14,8 +14,8 @@ export default function HomeRepairPage() {
       <Nav />
       <main>
         <InnerHero
-          title="Home Repair Services"
-          subtitle="Pre-sale repair coordination so your home shows its absolute best"
+          title="Fix what matters before you list."
+          subtitle="Decide which jobs are worth getting quotes on, and which can wait."
           image="/images/property-01-everett-home-exterior.jpg"
           imageAlt="Home exterior in Everett"
         />
@@ -91,8 +91,8 @@ export default function HomeRepairPage() {
                 lineHeight: '1.8',
               }}
             >
-              Our team understands the real estate market. They know which repairs have the highest ROI, and they prioritize work that will make your home more attractive and valuable to buyers.
-            </p>
+            A loose stair rail or a leak deserves a look. A cabinet that works but isn’t the color you’d pick today can probably stay. Let’s make that list before anybody starts work.
+          </p>
           </div>
         </section>
 
@@ -141,8 +141,8 @@ export default function HomeRepairPage() {
                     marginBottom: '16px',
                   }}
                 >
-                  We assess your home's condition and identify which repairs and updates will have the greatest impact on buyer appeal and home value. Not every fix is necessary - we prioritize strategically.
-                </p>
+            I’ll walk through the house with you and point out what I’d fix, what I’d get a quote for and what I’d leave alone.
+          </p>
                 <ul
                   style={{
                     fontFamily: 'var(--font-body)',
@@ -225,8 +225,8 @@ export default function HomeRepairPage() {
                     marginBottom: '16px',
                   }}
                 >
-                  Most repairs are paid upfront as work is completed, using Kim's trusted trade partner network. This means no contractor stress for you, just results.
-                </p>
+            Ask how and when you’ll be billed. Payment at closing may be available for some pre-sale work when we agree to it in writing.
+          </p>
                 <ul
                   style={{
                     fontFamily: 'var(--font-body)',
@@ -239,7 +239,7 @@ export default function HomeRepairPage() {
                   <li>Trusted trade partner network</li>
                   <li>Transparent pricing</li>
                   <li>Licensed professionals</li>
-                  <li>Guaranteed quality</li>
+                  <li>Review of the completed work</li>
                 </ul>
               </div>
             </div>
@@ -308,8 +308,8 @@ export default function HomeRepairPage() {
                     lineHeight: '1.6',
                   }}
                 >
-                  We conduct a detailed inspection of your home to identify repairs and improvements that will maximize value and appeal.
-                </p>
+            We’ll walk through the house and make a repair list. That’s not a substitute for an inspection or a contractor’s assessment.
+          </p>
               </div>
 
               {/* Step 2 */}
@@ -592,8 +592,8 @@ export default function HomeRepairPage() {
                       lineHeight: '1.6',
                     }}
                   >
-                    You can focus on moving forward while I handle the details. Your home is prepared for success.
-                  </p>
+            You’ll know who’s responsible for the work, when it’s meant to happen and what it’s expected to cost.
+          </p>
                 </div>
               </div>
             </div>
@@ -608,7 +608,7 @@ export default function HomeRepairPage() {
             },
             {
               question: "How do I know which repairs are worth doing?",
-              answer: "Kim evaluates your home strategically and only recommends repairs that will meaningfully impact your sale price or speed. She won't suggest expensive renovations with a low return on investment  -  every recommendation is based on what Snohomish County buyers are actually looking for.",
+              answer: "Start with anything that’s broken or likely to be flagged, then ask which small updates would make the place easier to show. I’ll tell you what I think you can leave alone.",
             },
             {
               question: "How long does the repair process take before I can list?",
@@ -650,7 +650,7 @@ export default function HomeRepairPage() {
                 marginBottom: '24px',
               }}
             >
-              Ready to Maximize Your Home's Value?
+              What’s on your repair list?
             </h2>
             <p
               style={{

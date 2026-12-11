@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 
 const TITLE =
-  'Concierge Condo Case Study · Under Contract, Owners Out of State | Kim Pelham';
+  'Concierge Condo Case Study · Preparing a Home From Out of State | Kim Pelham';
 const DESC =
-  'A real Pelham Group concierge case study, now under contract, closing July 30. Two homeowners moved out of state mid-prep. Kim Pelham and her crew handled paint, flooring, hardware, refinishing, staging, and listing photography. 60 before and after photos, the full timeline, the concierge process, and an 8-question FAQ.';
+  'A Pelham Group case study on preparing a Snohomish County condo for sale while the owners lived out of state. Two homeowners moved out of state mid-prep. Kim Pelham and her crew handled paint, flooring, hardware, refinishing, staging, and listing photography. 60 before and after photos, the full timeline, the concierge process, and an 8-question FAQ.';
 
 export const metadata: Metadata = {
   title: TITLE,

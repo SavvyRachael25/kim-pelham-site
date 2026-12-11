@@ -30,8 +30,8 @@ export default function StagingPage() {
       <ScrollProgress />
 
       <InnerHero
-        title="Psychology-Driven Staging"
-        subtitle="We maximize your home's appeal  -  staging that sells faster and for more"
+        title="Let buyers see the house, not the stuff in it."
+        subtitle="A practical plan for a home you’re still living in, or a vacant one."
         image="/images/kim-with-client-on-couch.jpg"
         imageAlt="Beautiful staged living room"
       />
@@ -55,11 +55,8 @@ export default function StagingPage() {
             fontWeight: 300,
           }}
         >
-          Staging isn't about decoration - it's about psychology. Every piece of furniture, every color choice, every lighting
-          adjustment is designed to help buyers envision themselves in your home. Professional staging removes distractions,
-          highlights your home's best features, and creates an emotional connection that translates directly to higher offers
-          and faster sales. Staging also distracts from any flaws the home has, which can actually save sellers money, because the home doesn't have to be 100% perfect when it's staged.
-        </p>
+            When I stage a home, I start at the front door. What does someone see first? Could they get to the living room without walking around a chair? If you still live there, we’ll also talk about what you can keep in place between showings.
+          </p>
       </section>
 
       {/* Tale of Two Brokers Card Section */}
@@ -247,8 +244,8 @@ export default function StagingPage() {
                 'Before listing, ask your broker: "Will they stage? Will they take magazine-quality photos?" How a broker presents your home matters as much as the price.',
             },
             {
-              title: 'Staging Results in Higher Offers',
-              description: "Staged homes sell 30 to 50% faster and typically 3 to 8% higher than non-staged homes. In my experience, staging is one of the highest-ROI investments a seller can make, you'll typically make 2 to 5× what you invest.",
+              title: 'Help buyers see how a room works',
+              description: "I start at the front door. Can you get to the living room without walking around a chair? Can you tell where the dining table goes? Sometimes the fix is moving the furniture you already have.",
             },
           ].map((item, idx) => (
             <div
@@ -377,8 +374,8 @@ export default function StagingPage() {
             answer: "A $200 consultation gets you a detailed room-by-room plan you can execute yourself. Most clients complete 80% of the work on their own with the right guidance. Kim almost always charges for staging and keeps the cost low on purpose, and unlike a staging company she does not charge a monthly furniture rental fee, which commonly runs $800 to $2,000 a month. Do not skip staging because of cost. A $300 consultation that earns you $8,000 more is a good investment.",
           },
           {
-            question: "Do I need to re-stage if my home does not sell quickly?",
-            answer: "Usually not. If a well-staged home is not getting offers after 3 weeks, the problem is almost always price or marketing, not staging. Kim will diagnose the issue honestly. In rare cases, a refresh helps if buyers have given specific feedback during showings.",
+            question: "Should I change the staging if my home isn’t selling?",
+            answer: "Maybe, but I’d look at showings, feedback, photos and current competition before changing anything. Sometimes price or access needs attention instead.",
           },
         ]}
       />

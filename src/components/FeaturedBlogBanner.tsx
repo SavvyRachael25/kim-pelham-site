@@ -17,7 +17,7 @@ const FEATURED = {
   readTime: '2 min read',
   title: 'Everett-based broker to host TV show about SnoCo',
   hook:
-    'The Daily Herald wrote it up on September 19. I was chosen to host the Snohomish County edition of The American Dream TV. We will be filming in October, and I would love to have your nominations for the things you love about Snohomish County.',
+    'The Daily Herald wrote it up on September 19. I was chosen to host the Snohomish County edition of The American Dream TV. If there’s a Snohomish County person or place you wish more people knew about, I’d love to hear the story.',
   hero: '/images/kim-by-water.jpg',
   heroAlt: 'Kim Pelham on the waterfront in Everett',
   badge: 'In the news',

@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from 'react';
 
 interface Stat {
   number: number;
+  heading?: string;
   decimal?: number;
   suffix?: string;
   label: string;
@@ -14,35 +15,10 @@ interface Stat {
 }
 
 const stats: Stat[] = [
-  {
-    number: 14,
-    label: 'Years in Real Estate',
-    quip: '(and counting)',
-    citationId: 'experience',
-    citationN: 5,
-  },
-  {
-    number: 102,
-    suffix: '%',
-    label: 'Sale-to-List Ratio',
-    quip: '(102.3% vs 100.2% market avg)',
-    citationId: 'sale-to-list',
-    citationN: 1,
-  },
-  {
-    number: 2,
-    label: 'Buyers Max at a Time',
-    quip: '(you deserve my full attention)',
-    citationId: 'two-client-policy',
-    citationN: 6,
-  },
-  {
-    number: 176,
-    label: 'Homes Sold',
-    quip: '(and counting)',
-    citationId: 'homes-sold',
-    citationN: 7,
-  },
+  { number: 0, heading: 'Prep', label: 'Start with a walk-through', quip: 'We’ll decide what to fix and what to leave alone.' },
+  { number: 0, heading: 'Stage', label: 'Before the photos', quip: 'I’ll help buyers see how your rooms work.' },
+  { number: 2, label: 'Active buyers at a time', quip: 'I want to be there when you see the house.', citationId: 'two-client-policy', citationN: 6 },
+  { number: 0, heading: 'Move', label: 'Make a plan for the next place', quip: 'We’ll talk through timing, repairs and the handoff.' },
 ];
 
 interface StatCounterProps {
@@ -102,7 +78,7 @@ function StatCounter({ stat, isVisible }: StatCounterProps) {
           margin: '0 0 8px 0',
         }}
       >
-        {displayNumber}
+        {stat.heading ?? displayNumber}
         <span style={{ fontSize: '32px', fontWeight: 600 }}>
           {stat.suffix ?? ''}
         </span>
@@ -204,13 +180,6 @@ export default function StatsStrip() {
           <StatCounter key={idx} stat={stat} isVisible={isVisible} />
         ))}
       </div>
-      {/*
-        Citation line — visible inline citation pattern for the four stats
-        above. AEO audit (2026-05-13/14) flagged Citability 35/100 because
-        the small [N] superscripts on each stat were not pattern-matched
-        as "cites sources." This sentence names the sources explicitly
-        and links to the full breakdown.
-      */}
       <p
         style={{
           maxWidth: '1200px',
@@ -223,7 +192,7 @@ export default function StatsStrip() {
           padding: '0 16px',
         }}
       >
-        Sources for these statistics:{' '}
+        More about my work and the local market:{' '}
         <cite style={{ fontStyle: 'normal' }}>
           <a
             href="https://www.nwmls.com/discover/news-and-statistics/"

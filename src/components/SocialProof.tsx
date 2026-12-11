@@ -22,26 +22,13 @@ export default function SocialProof() {
           flexWrap: 'wrap',
         }}
       >
-        {/* Zillow Rating */}
+        {/* Zillow Reviews */}
         <a
           href="https://www.zillow.com/profile/kimpelham"
           target="_blank"
           rel="noopener noreferrer"
           style={{ textDecoration: 'none', textAlign: 'center' }}
         >
-          <div
-            style={{
-              display: 'flex',
-              justifyContent: 'center',
-              gap: '4px',
-              marginBottom: '8px',
-            }}
-          >
-            <span className="sr-only">5 stars</span>
-            {[...Array(5)].map((_, i) => (
-              <span key={i} aria-hidden="true" style={{ fontSize: '20px', color: '#FFD700' }}>&#9733;</span>
-            ))}
-          </div>
           <p
             style={{
               fontFamily: 'var(--font-body)',
@@ -51,7 +38,7 @@ export default function SocialProof() {
               margin: '0 0 4px 0',
             }}
           >
-            5.0
+            Read reviews
           </p>
           <p
             style={{
@@ -65,26 +52,13 @@ export default function SocialProof() {
           </p>
         </a>
 
-        {/* Google Rating */}
+        {/* Google Reviews */}
         <a
           href="https://www.google.com/search?q=pelham+group+nw"
           target="_blank"
           rel="noopener noreferrer"
           style={{ textDecoration: 'none', textAlign: 'center' }}
         >
-          <div
-            style={{
-              display: 'flex',
-              justifyContent: 'center',
-              gap: '4px',
-              marginBottom: '8px',
-            }}
-          >
-            <span className="sr-only">5 stars</span>
-            {[...Array(5)].map((_, i) => (
-              <span key={i} aria-hidden="true" style={{ fontSize: '20px', color: '#FFD700' }}>&#9733;</span>
-            ))}
-          </div>
           <p
             style={{
               fontFamily: 'var(--font-body)',
@@ -94,7 +68,7 @@ export default function SocialProof() {
               margin: '0 0 4px 0',
             }}
           >
-            5.0
+            Read reviews
           </p>
           <p
             style={{

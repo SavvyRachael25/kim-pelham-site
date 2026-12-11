@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 
 const TITLE =
-  'How a Mukilteo Home Sold for Full Price in a Cooling Market | Kim Pelham';
+  "Mukilteo Home Sells for Full List Price | Kim Pelham";
 const DESC =
-  'A case study from broker Kim Pelham: 4611 76th Street SW in Mukilteo sold July 10, 2026 at its full $975,000 list price after 39 days on market, while Snohomish County inventory was up 36.6% year over year. What full price in a soft market actually takes: honest pricing and complete preparation, staging, and professional photography.';
+  "A Mukilteo home closed for $975,000 in July 2026. See how Kim Pelham approached price, prep and patience when buyers had more choices.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Kim Pelham', url: 'https://thepelhamgroupnw.com/about' }],
   openGraph: {
-    title: 'How a Mukilteo Home Sold for Full Price in a Cooling Market',
+    title: "How we sold a Mukilteo home for its full list price",
     description:
-      'Full $975,000 list price, 39 days, in a county with 36.6% more homes for sale than last year. Broker Kim Pelham breaks down exactly how.',
+      "A Mukilteo home closed for $975,000 in July 2026. See how Kim Pelham approached price, prep and patience when buyers had more choices.",
     images: [
       {
         url: 'https://thepelhamgroupnw.com/images/mukilteo-og-2026-05.jpg',
@@ -45,9 +45,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Full Price in a Cooling Market: A Mukilteo Case Study',
+    title: "How we sold a Mukilteo home for its full list price",
     description:
-      '$975,000, full list price, 39 days, with county inventory up 36.6% YoY. What it actually took.',
+      "A Mukilteo home closed for $975,000 in July 2026. See how Kim Pelham approached price, prep and patience when buyers had more choices.",
     images: ['https://thepelhamgroupnw.com/images/mukilteo-og-2026-05.jpg'],
   },
   alternates: {
@@ -70,10 +70,10 @@ export default function MukilteoFullPriceSaleLayout({ children }: { children: Re
   const articleSchema = {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
-    headline: 'How a Mukilteo Home Sold for Full Price in a Cooling Market',
-    alternativeHeadline: 'Case Study: Full-Price Sale at 4611 76th Street SW, Mukilteo',
+    headline: "How we sold a Mukilteo home for its full list price",
+    alternativeHeadline: "How we sold a Mukilteo home for its full list price",
     description:
-      '4611 76th Street SW in Mukilteo (NWMLS #2513590) sold July 10, 2026 at its full $975,000 list price after 39 days on market, while Snohomish County inventory was up 36.6% year over year. Broker Kim Pelham explains the two decisions behind the result: honest pricing and complete preparation.',
+      "A Mukilteo home closed for $975,000 in July 2026. See how Kim Pelham approached price, prep and patience when buyers had more choices.",
     image: {
       '@type': 'ImageObject',
       url: 'https://thepelhamgroupnw.com/images/mukilteo-og-2026-05.jpg',
@@ -118,45 +118,6 @@ export default function MukilteoFullPriceSaleLayout({ children }: { children: Re
     ],
   };
 
-  const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: [
-      {
-        '@type': 'Question',
-        name: 'What makes a home sell for full price in a slow market?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Two things, working together: honest pricing and complete preparation. Pricing to actual comparable sales (not to hope) tells serious buyers the listing is worth their attention, and full preparation (repairs, staging, professional photography, all before the listing goes live) makes the home compare well against the growing number of alternatives. Broker Kim Pelham used exactly this approach on 4611 76th Street SW in Mukilteo, which sold at its full $975,000 list price on July 10, 2026, while Snohomish County inventory was up 36.6% year over year.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Is 39 days on market a long time in Snohomish County?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'It is slightly longer than the July 2026 county average of 28 days, and that is not a problem when the pricing is right. The Mukilteo home at 4611 76th Street SW took 39 days and still closed at its full $975,000 list price. When a home is priced honestly and presented completely, a longer timeline means the home is waiting for its buyer, not that something is wrong. The costly mistake is panic-cutting the price in week three or four.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Does staging really help a home sell?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'In a market with more inventory, staging is one of the main ways a home separates itself from the competition. Buyers comparing several similar homes respond to the one they can picture living in. Kim Pelham stages and professionally photographs every listing before it goes live, and her Home Transition Team can also handle repairs and preparation for sellers who need the full service. The seller of the Mukilteo home wrote in a public review that they used the concierge service, contractor recommendation, and professional staging, and were able to sell fairly quickly in a down market.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'What is the Home Transition Team?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: "The Home Transition Team is Kim Pelham's coordinated model for getting a home ready to sell: repairs, staging, and the sale itself, managed as one effort instead of three separate projects the homeowner has to run. It exists for sellers who do not have the time, energy, or contractor contacts to prepare a home on their own, and it is the process behind recent full-price sales in Mukilteo and Arlington.",
-        },
-      },
-    ],
-  };
-
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -178,10 +139,7 @@ export default function MukilteoFullPriceSaleLayout({ children }: { children: Re
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
+
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}

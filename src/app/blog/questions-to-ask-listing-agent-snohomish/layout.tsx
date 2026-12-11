@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
-const TITLE = 'Questions to Ask Before You Hire a Listing Agent in Snohomish County | Kim Pelham';
+const TITLE = "Questions to Ask a Listing Agent in Snohomish County";
 const DESC =
-  'Eight questions that separate listing agents in Snohomish County, with broker Kim Pelham answering each one on the record: sale-to-list ratio, staging costs, who does the repairs, how multiple offers get handled, and what happens if the home does not sell.';
+  "Use these eight questions to compare agents on pricing, staging, repairs, offers and who actually handles the work.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -18,9 +18,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Kim Pelham', url: 'https://thepelhamgroupnw.com/about' }],
   openGraph: {
-    title: 'Questions to Ask Before You Hire a Listing Agent in Snohomish County',
+    title: "Eight Questions I'd Ask Before Hiring a Listing Agent",
     description:
-      'Eight questions that separate listing agents, answered on the record by broker Kim Pelham.',
+      "Use these eight questions to compare agents on pricing, staging, repairs, offers and who actually handles the work.",
     images: [
       {
         url: 'https://thepelhamgroupnw.com/images/kim-with-client-on-couch.jpg',

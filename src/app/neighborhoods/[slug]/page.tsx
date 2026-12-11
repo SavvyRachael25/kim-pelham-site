@@ -122,8 +122,8 @@ export default function NeighborhoodSlugPage() {
             }}
           >
             {[
-              { label: 'Price Range', value: priceRange },
-              { label: 'Schools', value: schools },
+              { label: 'Home prices', value: priceRange },
+              { label: 'School assignment', value: schools },
               { label: 'Commute', value: commute },
             ].map((stat) => (
               <div key={stat.label} style={{ textAlign: 'center', flex: '1 1 220px' }}>
@@ -241,8 +241,7 @@ export default function NeighborhoodSlugPage() {
                 marginBottom: '40px',
               }}
             >
-              I&apos;ve been selling real estate for 14 years, and I work in {name} and
-              across Snohomish County. Let&apos;s talk about what you&apos;re looking for.
+              Send me a listing you’re considering in {name}. I’m happy to talk through what I’d check before a tour.
             </p>
             <Link
               href="/contact"

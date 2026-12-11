@@ -150,7 +150,7 @@ export default function CommunityPage() {
       <main>
         <InnerHero
           title="Community"
-          subtitle="Your neighbor in real estate. Not just your broker."
+          subtitle="Good people and good things around Snohomish County."
           image="/images/lifestyle-01-farmers-market.jpg"
           imageAlt="Local community event in Snohomish County"
         />
@@ -267,8 +267,8 @@ export default function CommunityPage() {
                   margin: 0,
                 }}
               >
-                Most agents juggle 20+ clients. I cap mine at two buyers at any given time, so you get my full attention, not a callback from an assistant.
-              </p>
+            I’m always glad to hear about somebody doing good work here. If there’s a local business, a workshop or a community project you think I should know about, tell me a little about it.
+          </p>
             </div>
           </div>
 

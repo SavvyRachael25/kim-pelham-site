@@ -54,8 +54,7 @@ export default function OpenHousePage() {
               margin: '0 0 30px 0',
             }}
           >
-            The next one shows up here the moment it is on the calendar. In the meantime, browse the
-            current listings, or reach out and I will walk you through anything that catches your eye.
+            I’ll post the next open house here. In the meantime, take a look at the listings. If a place catches your eye, send it to me and we can talk about what you’d like to see.
           </p>
           <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap', justifyContent: 'center' }}>
             <Link

@@ -17,12 +17,12 @@ const faqs = [
   {
     question: 'Should I renovate before selling, or list as-is?',
     answer:
-      "Most Snohomish sellers do not need a kitchen remodel. They need four to five targeted updates that almost always pay back: paint, lighting, flooring repairs, hardware, and professional staging. The 2024 Cost vs Value Report finds exterior projects (garage door, stone veneer, steel door) recoup 96 to 194 percent of cost, while interior gut remodels recoup just 38 to 56 percent. The Pre-Sale Renovation Playbook walks through the math in detail. Free at thepelhamgroupnw.com/listwithkim.",
+      "Most homes don’t need a kitchen remodel before listing. Let’s look at condition and current competition before spending. Paint, lighting or flooring may be worth a quote, but it depends on the house.",
   },
   {
-    question: 'How long do homes sit on the market in Snohomish County?',
+    question: "How long might it take to sell?",
     answer:
-      "Median days on market in Snohomish County in 2026 ranges from a few days for cleanly-priced inventory under 750K to several weeks at the upper end of the market. Pelham Group listings average a 102.3 percent sale-to-list ratio, well above the Snohomish County average of 99 to 100 percent in recent months, because of the staging and prep done before the photos.",
+      "It depends on the house, how it’s priced and what else is for sale. I’ll show you comparable sales and current listings so we can work out a realistic timeline.",
   },
   {
     question: 'What is the Pelham Group concierge service?',
@@ -30,9 +30,9 @@ const faqs = [
       "A full pre-sale prep handled by Kim's in-house crew so the seller does not have to juggle five vendors. It covers planning, paint, flooring, hardware, refinishing, lighting tune-ups, full Pelham Group staging, and professional listing photography. The owner approves scope and budget once at the front, then approves photos at the end. The Mathis condo case study at thepelhamgroupnw.com/case-study/concierge-condo shows the entire concierge process end to end.",
   },
   {
-    question: 'Can Kim manage a sale if I am out of state?',
+    question: "Can you help me sell from out of state?",
     answer:
-      "Yes. The Mathis condo was a full concierge prep with the owners across the country, no round trips required. Kim took the keys, ran the work, and got the unit on the market. Same process for any out-of-state seller: one point of contact (Kim), one approval at the front for scope and budget, one approval at the end for the listing photos.",
+      "Often, yes. We’ll agree on keys, how you’ll review work, and when you want an update. We’ll also confirm when you need to be available for paperwork.",
   },
   {
     question: 'Who is Kim Pelham and what credentials does she hold?',
@@ -60,9 +60,9 @@ const faqs = [
       "Snohomish County primarily, including Everett, Mukilteo, Mill Creek, Bothell, Lake Stevens, Marysville, Snohomish, Arlington, and Lynnwood. Also serves greater Seattle, King County, Skagit County, and Pierce County for past clients moving within the region.",
   },
   {
-    question: 'How does the free in-home consultation work?',
+    question: "How does a home walkthrough work?",
     answer:
-      "Kim comes to your home, walks the property with you, and gives you an honest read on what it would sell for today, what (if anything) would be worth doing before listing, and the timeline that makes sense. No pressure to list with her. Lots of sellers use it as a sanity check. Schedule at thepelhamgroupnw.com/contact or text Kim at (425) 250-9422.",
+      "I’ll walk through the home with you and talk about what I’d fix, what I’d skip and what I’m seeing in recent comparable sales. You don’t need to be ready to list.",
   },
 ];
 

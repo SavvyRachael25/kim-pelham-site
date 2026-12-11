@@ -48,8 +48,8 @@ export default function AboutPage() {
       <Nav />
 
       <InnerHero
-        title="About Kim"
-        subtitle="Presence, Perspective & Purpose in Real Estate"
+        title="I’m Kim Pelham."
+        subtitle="I’m a real estate broker, and I’m usually the one in boots."
         image="/images/kim-by-water.jpg"
         imageAlt="Kim Pelham in Snohomish County"
       />
@@ -114,7 +114,7 @@ export default function AboutPage() {
                 lineHeight: 1.2,
               }}
             >
-              14 Years of Intentional Service
+              I grew up around here
             </h2>
             <p
               style={{
@@ -125,8 +125,8 @@ export default function AboutPage() {
                 margin: 0,
               }}
             >
-              I'm a lifelong Pacific Northwesterner. I lived in Ballard until I was about eight, and spent enough of my teenage years there to meet my husband Brien, he went to Ballard High. Today, home base is Snohomish County, where I've built 14 years in real estate, plus three years in commercial property management before that. This isn't just where I work. It's where I raise my family, where my kids went to school, and where I actually know my neighbors.
-            </p>
+            I grew up in the Pacific Northwest. I lived in Ballard when I was young, met Brien there, and made Snohomish County home. When we walk through a house together, I’ll tell you what I notice. If the paint is fine, we can stop talking about paint. If I think a repair will come up later, I’d rather talk about it now.
+          </p>
           </div>
         </div>
       </section>
@@ -169,7 +169,7 @@ export default function AboutPage() {
                 margin: 0,
               }}
             >
-              102.3%<Citation id="sale-to-list" n={1} light />
+              Local
             </p>
             <p
               style={{
@@ -180,7 +180,7 @@ export default function AboutPage() {
                 opacity: 0.9,
               }}
             >
-              Average sale-to-list ratio (vs 100.2% NWMLS avg<Citation id="market-average" n={2} light />)
+              Pricing based on nearby sales
             </p>
           </div>
 
@@ -623,9 +623,8 @@ export default function AboutPage() {
                   margin: 0,
                 }}
               >
-                I cap myself at 2 buyers max at any time. This isn't a numbers game
-                for me.
-              </p>
+            I want you to know who’s coming to the showing and who will answer your questions. Tell me about your plans and I’ll tell you honestly how I can help.
+          </p>
             </div>
 
             <div

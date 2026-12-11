@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 
 const URL = 'https://thepelhamgroupnw.com/blog/sell-your-house-yourself-washington';
 const IMG = 'https://thepelhamgroupnw.com/images/kim-with-client-on-couch.jpg';
-const TITLE = 'Can You Sell Your House Yourself in Washington? For Sale By Owner, Zillow, and What It Costs';
+const TITLE = "Selling Your Own Home in Washington | Kim Pelham";
 const DESC =
-  'Yes, you can sell your own house in Washington, but Zillow will not list it. Zillow is an NWMLS member, and in Washington State that closes for-sale-by-owner listings. Everett broker Kim Pelham explains the 1% paperwork-only service, limited service listings, why buyer agent commission decides which houses get seen, and when a for sale by owner should switch to a full listing.';
+  "Thinking about selling without an agent? Compare the work, costs and possible help you’ll need before deciding to list your Washington home yourself.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Kim Pelham', url: 'https://thepelhamgroupnw.com/about' }],
   openGraph: {
-    title: 'Can You Sell Your House Yourself in Washington?',
+    title: "Can you sell your own house in Washington? Here's what I'd compare",
     description:
-      'Zillow will not take for-sale-by-owner listings in Washington any more. Here is what that means, what a 1% paperwork service covers, and when to switch to a full listing.',
+      "Thinking about selling without an agent? Compare the work, costs and possible help you’ll need before deciding to list your Washington home yourself.",
     images: [{ url: IMG, width: 1024, height: 683, alt: 'Kim Pelham talking with a client at home' }],
     type: 'article',
     url: URL,
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Can You Sell Your House Yourself in Washington?',
-    description: 'Zillow will not list a for sale by owner in Washington any more. Here is what to do instead.',
+    title: "Can you sell your own house in Washington? Here's what I'd compare",
+    description: "Thinking about selling without an agent? Compare the work, costs and possible help you’ll need before deciding to list your Washington home yourself.",
     images: [IMG],
   },
   alternates: { canonical: URL },
@@ -55,7 +55,7 @@ export default function SellYourselfLayout({ children }: { children: React.React
   const articleSchema = {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
-    headline: 'Can You Sell Your House Yourself in Washington?',
+    headline: "Can you sell your own house in Washington? Here's what I'd compare",
     description: DESC,
     image: { '@type': 'ImageObject', url: IMG, width: 1024, height: 683 },
     datePublished: '2026-09-29T08:00:00-07:00',
@@ -85,45 +85,6 @@ export default function SellYourselfLayout({ children }: { children: React.React
     ],
   };
 
-  const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: [
-      {
-        '@type': 'Question',
-        name: 'Can you list a for sale by owner home on Zillow in Washington State?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'No. Zillow is a member of the Northwest Multiple Listing Service, and in Washington State that means Zillow does not accept for-sale-by-owner listings. Other states still allow owners to post directly. In Washington a home has to be in the MLS to appear on Zillow, which is why many owners use a limited service listing to get MLS entry while still handling the sale themselves.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'What is a limited service listing?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'A limited service listing is an a la carte arrangement with a broker. The seller chooses which services they want, such as MLS entry, photography, a lockbox, a sign, showing support or staging, and pays for those pieces up front rather than a full commission. The seller handles the rest of the sale themselves.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'How much does it cost to have a broker handle only the paperwork?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'The Pelham Group NW charges 1% to handle the contracts, disclosures, deadlines and closing when a seller has already found their own buyer. The seller keeps the rest of the commission they would otherwise have paid.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Do I have to offer to pay the buyer agent commission?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'No, it is optional. But a buyer cannot finance their agent commission, so if a seller does not offer it the buyer has to pay roughly 2.5 to 3 percent in cash on top of their down payment and closing costs. With mortgage rates above 7 percent and plenty of inventory, many buyers simply choose a comparable home that does offer it.',
-        },
-      },
-    ],
-  };
-
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -137,7 +98,7 @@ export default function SellYourselfLayout({ children }: { children: React.React
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       {children}
     </>

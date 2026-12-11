@@ -41,50 +41,50 @@ export default function SeniorServicesLayout({ children }: { children: React.Rea
             "mainEntity": [
               {
                 "@type": "Question",
-                "name": "What is a Senior Move Specialist and why should I hire one for downsizing?",
+                "name": "What can you help with when I’m downsizing?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "A Senior Move Specialist is a broker who focuses on later-in-life moves: senior housing options, estate coordination, and the emotional dynamics of downsizing. Selling a family home you have lived in for 30+ years is not just a transaction. Kim Pelham has spent years helping seniors and families downsize, sell a parent's home, and navigate estate transitions, and she manages the life transition happening alongside the real estate transaction."
+                  "text": "I can help you plan the real estate side: what the house may sell for, what’s worth doing before listing, and how to build a timeline that works for you."
                 }
               },
               {
                 "@type": "Question",
-                "name": "How long does the downsizing process actually take?",
+                "name": "How long does it take to get ready?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Realistically, 3-6 months from start to move-in. Plan on 1 month to make major decisions about belongings, 1-2 months to list and sell the current home, and 1-2 months to find and close on the new home. Seniors who try to rush this timeline often feel overwhelmed. Kim plans the sequence so each step happens in the right order without piling pressure on the family."
+                  "text": "It depends on the house, the amount you want to sort and what needs to happen next. I’d start with your move date, then work backward without assuming every job has to happen first."
                 }
               },
               {
                 "@type": "Question",
-                "name": "What happens to all the furniture and belongings during a senior downsizing?",
+                "name": "What should I do with furniture and belongings before listing?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Kim coordinates the full process. Items are sorted into keep, sell, donate, and discard. She connects families with estate sale companies, consignment shops, donation services, and junk removal, depending on the category. You make the decisions. Kim and her team handle the logistics. This is one of the most emotionally demanding parts of downsizing, and Kim approaches it with patience and respect."
+                  "text": "Decide what needs to stay in the house while you’re living there, what you know you’re taking, and what can wait. If you need a mover or another specialist, ask about their services and fees directly."
                 }
               },
               {
                 "@type": "Question",
-                "name": "How do I know what furniture will fit in the new home before I move?",
+                "name": "How do I know what furniture will fit?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Before listing the current home, Kim visits the new space, measures room by room, and creates a floor plan showing which pieces fit. No moving day surprises. This service alone prevents the costly mistake of moving furniture that does not fit and then having to dispose of it after the fact."
+                  "text": "Measure the rooms, doors and hallways at the next home before deciding what to move. Ask a mover if you need help checking access."
                 }
               },
               {
                 "@type": "Question",
-                "name": "Which Snohomish County neighborhoods are best for active adults 55 and older?",
+                "name": "What should I look for in my next home?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Lake Stevens: newer construction, quiet streets, lower maintenance. Mill Creek: walkable town center, HOA-managed communities, excellent medical facilities nearby. Snohomish: historic downtown, strong community culture, slower pace. Kim matches each client to the neighborhood that fits their lifestyle, health needs, and budget, not just the one that is easiest to sell."
+                  "text": "I’d start with the way you use your space. Check entrances, stairs, parking, room dimensions and the route to the places you visit often. For any association rules, read the actual documents for the property."
                 }
               },
               {
                 "@type": "Question",
-                "name": "Will downsizing hurt my sale price?",
+                "name": "Will downsizing affect what I sell for?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "No. Right-sized and well-staged homes in the $500,000-$700,000 range sell in 14-21 days in Snohomish County with strong demand from families and move-up buyers. Moving quickly is often a good thing. It puts equity in your hands faster and reduces the carrying costs of a home you are no longer living in."
+                  "text": "The asking price depends on the home and the market. We’ll look at comparable sales and talk through the cost of any work before deciding what’s worth doing."
                 }
               }
             ]

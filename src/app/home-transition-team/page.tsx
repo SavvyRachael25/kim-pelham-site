@@ -19,7 +19,7 @@ const PILLARS = [
   {
     eyebrow: 'staging and selling',
     title: 'In-house staging and a broker who prices honestly',
-    body: 'Psychology-driven staging with Kim\'s own inventory, professional listing photography, Matterport 3D tours, and a pricing strategy built from closed comps, not a Zestimate. The result across Kim\'s listings: a 102.3% average sale-to-list ratio, above the Snohomish County market average.',
+    body: 'Psychology-driven staging with Kim\'s own inventory, professional listing photography, Matterport 3D tours, and a pricing strategy built from closed comps, not a Zestimate.',
     href: '/sellers',
     linkLabel: 'The full 6-step selling process',
   },
@@ -54,9 +54,9 @@ const faqs = [
       'The Home Transition Team is The Pelham Group NW\'s all-under-one-roof service for people whose move involves more than a sign in the yard: repairs, staging, selling, and senior transition support, coordinated by one team. Kim Pelham handles the real estate and staging. Licensed, insured contractors (in partnership with SMART Building Services) handle the work on the home. Families get one point of contact instead of five vendors.',
   },
   {
-    question: 'Can repairs really be paid at closing instead of upfront?',
+    question: "Can repairs be paid at closing instead of upfront?",
     answer:
-      'Often, yes, but it is an arrangement rather than the default. Repairs are normally paid as the work is completed. For pre-sale repairs and prep on a home the team is listing, payment can be deferred until the home closes if a seller needs that, so they are not writing checks before the sale proceeds arrive. Scope and terms are agreed in writing before any work starts.',
+      "For some pre-sale work tied to a listing, payment at closing may be available by written agreement. Ask who invoices you and what’s due if closing is delayed or doesn’t happen.",
   },
   {
     question: 'We live out of state and need to sell a family home in Snohomish County. Can you handle it without us flying back?',
@@ -82,8 +82,8 @@ export default function HomeTransitionTeamPage() {
       <Nav />
       <main>
         <InnerHero
-          title="One team for the whole transition."
-          subtitle="Repairs, staging, selling, and senior support, coordinated under one roof."
+          title="One point of contact when a move has a lot of pieces."
+          subtitle="A plan for getting the house ready, selling it and keeping the right people in the loop."
           image="/images/hero-02-warm-kitchen.jpg"
           imageAlt="A warm, staged interior prepared for sale."
           subtitleStyle="body"
@@ -93,14 +93,8 @@ export default function HomeTransitionTeamPage() {
         <section style={{ padding: '56px 24px 8px', background: 'var(--color-cream)' }}>
           <div style={{ maxWidth: 820, margin: '0 auto' }}>
             <p style={{ fontFamily: 'var(--font-body)', fontSize: '1.15rem', fontWeight: 600, color: 'var(--color-text)', lineHeight: 1.75, margin: 0 }}>
-              Most moves are not just a sale. They are a repair list, a staging project, a
-              timeline, and sometimes the hardest family conversation of the decade. The
-              Pelham Group NW Home Transition Team exists so one call covers all of it:
-              licensed contractors, in-house staging, professional listing marketing, and
-              senior move guidance for seniors and their families, led by a broker with
-              14 years in real estate. When needed, payment for pre-sale repairs can
-              defer until closing.
-            </p>
+            When you’re selling a family home or moving after a long time in one place, there’s usually a list that has nothing to do with the sign in the yard. What gets packed? Who is meeting the contractor? Does everybody need to fly back? I can help put the real estate decisions in order and keep the work moving.
+          </p>
           </div>
         </section>
 

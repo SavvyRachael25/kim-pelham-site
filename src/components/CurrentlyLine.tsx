@@ -12,7 +12,7 @@ const NOMINATIONS_CLOSE = Date.parse('2026-11-24T07:59:00Z');
 
 export default function CurrentlyLine() {
   const [mounted, setMounted] = useState(false);
-  const [open, setOpen] = useState(true);
+  const [open, setOpen] = useState(false);
 
   useEffect(() => {
     setMounted(true);

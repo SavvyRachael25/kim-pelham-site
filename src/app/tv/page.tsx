@@ -66,21 +66,21 @@ export default function TvPage() {
           </div>
           <p style={{ fontFamily: 'var(--font-handwritten)', fontSize: '1.6rem', color: '#D4A07A', margin: '0 0 6px' }}>you were in the room,</p>
           <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: 'clamp(2.2rem, 6vw, 3.2rem)', fontWeight: 700, lineHeight: 1.05, margin: '0 0 18px', color: 'var(--color-cream)' }}>
-            The segment airs in December.
+            Want me to send you the segment?
           </h1>
 
           {state === 'done' ? (
             <div aria-live="polite">
               <p style={{ fontFamily: 'var(--font-heading)', fontSize: '1.6rem', margin: '0 0 10px' }}>Got you.</p>
               <p style={{ fontFamily: 'var(--font-body)', fontSize: '1.05rem', lineHeight: 1.7, opacity: 0.92, margin: 0 }}>
-                Watch for a text from me in December with the link. If you want to say hi before then, my cell is{' '}
+                Thanks. I’ll text you the viewing link when it’s ready to share. If you need to reach me, my cell is{' '}
                 <a href="tel:+14252509422" style={{ color: '#D4A07A', fontWeight: 700 }}>425-250-9422</a>.
               </p>
             </div>
           ) : (
             <>
               <p style={{ fontFamily: 'var(--font-body)', fontSize: '1.1rem', lineHeight: 1.7, opacity: 0.92, margin: '0 0 22px' }}>
-                Leave your number and I&apos;ll text you the link the day it&apos;s up. That&apos;s the only thing I&apos;ll send.
+                Leave your number and I’ll text you the viewing link when it’s ready to share. That’s the only thing I’ll send.
               </p>
               <form onSubmit={submit} style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
                 <label htmlFor="tv-phone" style={{ position: 'absolute', left: '-9999px' }}>Your cell number</label>

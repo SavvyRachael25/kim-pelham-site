@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
-const TITLE = 'Living in a Staged Home: Simple Habits That Keep It Show-Ready | Kim Pelham';
+const TITLE = "Living in a Staged Home | An Easy Showing Checklist";
 const DESC =
-  'Keeping your home show-ready while you live in it does not mean constantly cleaning. Broker and home stager Kim Pelham shares the room-by-room 30-second habits that keep a staged home ready for any showing, plus the final walk-through checklist she gives every seller.';
+  "A realistic room-by-room routine for keeping your home ready for showings while you’re still living in it.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -19,9 +19,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Kim Pelham', url: 'https://thepelhamgroupnw.com/about' }],
   openGraph: {
-    title: 'Living in a Staged Home: Simple Habits That Keep It Show-Ready',
+    title: "How to Live in a Staged Home Without Cleaning It All Day",
     description:
-      'The room-by-room 30-second habits that keep a staged home ready for any showing, plus the final walk-through checklist Kim Pelham gives every seller.',
+      "A realistic room-by-room routine for keeping your home ready for showings while you’re still living in it.",
     images: [
       {
         url: 'https://thepelhamgroupnw.com/images/mukilteo-04-great-room.jpg',

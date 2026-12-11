@@ -6,7 +6,6 @@ import ScrollProgress from '@/components/ScrollProgress';
 import Link from 'next/link';
 import InnerHero from '@/components/InnerHero';
 import FAQSection from '@/components/FAQSection';
-import Citation from '@/components/Citation';
 import { useEffect, useRef, useState } from 'react';
 
 export default function SellersPage() {
@@ -48,8 +47,8 @@ export default function SellersPage() {
       <Nav />
 
       <InnerHero
-        title="Sell Your Home for More"
-        subtitle="102.3% sale-to-list ratio vs. 100.2% NWMLS market average"
+        title="What does your house need before we list?"
+        subtitle="Let’s look at the house together before you spend money on it."
         image="/images/kim-with-door.jpg"
         imageAlt="Kim Pelham helping sellers"
       />
@@ -100,8 +99,7 @@ export default function SellersPage() {
               margin: '0 0 20px 0',
             }}
           >
-            On average, homes sell for 100.2% of the listing price in the NWMLS
-            market.<Citation id="market-average" n={2} />
+            I start with nearby homes buyers will see alongside yours and similar homes that have recently sold. A countywide average is useful background, but it won’t set the price of your house.
           </p>
           <p
             style={{
@@ -112,7 +110,7 @@ export default function SellersPage() {
               margin: '0 0 20px 0',
             }}
           >
-            My clients see 102.3%<Citation id="sale-to-list" n={1} />
+            Next we’ll decide what’s worth taking care of before we list. A few repairs can matter more than an expensive remodel, and sometimes leaving a good room alone is the right call.
           </p>
           <p
             style={{

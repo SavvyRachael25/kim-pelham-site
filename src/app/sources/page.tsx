@@ -14,25 +14,25 @@ interface Source {
 const sources: Source[] = [
   {
     id: 'sale-to-list',
-    claim: '102.3% average sale-to-list ratio',
+    claim: '102.3% sale-to-list ratio reported as of May 2026',
     source:
       "Kim Pelham's NWMLS-recorded closed transactions as listing broker, trailing 12 months",
     detail:
-      'Computed across all closed listings represented by Kim Pelham as listing broker over the trailing 12 months. Calculation: final closed sale price divided by original list price, averaged across listings. Source data: Northwest Multiple Listing Service (NWMLS) closed-transaction records.',
+      'This historical figure was calculated from closed listings represented by Kim Pelham as listing broker over the preceding 12 months. The calculation used final sale price divided by original list price, averaged across listings. This is not a current result, a matched comparison or a prediction for any property.',
     asOf: 'Rolling 12-month average as of May 2026',
   },
   {
     id: 'market-average',
-    claim: '100.2% NWMLS Snohomish County market average sale-to-list ratio',
+    claim: '100.2% Snohomish County figure previously cited for early 2026',
     source: 'Northwest Multiple Listing Service (NWMLS) monthly market report',
     detail:
-      'Snohomish County aggregate sale-to-list ratio across all closed residential transactions, reported in the NWMLS monthly market report. Rolling average for early 2026.',
+      'The NWMLS reports are available below. The early-2026 county figure covers a different set of transactions and is not a matched comparison with a single broker’s listings. For current conditions, use the relevant month’s report and comparable properties.',
     href: 'https://www.nwmls.com/discover/news-and-statistics/',
     asOf: 'Early 2026 rolling average',
   },
   {
     id: 'google-reviews',
-    claim: '43 five-star Google reviews',
+    claim: 'Google reviews and rating',
     source: 'Google Business Profile for The Pelham Group NW',
     detail:
       "Verified Google Business Profile reviews. Current count and 5.0 average rating can be confirmed directly on Google's listing for The Pelham Group NW.",
@@ -50,20 +50,20 @@ const sources: Source[] = [
   },
   {
     id: 'experience',
-    claim: '14 years of real estate experience as a licensed Washington broker',
+    claim: 'Washington real estate broker license',
     source: 'Washington State Department of Licensing (WA DOL) public records',
     detail:
-      "Active Washington real estate broker license held continuously since 2009. License status and history is publicly searchable through the Washington Department of Licensing's online license lookup.",
+      "Use the Washington Department of Licensing public lookup to check Kim Pelham’s broker license status and history.",
     href: 'https://professionals.dol.wa.gov/s/license-lookup',
-    asOf: 'Continuous since 2009',
+    asOf: 'Verify current status with WA DOL',
   },
   {
     id: 'two-client-policy',
-    claim: 'Maximum two active buyers at a time',
+    claim: 'Buyer availability',
     source: 'Operating policy of The Pelham Group NW',
     detail:
-      'Internal operating policy stated publicly across all marketing channels. Kim accepts a maximum of two active client engagements simultaneously to preserve the depth of attention on each listing, showing, and closing. This is a business-practice claim, not a third-party metric.',
-    asOf: 'Standing policy',
+      'Ask Kim directly whether she has room to take on your search and how she’ll handle showings and communication.',
+    asOf: 'Availability varies',
   },
   {
     id: 'homes-sold',
