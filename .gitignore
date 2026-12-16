@@ -14,3 +14,7 @@ out/
 !.env.example
 *.pem
 auth.json
+
+# Production working files (videos live in Drive, sources in public/)
+production/**/_src/
+production/**/*.mp4
