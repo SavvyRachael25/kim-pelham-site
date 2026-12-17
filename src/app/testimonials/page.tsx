@@ -87,6 +87,39 @@ export default function TestimonialsPage() {
         </div>
       </section>
 
+      {/* Video testimonial: Briana B. (written OK from Briana, Oct 23 2026: first name + last initial, no address) */}
+      <section style={{ padding: '72px 24px 8px', backgroundColor: '#F8F5F0' }}>
+        <div style={{ maxWidth: '760px', margin: '0 auto', textAlign: 'center' }}>
+          <p style={{ fontFamily: 'var(--font-handwritten)', fontSize: '22px', color: '#B8845C', margin: '0 0 4px 0' }}>
+            in her own words
+          </p>
+          <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '2rem', fontWeight: 400, color: '#2C2C2C', margin: '0 0 12px 0' }}>
+            Hear It From Briana
+          </h2>
+          <p style={{ fontFamily: 'var(--font-body)', fontSize: '1rem', color: '#666', lineHeight: 1.7, margin: '0 0 28px 0' }}>
+            Briana B. bought her home in Stanwood with Kim.
+          </p>
+          <div style={{
+            position: 'relative',
+            width: '100%',
+            aspectRatio: '16 / 9',
+            backgroundColor: '#1F1A14',
+            borderRadius: '4px',
+            overflow: 'hidden',
+            boxShadow: '0 1px 8px rgba(47,40,30,0.12)',
+          }}>
+            <iframe
+              src="https://drive.google.com/file/d/1wPVpRkxy4Etjely7obqTMRxJpcidrEsE/preview"
+              title="Briana B. on buying her Stanwood home with Kim Pelham"
+              allow="autoplay; fullscreen"
+              allowFullScreen
+              loading="lazy"
+              style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0 }}
+            />
+          </div>
+        </div>
+      </section>
+
       {/* Reviews grid */}
       <section style={{ padding: '72px 24px 80px', backgroundColor: '#F8F5F0' }}>
         <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
