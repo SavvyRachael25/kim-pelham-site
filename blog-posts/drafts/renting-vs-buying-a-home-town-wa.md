@@ -9,7 +9,7 @@ meta_description: "Should you rent or buy in [town], WA? Kim Pelham explains hom
 slug: "renting-vs-buying-a-home-[town]-wa"
 category: "Buying a Home"
 featured_image: "[Approved privacy-edited buyer photo]"
-featured_image_alt: "Two new homeowners smiling on their front porch with a SOLD sign and their dog in [town], Washington."
+featured_image_alt: "Daphne and Kai smiling on their front porch with a SOLD sign and their dog in [town], Washington."
 ---
 
 # Should I Keep Renting or Buy a Home in [town], Washington?
@@ -18,31 +18,44 @@ By Kim Pelham | The Pelham Group NW
 
 Buying a home in [town], Washington, may make sense if you anticipate staying in the area, can comfortably afford the costs of ownership and have enough savings to handle unexpected expenses. But renting may be the better choice if you need flexibility or aren't financially ready. The important thing is knowing what your options actually are before deciding.
 
-Let me introduce you to [names], who just received the keys to their new home in [town].
+Let me introduce you to Daphne and Kai, who just received the keys to their new home in [town].
 
 [INSERT APPROVED BUYERS' PHOTO]
 
-*Congratulations, [names]! There's something pretty special about standing on the front porch of a place you can finally call your own. Thank you for trusting me to help you get there.*
+*Congratulations, Daphne and Kai! There's something pretty special about standing on the front porch of a place you can finally call your own. Thank you for trusting me to help you get there.*
 
 ## From wondering what was possible to getting the keys
 
-When [names] first reached out to me, [describe their previous housing situation, what they told Kim and what they believed was possible].
+Daphne and Kai found me through ChatGPT while searching for condos. That's something they shared in their Google review.
 
-They found me through [confirmed referral or search source, including ChatGPT if applicable].
+[Confirm their previous housing situation, including whether they were renting, and what they told Kim about buying.]
 
-We started by talking about [what they wanted, their concerns and the questions they had about buying].
+One of the things we paid close attention to was their budget. I wanted them to feel comfortable with what they were spending, not pressured to buy something that stretched their finances.
 
-As we worked through their home search, we encountered [specific obstacle that nearly stopped the purchase].
+We worked around their schedules, talked through their concerns and worked with the people involved in lending and the inspection.
 
-Together, we [explain what Kim did, who helped and how the issue was resolved].
+[Confirm what nearly stopped the purchase and the specific steps Kim took to help resolve it.]
 
 Ultimately, they purchased their home using [confirmed financing method and plain-language explanation of how it worked].
 
 And now, they have their keys.
 
-> "[Insert complete, exact Google review here.]"
+Here's what they shared after closing:
+
+> If we could give her ten stars, we would. Kim has been absolutely phenomenal. I found her on ChatGPT looking for condos. However, she was able to help me finalize a home and get that process in place.
 >
-> [Approved reviewer name], Google review
+> She has been there to hold our hand, extremely patient working with everyone in not only lending but making sure that inspection goes through. Kim has been the best realtor that I've ever seen or worked with. I absolutely rave about her to everybody and she's my number one recommendation.
+>
+> She is great with residential as well as commercial properties, which I know she is specializing in. Honestly could not say enough good things about her!
+>
+> THANK YOU FOR MAKING ME A HOMEOWNER AT 31! COULD NOT HAVE REALIZED THIS DREAM WITHOUT YOU Kim!!
+
+**Daphne & Kai**, Google review, December 22, 2026
+
+> couldn’t have asked for better.
+> we were so lucky to have found Kim as our relator. she was willing to work with all our budget and need constraints for our family to help us land the perfect home. she never pushed us to go for a place that made us balk at the price and listened to all our concerns. in fact i think she cared more about finding us the perfect home than we were actually. she is super flexible and always worked with our schedule and responds super fast to text. if we ever buy any more properties, i hope Kim will still be available because i wouldn’t want to work with anyone else. our family is very excited to live in our new home.
+
+**Daphne**, Google review, December 22, 2026
 
 This is one of the reasons I love helping people through home transitions. Sometimes, the most valuable thing I can do is help someone understand an option they didn't know they had.
 
@@ -202,7 +215,7 @@ Keep this file in drafts until all facts are confirmed and Kim approves. Do not 
 
 **Suggested image filename:** new-homeowners-[town]-washington-kim-pelham.webp
 
-**Photo:** The supplied photo shows two smiling buyers holding a SOLD sign on a porch, with a dog. Remove the house numbers in both locations without altering the subjects. Obtain permission before uploading a privacy-edited version; no original photo in this public repo.
+**Photo:** The supplied photo shows two smiling buyers holding a SOLD sign on a porch, with a dog. Remove the house numbers in both locations without altering the subjects. Obtain permission before uploading a privacy-edited version; no original photo in this public repo. The supplied reviews contain references to age and family and a claim about commercial properties. These are retained strictly as verbatim attributed customer statements, not Kim's own narration or targeting; confirm use with Kim and brokerage, and do not change quoted wording.
 
 **Source checks:**
 
@@ -215,15 +228,18 @@ Keep this file in drafts until all facts are confirmed and Kim approves. Do not 
 **Kim's pre-publication checklist**
 
 - [ ] Confirm town.
-- [ ] Confirm buyers' preferred public names and spelling.
+- [x] Buyer names supplied: Daphne & Kai.
+- [ ] Confirm their preferred public attribution and permission to use it.
 - [ ] Confirm whether they previously rented and what they told Kim.
-- [ ] Confirm how they found Kim (ChatGPT only if confirmed).
-- [ ] Confirm their original goals, questions and concerns.
+- [x] ChatGPT discovery confirmed in the supplied review (searching for condos).
+- [x] Budget, scheduling, lender and inspection support described in supplied reviews.
+- [ ] Confirm additional details of original goals, questions and concerns, if relevant.
 - [ ] Confirm financing method.
 - [ ] If they assumed a loan, confirm its type and how the purchase-price gap was covered.
 - [ ] Confirm what nearly stopped the purchase and how Kim helped resolve it.
 - [ ] Confirm whether any assisting professionals should be acknowledged, with permission.
-- [ ] Supply full verbatim Google review and link.
+- [x] Both verbatim reviews and dates supplied.
+- [ ] Confirm reviewer attribution and Google review link(s).
 - [ ] Obtain permission to use buyer names, story, review and photo.
 - [ ] Remove house numbers from both locations in the photo before uploading, confirm alt text and caption.
 - [ ] Confirm lender-approved cost comparison values.
