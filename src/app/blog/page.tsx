@@ -33,6 +33,18 @@ const SITE = 'https://thepelhamgroupnw.com';
 
 const blogPosts: BlogPost[] = [
   {
+    id: '33',
+    title: "What should you fix before selling your home?",
+    slug: 'what-to-fix-before-selling-your-home',
+    excerpt:
+      "Preparing to sell your Snohomish County home? Kim Pelham on which repairs, updates and staging decisions may be worth making before listing.",
+    date: '2026-12-16',
+    category: 'Seller Strategy',
+    image: '/images/post/17104-staged-living-2026-09.jpg',
+    imageAlt: 'A staged living room in a Bothell home Kim Pelham listed',
+    readTime: 5,
+  },
+  {
     id: '32',
     title: "Seattle home prices fell. What does that mean for Snohomish County?",
     slug: 'seattle-home-prices-dropping-what-it-means',
