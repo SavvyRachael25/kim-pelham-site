@@ -28,7 +28,7 @@ Let me introduce you to Daphne and Kai, who just received the keys to their new 
 
 Daphne and Kai found me through ChatGPT while searching for condos. That's something they shared in their Google review.
 
-[Confirm their previous housing situation, including whether they were renting, and what they told Kim about buying.]
+At the time, they were renting. [Add what they told Kim about the possibility of buying.]
 
 One of the things we paid close attention to was their budget. I wanted them to feel comfortable with what they were spending, not pressured to buy something that stretched their finances.
 
@@ -215,7 +215,7 @@ Keep this file in drafts until all facts are confirmed and Kim approves. Do not 
 
 **Suggested image filename:** new-homeowners-[town]-washington-kim-pelham.webp
 
-**Photo:** The supplied photo shows two smiling buyers holding a SOLD sign on a porch, with a dog. Remove the house numbers in both locations without altering the subjects. Obtain permission before uploading a privacy-edited version; no original photo in this public repo. The supplied reviews contain references to age and family and a claim about commercial properties. These are retained strictly as verbatim attributed customer statements, not Kim's own narration or targeting; confirm use with Kim and brokerage, and do not change quoted wording.
+**Photo:** The supplied photo shows two smiling buyers holding a SOLD sign on a porch, with a dog. Remove the house numbers in both locations without altering the subjects. Permission to use the photo is confirmed by Rachael; upload only a privacy-edited version, not the original photo. The supplied reviews contain references to age and family and a claim about commercial properties. These are retained strictly as verbatim attributed customer statements, not Kim's own narration or targeting; confirm advertising compliance with Kim and brokerage, and do not change quoted wording.
 
 **Source checks:**
 
@@ -229,8 +229,9 @@ Keep this file in drafts until all facts are confirmed and Kim approves. Do not 
 
 - [ ] Confirm town.
 - [x] Buyer names supplied: Daphne & Kai.
-- [ ] Confirm their preferred public attribution and permission to use it.
-- [ ] Confirm whether they previously rented and what they told Kim.
+- [x] Permission to use the buyer names confirmed by Rachael.
+- [x] Previously renting, confirmed by Rachael.
+- [ ] Ask Kim what they told her about the possibility of buying.
 - [x] ChatGPT discovery confirmed in the supplied review (searching for condos).
 - [x] Budget, scheduling, lender and inspection support described in supplied reviews.
 - [ ] Confirm additional details of original goals, questions and concerns, if relevant.
@@ -240,7 +241,7 @@ Keep this file in drafts until all facts are confirmed and Kim approves. Do not 
 - [ ] Confirm whether any assisting professionals should be acknowledged, with permission.
 - [x] Both verbatim reviews and dates supplied.
 - [ ] Confirm reviewer attribution and Google review link(s).
-- [ ] Obtain permission to use buyer names, story, review and photo.
+- [x] Permission to use buyer names, story, reviews and photo confirmed by Rachael.
 - [ ] Remove house numbers from both locations in the photo before uploading, confirm alt text and caption.
 - [ ] Confirm lender-approved cost comparison values.
 - [ ] Confirm contact or consultation URL.
